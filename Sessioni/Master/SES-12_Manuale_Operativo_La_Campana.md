@@ -1,6 +1,6 @@
 # Manuale operativo - La Campana sotto il Lago
 
-> Solo master · Ultima modifica: 2026-11-22. **Pannello destro.** Tieni il [[Sessioni/Master/SES-01_Run_Sheet_La_Campana|run sheet]] a sinistra. I numeri coincidono: mentre leggi o descrivi a sinistra, qui trovi come rispondere alle azioni dei PG.
+> Solo master · Ultima modifica: 2026-11-30. Riferimento di approfondimento per procedure, reazioni e deviazioni. La conduzione resta nel [[Sessioni/Master/SES-01_Run_Sheet_La_Campana|run sheet]]; non è necessario affiancare le due note.
 
 [[#01 - Piazza|01 Piazza]] · [[#02 - Indagine|02 Indagine]] · [[#03 - Anagrafe e torre|03 Anagrafe e torre]] · [[#04 - Cripta|04 Cripta]] · [[#05 - Finali|05 Finali]]
 
@@ -29,7 +29,9 @@
 > [!note]- Nodo 2: strati, indizi, tentativi e alternativa
 > ![[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana#Nodo 2 - I residui]]
 
-**Nodo 3 · Municipio.** [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria|Ada]] confronta registro e insediamento. Se si fermano alla lacuna, indica le impronte sulla pagina seguente. Il frottage dà il nome di [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode|Elian]] e la scelta volontaria; il foglietto è nella rilegatura. Il sogno di [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]] conferma il gesto, non l'identità.
+**Nodo 3 · Municipio.** [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria|Ada]] confronta registro e insediamento. Se si fermano alla lacuna, indica le impronte sulla pagina seguente. Il frottage dà il nome di [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode|Elian]] e la scelta volontaria; il registro stesso è il token e Ada può portarlo con sé. Il sogno di [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]] conferma il gesto, non l'identità.
+
+**Anagrafe · pista distinta.** Prima di chiudere la scena, proponi il confronto della scheda di [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] con l'inventario dei fascicoli. Se rimandano, riproponilo nella convergenza, prima della discesa.
 
 > [!note]- Nodo 3: date, registro e testo del frottage
 > ![[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana#Nodo 3 - L'oblio]]
@@ -45,7 +47,7 @@
 
 ## 03 - Anagrafe e torre
 
-**Anagrafe:** 42 fascicoli attesi, 40 presenti. La scheda che porta [[PG/Il_Debito/PG-04_Nino_Varda_Il_Debito|Nino]] spiega il 014, non il 019. Non dare ancora un nome al 019. **Trasporto:** [[NPCs/NPC-01_Ivo_Il_Custode|Ivo]] offre la barca; [[NPCs/NPC-04_Alba_La_Battelliera|Alba]] e [[NPCs/NPC-09_Dario|Dario]] sono alternative. Prima del terzo rintocco la botola si può aprire, ma non si può scendere.
+**Anagrafe:** 42 fascicoli attesi, 40 presenti. La scheda che porta [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] spiega il 014, non il 019. Non dare ancora un nome al 019. **Trasporto:** [[NPCs/NPC-01_Ivo_Il_Custode|Ivo]] offre la barca; [[NPCs/NPC-04_Alba_La_Battelliera|Alba]] e [[NPCs/NPC-09_Dario|Dario]] sono alternative. Prima del terzo rintocco la botola si può aprire, ma non si può scendere.
 
 > [!note]- Nodo 4: confronto 014/019 e collegamento alla cripta
 > ![[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana#Nodo 4 - La sostituzione]]
@@ -77,7 +79,7 @@
 |---|---|
 | Scade la finestra senza offerta né Terza Via | L'oblio avanza; fuga ed evacuazione restano possibili. |
 | Consegna consapevole e volontaria | La vittima muore subito. L'acqua sale; la Terza Via resta possibile prima della scadenza. |
-| Quattro token e HND-02 | [[NPCs/NPC-07_La_Voce_Profonda|La Voce]] espone il costo. Se tutti i PG superstiti presenti accettano, pronunciano insieme Elian e offrono il fondamentale; se uno rifiuta, non si barra nulla. |
+| Quattro token e HND-02 | I PG entrano nel cerchio. [[NPCs/NPC-07_La_Voce_Profonda|La Voce]] espone a ciascuno il costo e chiede il consenso; se tutti i superstiti presenti accettano, il patto si spezza. Nessuna formula corale è richiesta; se uno rifiuta, non si barra nulla. |
 | La Terza Via riesce dopo un'offerta | L'acqua si ferma, il paese ricorda la vittima, nessuno risorge. I PG risalgono prima del crollo. |
 
 > [!info]- Evacuazione, rifiuto e tentativi di evitare il costo

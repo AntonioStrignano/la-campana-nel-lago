@@ -1,6 +1,6 @@
-# Tracker live - La Campana sotto il Lago
+  # Tracker live - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-19.
+> Ultima modifica: 2026-11-30.
 
 > Uso esclusivo del master. Contiene spoiler e stato dell'indagine; non consegnare ai giocatori.
 >
@@ -27,7 +27,7 @@
 |---|---|---|---|---|---|
 | 1. Il rito | Pronunciare un nome o designare una persona non basta: serve una consegna compresa e consenziente nel cerchio. | Silvio, La Voce: dà parola a chi non l'ha | Nastro nuovo annodato al polso di Mara secondo la consuetudine | Rendere accettabile una confessione | ☐ |
 | 2. I residui | I segni sono residui di persone sacrificate in passato, non designazioni future; Tomaso lo sa. | Marta, Il Ritorno: ciò che torna è ciò che è già stato dato | Chiave della casa di Marta (custodita da Gemma) | Descrivere una casa che non c'è più | ☐ |
-| 3. L'oblio | Elian si offrì volontariamente; Tomaso ne rimosse il primo record. | Ada, La Memoria: tiene il conto che altri hanno cancellato | Foglietto: «Non correggere. Chiediti perché manca.» | Non cancellare una contraddizione | ☐ |
+| 3. L'oblio | Elian si offrì volontariamente; Tomaso ne rimosse il primo record. | Ada, La Memoria: tiene il conto che altri hanno cancellato | Registro originale delle consegne, con il primo record strappato | Non cancellare una contraddizione | ☐ |
 | 4. La sostituzione | Nino era il designato, ma in cripta fu consegnata un'altra persona; sostituire il designato non impedì il sacrificio. | Nino, Il Debito all'anagrafe; Elio, La Promessa in cripta | Ciondolo a tre onde sul corpo in cripta | Mantenere una promessa impossibile / ricevere un aiuto non ripagabile | ☐ |
 
 I token escono dal puzzle o dalla fonte alternativa del nodo e si depongono al centro del cerchio; vedi [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio]]. HND-02 contiene un segno per nodo; una riga sbiadita indica il token mancante.
@@ -56,7 +56,7 @@ Per il significato dei ruoli dei PG e i dettagli noti o da definire su identità
 
 ### Nodo 2 - I residui
 
-- **Premessa:** circa 25 anni fa, dopo il sacrificio, il campanello di una bicicletta rimasta nella casa di Marta cominciò a suonare da solo a intervalli, anche di notte; il vicinato lo sentì. Tomaso lo proclamò «il segno che chiama: il prossimo è già scelto». Marta riconobbe il suono in assemblea e disse che non indicava nessuno; il villaggio, che ha dimenticato cosa disse, la prese per pazza e Tomaso la fece allontanare. Il campanello smise quando la casa fu demolita; la bici è rimasta sotto le macerie del lotto, nel Borgo Vecchio. Nessun dettaglio indica a chi apparteneva né che fosse di un bambino.
+- **Premessa:** nel ciclo del 19/11/1002 il villaggio offrì Lia, la figlia piccola di Marta. Dopo il sacrificio, il campanello della sua bicicletta, rimasta nella casa di Marta, cominciò a suonare da solo a intervalli, anche di notte; il vicinato lo sentì. Tomaso lo proclamò «il segno che chiama: il prossimo è già scelto». Marta riconobbe il suono in assemblea e disse che non indicava nessuno; nel 1003 Tomaso ordinò che lasciasse Varda, con il sostegno degli anziani e senza opposizione della comunità. Il villaggio dimenticò la protesta e la prese per pazza, senza incolparla. Il campanello smise quando la casa fu demolita; la bici è rimasta sotto le macerie del lotto, nel Borgo Vecchio. Nessun dettaglio indica a chi appartenesse né che fosse di una bambina.
 - **Innesco:** dopo il primo rintocco Gemma, che in piazza ha visto come i PG hanno gestito la scena di Mara, saluta Marta in pubblico e offre ai PG un secondo spunto di riflessione: riferisce cosa disse Tomaso allora («Il segno chiama. Il prossimo è già scelto») e li porta al lotto, lontano dagli sguardi delle anziane. Non sa a chi appartenesse la bici; sa che il suono veniva dalla casa di Marta e che smise quando la abbatterono.
 - **Il lotto:** solo macerie. Un cerchio di ruota arrugginito spunta dal cumulo; accanto un anello di pietra (il pozzetto) e un tratto di muretto. Nessuno ha mai osato toccarlo. Marta si sente attirata: ricorda che c'era una casa e poco altro.
 - **Clue core, senza tiro:** il campanello suonava da una bici che stava nella casa di Marta; il segno rimanda a qualcosa che c'era già, non a una nuova designazione. Gemma riferisce la formula usata allora da Tomaso, la stessa che usa oggi; Dario ricorda che Marta contestò il segno e che Tomaso la fece allontanare. I PG possono collegare questi fatti alla manipolazione dei residui senza cercare una nuova prova o ottenere una confessione.
@@ -97,13 +97,13 @@ Per il significato dei ruoli dei PG e i dettagli noti o da definire su identità
 | 15 | JM-09741015-01 | 19/11/1023, 03:01 |
 | 16 | PR-09860903-01 | 19/05/1025, 02:17 |
 - **Nota master:** la quarta riga è Nino, nato il 02/06/0993 e quasi quattordicenne alla consegna; la sua scheda anagrafica porta il codice NV-09930602-01 ed è il fascicolo 014. Gli altri codici sono riempitivo e non corrispondono a PNG canonici.
-- **Clue core, senza tiro:** manca intenzionalmente una registrazione all'inizio della serie. Il frottage rivela che riguardava Elian, che entrò nel cerchio per sua volontà e che Tomaso richiuse il passaggio. La rimozione è umana; non occorre dedurre una formula precisa né identificare chi abbia lasciato il foglietto.
-- **Puzzle collaborativo:** Ada confronta la data d'insediamento, la cadenza dei cicli e le date dei sedici record. Il gruppo nota il ciclo mancante in testa al registro; la prima pagina è stata strappata, ma la successiva conserva le impronte del testo. Se Ada o il gruppo decide di fare un frottage, il master descrive la traccia e legge: «Elian Varda. Entrato nel cerchio per sua volontà. Io, Tomaso, ho richiuso il passaggio.» Non servono materiali fisici.
-- **Materiali:** registro delle consegne con sedici righe leggibili, codici e date; atto pubblico di insediamento datato 19/05/1001; la pagina strappata è HND-02, nascosta da Tomaso in cripta. In seguito è stata strappata da HND-02 la riga sulla scelta di Elian: il frammento è perduto, ma la pagina seguente del registro conserva le impronte del resoconto originario. Ivo aggiunse le note marginali e il retro dopo la rimozione della pagina, quindi non compaiono nel frottage. Il foglietto-token, «Non correggere. Chiediti perché manca.», è piegato nella rilegatura.
+- **Clue core, senza tiro:** manca intenzionalmente una registrazione all'inizio della serie. Il frottage rivela che riguardava Elian, che entrò nel cerchio per sua volontà e che Tomaso richiuse il passaggio. La rimozione è umana; non occorre dedurre una formula precisa.
+- **Puzzle collaborativo:** Ada confronta la data d'insediamento, la cadenza dei cicli e le date dei sedici record. Il gruppo nota il ciclo mancante in testa al registro; la prima pagina è stata strappata, ma la successiva conserva le impronte del testo. Se Ada o il gruppo decide di fare un frottage, il master descrive la traccia e legge: «Elian Varesi. Entrato nel cerchio per sua volontà. Io, Tomaso, ho richiuso il passaggio.» Non servono materiali fisici.
+- **Materiali:** registro delle consegne rilegato, con sedici righe leggibili, codici e date; atto pubblico di insediamento datato 19/05/1001; la pagina strappata è HND-02, nascosta da Tomaso in cripta. In seguito è stata strappata da HND-02 la riga sulla scelta di Elian: il frammento è perduto, ma la pagina seguente del registro conserva le impronte del resoconto originario. Ivo aggiunse le note marginali e il retro dopo la rimozione della pagina, quindi non compaiono nel frottage. Il registro è un volume sottile e trasportabile.
 - **Hint:** richiama il terzo segno di HND-02 senza richiedere che sia già stato trovato: «Il conto rimane, ma quale registrazione manca?» Se serve, indirizza al frottage: «La pagina strappata era appoggiata a quella successiva: guarda cosa ha lasciato.»
 - **Anagrafe e Nodo 4:** l'indagine all'anagrafe è la prima fase del Nodo 4, non una fonte alternativa del Nodo 3. Si svolge dopo il secondo rintocco e prima della discesa in cripta.
 - **Sogno di Mara:** se Ada le chiede cosa ricorda, Mara può riferire un frammento ricorrente: una figura impaurita capisce cosa accetta ed entra nel cerchio. Il sogno non offre nome, volto o storia completa; corrobora la volontarietà.
-- **Token:** il foglietto con la frase «Non correggere. Chiediti perché manca.» si trova nella rilegatura accanto alla pagina del frottage. Il suo uso e l'eventuale confronto con Ivo restano scelta del giocatore di Ada.
+- **Token:** il registro delle consegne stesso. Dopo il frottage, rendi evidente che Ada può prenderlo e portarlo con sé; non c'è un foglietto separato da cercare o raccogliere. Non serve un tiro.
 - **HND-02:** il suo conteggio «Diciassette giù, sedici su» riguarda la notte originaria, non il registro cumulativo delle consegne. Riprende il tema del conto e del nome mancante e aggiunge che la cancellazione nacque dalla paura di ricordare.
 
 ### Nodo 4 - La sostituzione
@@ -151,7 +151,7 @@ Segna una fonte come chiusa solo dopo il fallimento previsto. Il terzo rintocco 
 ## Finestra del terzo rintocco
 
 - Con HND-02 e un solo nodo mancante, fai recuperare la fonte più vicina ancora accessibile entro la finestra (circa 20 minuti). Risolvi il passaggio essenziale, non tutta la scena.
-- Se manca il Nodo 3, serve ancora il registro: se riescono a raggiungerlo in tempo, fai trovare le impronte e il foglietto nella rilegatura, senza tiro. HND-02 indica cosa cercare, ma non sostituisce il frottage; l'anagrafe appartiene al Nodo 4.
+- Se manca il Nodo 3, serve ancora il registro: se riescono a raggiungere il municipio in tempo, fai trovare le impronte senza tiro. Il registro stesso è il token; non c'è un foglietto separato. HND-02 indica cosa cercare, ma non sostituisce il frottage; l'anagrafe appartiene al Nodo 4.
 - Per pressione, rito ed esiti usa il [[Sessioni/Master/SES-01_Run_Sheet_La_Campana|run sheet]].
 
 | Passaggio | Ora/scena | Manifestazione della Voce | Nodo o fonte coinvolta |

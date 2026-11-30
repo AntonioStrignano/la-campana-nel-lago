@@ -1,6 +1,6 @@
 # Dialoghi e scene - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-19.
+> Ultima modifica: 2026-11-30.
 
 > Categoria: supporto alle scene. Pubblico: master. Le battute sono modulari: usane una o due e lascia rispondere i giocatori. Per i testi da leggere usa [[Sessioni/Handout/HND-01_Testualita_La_Campana]].
 
@@ -26,7 +26,7 @@
 ### Se chiedono della Terza Via
 
 - «Non basta rompere la campana. Dovete ricordare ciò che la campana tiene insieme.»
-- «Il nome di Elian non basta se resta nella bocca di una persona sola.»
+- «Ricordare il nome è solo l'inizio. Dovete capire che cosa avete lasciato fuori dalla storia.»
 - Non rivelare il costo dei ricordi prima della scena con la Voce.
 
 ### Se Ada mostra le omissioni
@@ -47,7 +47,7 @@
 - «Quando entra nel cerchio perde il nome. La prima ondata la prende; se il patto non si spezza, l'acqua riempirà la cripta allo scadere della finestra.»
 - Se si offre: «Potrei farlo. Ma non userò il mio rimorso come prova che merito di essere dimenticato.»
 
-## Mara Varda, la Persona Designata
+## Mara Varesi, la Persona Designata
 
 ### In assemblea
 
@@ -97,7 +97,7 @@
 ### Formula del segno (allora e oggi)
 
 - «Il segno chiama. Il prossimo è già scelto.»
-- È la frase usata da Tomaso nell'assemblea su Mara e riferita da Gemma come quella detta 25 anni fa. L'eco genera sospetto; non è una prova.
+- È la frase usata da Tomaso nell'assemblea su Mara e riferita da Gemma come quella detta nel 1002. L'eco genera sospetto; non è una prova.
 
 ### Se difende la designazione
 
@@ -156,7 +156,7 @@
 
 - Si alzano dall'ossario quando il gruppo entra nella cripta o disturba il sigillo. Sono pochi, lenti e convinti che l'offerta li libererà dalla fame.
 - Usa uno scontro breve e interrompilo quando non aggiunge più una scelta interessante. Non trasformarlo in una boss fight.
-- Dopo il combattimento, il corpo associato al fascicolo 019 porta il ciondolo con tre onde e il nastro troppo largo. Elio e Nino riconoscono la forma e una familiarità incompleta; Alba si chiede perché siano tre onde. Nessuno collega il corpo alla famiglia prima del true ending.
+- Dopo il combattimento, il corpo associato al fascicolo 019 porta l'unico ciondolo fisico con tre onde e il nastro troppo largo. Elio ricorda Alba che gli mostrava un oggetto simile, ma non ne possiede una copia; Nino non porta un secondo ciondolo. Alba si chiede perché siano tre onde. Nessuno collega il corpo alla famiglia prima del true ending.
 
 ## Note correlate
 

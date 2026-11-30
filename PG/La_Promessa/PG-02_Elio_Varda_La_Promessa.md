@@ -21,7 +21,7 @@ Elio è cresciuto a Varda con sua madre Alba e il fratello minore Nino. Ha impar
 ## Legami
 
 - **Nino:** fratello minore. Elio gli ha promesso di non lasciarlo solo.
-- **Alba:** madre; il suo modo di chiudere il ciondolo di bronzo è un'immagine rimasta senza contesto.
+- **Alba:** madre; ricorda che custodiva un ciondolo di bronzo, ma Elio non ne possiede una copia e non sa a chi appartenesse.
 
 ## Desiderio e paura
 
@@ -32,7 +32,7 @@ Elio è cresciuto a Varda con sua madre Alba e il fratello minore Nino. Ha impar
 
 - **Contesto:** scegliere sempre la porta da cui tutti possono uscire.
 - **Ricordo I:** una filastrocca per calmare qualcuno durante un temporale; dopo il primo rintocco resta solo il ritmo.
-- **Ricordo II:** Alba che chiude il ciondolo nel suo pugno; dopo il secondo rintocco resta l'oggetto, non l'urgenza.
+- **Ricordo II:** Alba che mostra un ciondolo di bronzo; dopo il secondo rintocco resta l'immagine, non il motivo per cui glielo mostrava.
 - **Ricordo III:** Nino addormentato accanto a lui dopo la promessa di non lasciarlo solo.
 - **Ricordo fondamentale:** scegliere di mantenere una promessa impossibile mentre una voce amata chiede di restare.
 

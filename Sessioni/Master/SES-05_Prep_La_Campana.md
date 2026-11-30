@@ -1,6 +1,6 @@
 # Prep master - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-19.
+> Ultima modifica: 2026-11-30.
 
 > Categoria: preparazione pre-sessione. Pubblico: master. Usa il canone in [[Sessioni/Master/SES-00_Andamento]] e non condividere le note con spoiler.
 
@@ -14,7 +14,7 @@
 
 ## Decisioni ancora necessarie
 
-- **Schede Shadowdark livello 0:** [cinque pregenerati A4](../Giocatori/PG-10_Pregenerati_Stampa.html). Regole della one-shot: point buy da 22, array 14/14/12/10/10/8, PF pari a 5 + MOD COS e dotazione assegnata; nessuna classe. I costi da 8 a 14 sono 0/1/2/3/4/5/7.
+- **Materiali PG:** il [fascicolo meccanico A4](../Giocatori/PG-10_Pregenerati_Stampa.html) e le cinque pagine di background narrativo elencate nell'[[PG/INDICE_PG_La_Campana|indice PG]]. Consegna a ogni giocatore entrambi i fogli del proprio personaggio. Regole della one-shot: point buy da 22, array 14/14/12/10/10/8, PF pari a 5 + MOD COS e dotazione assegnata; nessuna classe. I costi da 8 a 14 sono 0/1/2/3/4/5/7.
 - **Nemici:** due resti annegati nel run sheet. Il portatore del ciondolo chiude il Nodo 4 insieme al fascicolo 019.
 
 ## Materiali da avere aperti
@@ -26,16 +26,17 @@
 - [[Sessioni/Master/SES-06_Verita_La_Campana]] — segreti completi.
 - [[Sessioni/Master/SES-07_Dialoghi_La_Campana]] — battute modulari, quando disponibili.
 - [[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana]] — fonti e stati dei nodi.
+- [[Sessioni/Master/INDICE_Scene_La_Campana]] — percorso di conduzione per scene.
 - [[Sessioni/Handout/INDICE_Sessioni_Handout]] — testi e documenti da consegnare.
 - [[Sessioni/Giocatori/INDICE_Sessioni_Giocatori]] — guida safe, quando disponibile.
 
 ## Checklist pre-sessione
 
-- [ ] Stampare e assegnare i pregenerati per il numero effettivo di giocatori.
+- [ ] Stampare e assegnare scheda meccanica e background narrativo per ogni PG presente.
 - [ ] Tenere a vista il blocco dei resti nel run sheet e i due reperti separati.
 - [ ] Concordare temi da escludere o velare e un segnale per fermare o modificare una scena.
-- [ ] Chiedere ai giocatori di leggere la guida safe e prendere visione del ricordo fondamentale già scritto sulla propria scheda, rispettando la possibilità di sostituirlo per i limiti concordati.
-- [ ] Tenere distinti i tre ricordi ordinari dal ricordo fondamentale: Ricordi I, II e III vengono ceduti ai rispettivi rintocchi; il fondamentale si offre solo volontariamente nella Terza Via.
+- [ ] Chiedere ai giocatori di leggere la guida safe e concordare eventuali passaggi del background da modificare, velare o non cancellare.
+- [ ] I passaggi sono ricordi già posseduti, senza caselle o ordine da sbloccare. Il master tiene riservato quale passaggio può essere offerto nella Terza Via e ne chiarisce il costo prima di chiedere il consenso.
 - [ ] Tenere a vista il tracker: il Nodo 4 è definito. Annotare durante il primo playtest eventuali stalli sui clue core.
 - [ ] Tenere HND-02 separato dai quattro nodi; il costo dei ricordi viene rivelato dalla Voce solo prima della scelta.
 - [ ] Preparare il foglio live con ora d'inizio, rintocchi, nodi, HND-02, spotlight e tempo della finestra finale.
@@ -44,14 +45,14 @@
 ## Apertura al tavolo
 
 1. Leggi i limiti e le aspettative dalla guida giocatori; non chiedere ai partecipanti di giustificare un limite.
-2. Fai stabilire un legame condiviso e un motivo per cui i PG sono presenti all'assemblea, senza anticipare le verità master.
+2. Leggi il riepilogo delle conoscenze iniziali in SES-13. Fai stabilire un legame condiviso e un motivo per cui i PG sono presenti all'assemblea, senza anticipare le verità master.
 3. Leggi l'incipit da HND-01. I PG iniziano in piazza; prima della sessione non si sente alcun rintocco.
 4. Lascia che Mara, Silvio e Tomaso presentino il conflitto. Dopo il nastro, conduci la scena sociale del Nodo 1 come da SES-08: nessun tiro o materiale preparato, non chiamarla puzzle e non rivelare la procedura del rito. Non far scegliere il gruppo prima che Mara abbia potuto parlare.
 5. Usa i tempi della prep come orientamento: nessun rintocco interrompe una scelta o un conflitto.
 
 ## Verifica di prontezza
 
-La sessione è pronta da condurre quando il livello Shadowdark è deciso, le schede e il nemico sono utilizzabili, le quattro fonti e HND-02 sono presenti, la guida safe è condivisa e il run sheet può essere seguito senza improvvisare una procedura centrale. Dopo il gioco, usa [[Sessioni/Post-sessione/SES-02_Debrief_La_Campana]] per valutare spotlight, climax, scelta morale, stalli e feedback.
+La sessione è pronta da condurre quando il livello Shadowdark è deciso, i fogli meccanici e narrativi sono assegnati, il nemico è utilizzabile, le quattro fonti e HND-02 sono presenti, la guida safe è condivisa e il run sheet basta a condurre senza improvvisare procedure centrali o affiancare pannelli. Dopo il gioco, usa [[Sessioni/Post-sessione/SES-02_Debrief_La_Campana]] per valutare spotlight, climax, scelta morale, stalli e feedback.
 
 ## Note correlate
 

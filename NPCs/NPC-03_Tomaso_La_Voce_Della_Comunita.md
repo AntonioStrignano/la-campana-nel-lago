@@ -1,6 +1,6 @@
 # Tomaso Riva, sindaco di Varda
 
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 ## Domande e risposte
 
@@ -22,7 +22,7 @@ Se i PG portano prove dall'indagine, ammette che conosceva i sacrifici passati e
 
 ### Tomaso - Perché hai esiliato Marta?
 
-Ammette di averla fatta allontanare dopo che contestò il segno; sostiene di aver evitato una rivolta. Se Marta lo confronta: «Hai detto che il segno non indicava nessuno. Ti ho sentita. Ho scelto di non ascoltarti.» Sa di aver difeso anche il proprio potere.
+Ammette di aver ordinato il suo allontanamento nel 1003, dopo che contestò il segno; gli anziani sostennero la decisione e la comunità non si oppose. Marta non partì di sua volontà. Se lo confronta, dice: «Hai detto che il segno non indicava nessuno. Ti ho sentita. Ho scelto di non ascoltarti.» Non si sono parlati dal suo esilio; «A Varda c'è sempre posto per te» è la prima frase che le rivolge, in pubblico, quando lei torna nel 1026. È una leccata di culo deliberata per tenerla visibile e vicina, non un gesto di riconciliazione. Sa di aver difeso anche il proprio potere.
 
 ### Tomaso - Chi era Elian?
 
@@ -39,7 +39,7 @@ Può essere offerto solo se dice la verità davanti al villaggio e accetta consa
 ## Scheda 30 secondi
 - Ruolo in storia: sindaco di Varda e decisore politico della risposta al ritorno della campana
 - Voce/atteggiamento: lucida, pratica, affettuosa con i bambini e spietata quando parla dei numeri
-- Legame con i PG: conosce Marta (Il Ritorno) da prima dell'esilio; la fece esiliare dopo che aveva riconosciuto nel segno il suono della bicicletta di sua figlia Lia e detto che non indicava nessuno. Ora finge accoglienza per tenerla vicina e controllarla
+- Legame con i PG: conosce Marta (Il Ritorno) da prima dell'esilio; ordinò che lasciasse Varda nel 1003 dopo la sua protesta. Non si sono più parlati fino al suo ritorno nel 1026, quando Tomaso le dice in pubblico «A Varda c'è sempre posto per te» per tenerla sotto controllo
 - Obiettivo immediato: proporre Mara all'assemblea sulla base dei segni e sostenerne la consegna assumendosene pubblicamente la responsabilità
 - Segreto utile: Elian era il suo compagno; ricorda il nome di Elian ma non il suo volto. Mara è l'ultima parente di Elian e Tomaso manipola la designazione su di lei
 - Vincolo della Voce: Tomaso ricorda i sacrificati e i residui da cui nascono gli indizi perché fu lui a rompere il sigillo originario; il villaggio non conserva quei ricordi
@@ -102,7 +102,7 @@ Può essere offerto solo se dice la verità davanti al villaggio e accetta consa
 - [[Sessioni/Master/SES-00_Andamento]]
 - [[PG/Il_Ritorno/PG-05_Marta_Lodi_Il_Ritorno]]
 - [[PG/La_Voce/PG-03_Silvio_Serra_La_Voce]]
-- [[PG/Il_Debito/PG-04_Nino_Varda_Il_Debito]]
+- [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito]]
 - [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria]]
-- [[PG/La_Promessa/PG-02_Elio_Varda_La_Promessa]]
+- [[PG/La_Promessa/PG-02_Elio_Venturi_La_Promessa]]
 - [[NPCs/NPC-02_Mara_La_Persona_Designata]]

@@ -1,6 +1,6 @@
 # Andamento - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-19.
+> Ultima modifica: 2026-11-30.
 
 > Categoria: canone della sessione. Pubblico: master. Contiene spoiler. Legami: [[PG/INDICE_PG_La_Campana]], [[NPCs/INDICE_NPC]], [[Sessioni/Master/SES-06_Verita_La_Campana]], [[Oggetti/OBJ-01_La_Campana]].
 >
@@ -11,6 +11,25 @@
 I PG iniziano in piazza, durante un'assemblea convocata da Tomaso. Il lago si sta prosciugando a ogni rintocco: la campana segnala l'indebolimento del sigillo, non sceglie nessuna vittima e nessun nome è inciso da nessuna parte. Tutto il materiale di Varda si gioca nel villaggio fino al terzo rintocco; solo dopo si scende nella cripta.
 
 La data pubblica dell'insediamento di Tomaso come sindaco è il 19 maggio 1001. La cadenza di diciotto mesi tra i cicli è nota nel paese; Ada può confrontarla con le date del registro delle consegne. Prima del terzo rintocco, l'indagine al municipio avvia il Nodo 4: Nino riconosce la propria scheda nell'anagrafe e resta una seconda assenza. Dopo il terzo rintocco, il nodo si chiude in cripta: i PG vedono le tre onde durante lo scontro e collegano il 019 al portatore.
+
+## Conoscenze iniziali dei PG
+
+Prima dell'assemblea, non trattare come misteri il ruolo pubblico di Ivo, la consuetudine del rito o l'esistenza dell'anagrafe. I personaggi possono saperne quanto segue:
+
+- **Il rito:** a Varda si ripete ogni diciotto mesi. La comunità discute chi offrire; il Custode conduce la procedura e al designato viene legato un nastro. Quello che la piazza racconta del rito è tradizione, non una garanzia sull'esito né prova che la persona abbia acconsentito.
+- **Ivo:** è il Custode e ha guidato i passaggi degli anni precedenti. Elio e Nino lo conoscono anche come padre; Ada come mentore. Non dare per scontato che tutti sappiano gli stessi dettagli familiari.
+- **Tomaso:** è sindaco dal 19 maggio 1001. Da allora Varda tiene un'anagrafe cartacea per censire abitanti e cambi di residenza; codici e numeri di fascicolo sono procedure amministrative note, non indizi di per sé.
+- **Cosa resta da scoprire:** perché l'anagrafe ha fascicoli mancanti, cosa dice il registro delle consegne e che cosa accadde alle persone dimenticate. Non anticipare nomi, sostituzioni o responsabilità.
+
+All'apertura chiedi se il personaggio viveva a Varda, è tornato dopo un periodo fuori o conosce il luogo solo attraverso il gruppo. Una risposta diversa modifica i dettagli personali, non il minimo comune qui sopra.
+
+| PG | Conoscenza personale da dare per acquisita |
+|---|---|
+| Ada | Ivo è il suo mentore; Mara custodisce i registri civici correnti. Ada ha studiato la storia di Varda, ma non ha avuto accesso a tutti i registri antichi. |
+| Elio | Ivo e Alba sono i suoi genitori; Nino è il fratello minore. Dopo la partenza di Nino, Elio gli promise che non lo avrebbe lasciato solo. |
+| Silvio | La comunità si fida di lui come mediatore; Mara gli ha chiesto di testimoniare la propria posizione senza decidere al posto suo. |
+| Nino | Alba lo fece partire da Varda a tredici anni senza spiegargli perché. Ha con sé la scheda anagrafica 014, ma non ne conosce il significato. |
+| Marta | Fu costretta a lasciare Varda nel 1003 dopo aver contestato Tomaso. È tornata da sola; non parlava con Tomaso dal suo allontanamento. |
 
 Durante l'assemblea Tomaso annoda al polso di Mara una striscia di stoffa nuova, secondo la consuetudine usata per ogni designato. Quando la scena del Nodo 1 inizia, Mara chiede a Silvio di richiamare l'attenzione, poi dichiara che il suo silenzio non è consenso e racconta la superstizione del nodo. Se Silvio coglie che la piazza sta trasformando paura e tradizione in un dovere che Mara non ha scelto, Mara scioglie il nodo, gli affida la striscia e confida a Silvio che non vuole offrirsi ma si sente obbligata; altrimenti la trattiene. Se Silvio rifiuta di richiamare l'attenzione, Mara lo fa da sola e gli offre comunque il turno interpretativo. Sciogliere il nodo non provoca effetti soprannaturali; la conseguenza è la reazione sociale della piazza. La scena non rivela la procedura del rito. Se il nastro viene trattenuto, i PG possono tornare a chiederlo dopo che HND-02 ne mostra l'importanza.
 
@@ -95,7 +114,7 @@ Se il good ending viene seguito dalla Terza Via prima della scadenza, gli esiti 
 4. **Il corpo e il Nodo 4.** Durante lo scontro uno dei resti esita: mostra il ciondolo di bronzo con tre onde e il nastro troppo largo. Il ciondolo è il token, recuperabile anche quando il resto cade. Sullo stesso corpo il fascicolo 019 spiega la seconda assenza dell'anagrafe e può rivelare il nome Nera, non la parentela. Il codice 014 di Nino e il nastro mostrano che Nino era il designato ma fu consegnata un'altra persona. Alba si chiede solo perché le onde siano tre.
 5. **L'avatar.** Presenza nell'aria, voci dei sacrificati. La Voce è l'avatar di una divinità antica e dimenticata.
 6. **Costo.** La Voce chiarisce quale Ricordo fondamentale perderebbe ogni PG che accetta la Terza Via. Ricordo III è già stato ceduto al terzo rintocco e non viene offerto in cambio di una persona.
-7. **Dichiarazione.** I PG pronunciano il nome di Elian e dichiarano i nodi sciolti. Ogni PG superstite presente in cripta deve offrire volontariamente il ricordo fondamentale scritto sulla propria scheda; nessuno può pagare per un assente. Se anche uno rifiuta, il true ending fallisce e restano aperti gli altri esiti.
+7. **Consenso.** Con i quattro token al centro, i PG che vogliono tentare la Terza Via entrano nel cerchio. La Voce chiarisce a ciascuno quale ricordo fondamentale perderebbe e chiede il consenso individuale; nessuno può decidere per un assente. Se anche uno rifiuta, nessuno perde il ricordo e restano aperti gli altri esiti. Non serve recitare una formula o pronunciare insieme il nome di Elian.
 8. **Chiusura.** L'avatar è eliminato (la divinità continua a esistere nella mitologia, non più lì). La torre crolla nel lago; la campana resta sul fondo, spaccata e muta, recuperabile ma incapace di suonare.
 9. **Epilogo.** Il lago resta lago. Davanti a ogni PG sboccia un fiore, poi nontiscordardime fioriscono sulla riva e in tutto il villaggio. Tutti ricordano la storia e le persone dimenticate; ogni PG ricorda tutto tranne il ricordo fondamentale che ha offerto, che resta perduto.
 
@@ -130,7 +149,7 @@ Per ogni PNG: stato, cosa fa, leva dei PG, record da segnare live.
 | Convergenza | Resta vago anche davanti alle prove | Non conferma né smentisce la ricostruzione prima che il patto si spezzi; se sopravvive, dopo il true ending confessa ad Alba le proprie azioni, senza pronunciare il nome né spiegare il motivo più ampio della campagna | Usare ciondolo, codice di Nino e fascicolo 019 | ☐ |
 | 3° rintocco | Pronto | Guida il ramo scelto se accettato | Accettarlo o rifiutarlo | ☐ |
 
-### Mara Varda
+### Mara Varesi
 | Step | Stato | Cosa fa | I PG possono | Record |
 |---|---|---|---|---|
 | 0 | Designata, sotto gli occhi di tutti | Siede in piazza | Parlarle prima di Tomaso | ☐ |
@@ -207,13 +226,17 @@ I rintocchi fanno perdere dettagli alla comunità, ma non cancellano automaticam
 
 | Figura | Prima | Ai rintocchi | Rivelazione o limite |
 |---|---|---|---|
-| Elian | Morto; resta nei conteggi, nelle note e nel nome cancellato. | Non agisce né ricorda in scena; i clue ne ricostruiscono la scelta volontaria. | Il nome pronunciato insieme nella cripta viene udito dal villaggio; non gli si attribuisce una voce diretta. |
+| Elian | Morto; resta nei conteggi, nelle note e nel nome cancellato. | Non agisce né ricorda in scena; i clue ne ricostruiscono la scelta volontaria. | Quando il patto si spezza, il villaggio recupera la memoria condivisa di Elian; non gli si attribuisce una voce diretta. |
 | Nera | Morta e cancellata; restano il ciondolo, il fascicolo 019 e un vuoto familiare. | Nessuna memoria completa riaffiora ai primi due rintocchi; il nome può essere letto sulla scheda in cripta senza ricostruire la parentela. | La storia e i legami tornano simultaneamente solo quando il patto si spezza. |
 | Voce Profonda | Entità legata al sigillo; non seleziona vittime. | Restituisce frammenti di sacrifici passati; ogni nodo scoperto aumenta la presenza, non la precisione di una presunta designazione. | Il terzo rintocco prende Ricordo III; nella cripta la Voce chiarisce il costo volontario del Ricordo fondamentale. |
 
 ## Esilio di Marta (canone)
 
-Circa 25 anni fa, prima di Nera, il villaggio offrì Lia, figlia piccola di Marta, e la dimenticò. Il residuo lasciato dalla Voce fu il campanello della sua bicicletta, rimasta in casa, che prese a suonare da solo anche di notte; Tomaso lo presentò come designazione («il segno chiama, il prossimo è già scelto»). Marta riconobbe il suono senza sapere perché e disse in assemblea che non indicava nessuno. Provò a fermare il rito, condotto da Ivo, già Custode. Il villaggio dimenticò ciò che aveva detto: la prese per pazza e Tomaso la fece allontanare per proteggere la procedura. La sua casa fu chiusa dall'esterno; il campanello smise quando fu demolita e la bici è rimasta sotto le macerie. Il villaggio non la incolpa: ricorda solo una donna strana che se n'è andata, e Tomaso dice che Varda ha ancora un posto per lei. Tomaso finge accoglienza; Gemma e Dario le sono vicini. Nel true ending ricorda Lia.
+Nel ciclo del **19 novembre 1002**, il villaggio offrì Lia, la figlia piccola di Marta, e la dimenticò. Nei mesi successivi il campanello della sua bicicletta, rimasta in casa, prese a suonare da solo anche di notte; Tomaso lo presentò come una nuova designazione («il segno chiama, il prossimo è già scelto»). Marta riconobbe il suono senza sapere perché e disse in assemblea che non indicava nessuno. Provò a fermare il rito, condotto da Ivo, già Custode.
+
+Nel **1003**, dopo mesi di protesta e di campanello, Tomaso ordinò che Marta lasciasse Varda; gli anziani sostennero la decisione e la comunità non si oppose. Non fu una partenza volontaria. Il villaggio dimenticò ciò che Marta aveva detto e la prese per pazza, senza incolparla. La sua casa fu chiusa dall'esterno; il campanello smise quando venne demolita e la bici rimase sotto le macerie. Da allora Marta e Tomaso non si sono parlati.
+
+Durante l'esilio Marta sposò **Giorgio Lodi**, vivo e residente fuori Varda. È al corrente che Marta è tornata da sola per affrontare il proprio passato; non è coinvolto nei fatti del villaggio e non è una fonte d'indizi. Alla prima assemblea del suo ritorno, nel 1026, Tomaso le dice in pubblico: «A Varda c'è sempre posto per te.» È una mossa per tenerla sotto controllo, non un'accoglienza sincera né una riparazione. Gemma e Dario le sono rimasti vicini. Nel true ending Marta ricorda Lia.
 
 ## Abitanti casuali (d20)
 

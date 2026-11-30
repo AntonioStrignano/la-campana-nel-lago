@@ -1,6 +1,6 @@
 # Ada Ferri - La Memoria
 
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 > Pubblico: misto. La sezione **Segreto del master** non va consegnata ai giocatori.
 
@@ -53,6 +53,6 @@ Ivo ha riconosciuto in Ada gesti di Nera e l'ha trasformata inconsapevolmente ne
 - [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita]]
 - [[Sessioni/Master/SES-00_Andamento]]
 - [[NPCs/NPC-02_Mara_La_Persona_Designata]]
-- [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode]]
+- [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode]]
 - [[NPCs/NPC-06_Nera]]
 - [[PG/INDICE_PG_La_Campana]]

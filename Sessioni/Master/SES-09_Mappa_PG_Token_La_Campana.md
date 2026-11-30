@@ -1,5 +1,7 @@
 # Mappa PG, ruoli e token - La Campana sotto il Lago
 
+> Ultima modifica: 2026-11-30.
+
 > Uso esclusivo del master. Contiene spoiler; non consegnare ai giocatori.
 >
 > Questa mappa separa il ruolo narrativo del PG dal nodo investigativo, dal token fisico e dal ricordo fondamentale offerto nella Terza Via. Le informazioni non definite dal canone sono marcate **Da definire**.
@@ -8,10 +10,10 @@
 
 | PG | Ruolo nel one-shot | A cosa si riferisce in questa storia | Nodo | Token | Ricordo fondamentale offerto |
 |---|---|---|---|---|---|
-| Ada Ferri - La Memoria | Riconosce omissioni e contraddizioni nei registri, mettendo in discussione la versione ufficiale e il controllo di Ivo. | Il costo del cancellare una persona dalla memoria collettiva e dai documenti. | 3. L'oblio | Foglietto non firmato: «Non correggere. Chiediti perché manca.» | Ivo le insegna a non cancellare una contraddizione prima di averla capita. |
-| Elio Varda - La Promessa | Affronta Ivo e decide cosa significhi mantenere una promessa fatta per proteggere un'altra persona. | La promessa originariamente rivolta a Nera e poi spostata su Nino. | 4. La sostituzione | Ciondolo di bronzo con tre onde, condiviso con Nino. | Mantenere una promessa impossibile mentre una voce amata chiede di restare. |
+| Ada Ferri - La Memoria | Riconosce omissioni e contraddizioni nei registri, mettendo in discussione la versione ufficiale e il controllo di Ivo. | Il costo del cancellare una persona dalla memoria collettiva e dai documenti. | 3. L'oblio | Registro originale delle consegne, con il primo record strappato | Ivo le insegna a non cancellare una contraddizione prima di averla capita. |
+| Elio Venturi - La Promessa | Affronta Ivo e decide cosa significhi mantenere una promessa fatta per proteggere un'altra persona. | La promessa originariamente rivolta a Nera e poi spostata su Nino. | 4. La sostituzione | Unico ciondolo fisico: sul corpo in cripta; Elio ne ricorda uno mostrato da Alba, ma non ne possiede una copia. | Mantenere una promessa impossibile mentre una voce amata chiede di restare. |
 | Silvio Serra - La Voce | Crea lo spazio perché Mara possa parlare per sé e rende pubblico che il silenzio non equivale a consenso. | La differenza tra designazione politica e scelta consapevole nel rito. | 1. Il rito | Nastro nuovo annodato al polso di Mara secondo la consuetudine. | Rendere accettabile una confessione convincendosi di aver salvato qualcuno. |
-| Nino Varda - Il Debito | Si oppone all'idea che la propria sopravvivenza debba essere ripagata con un altro sacrificio. | La designazione subita, la fuga e la sostituzione con Nera. | 4. La sostituzione | Ciondolo di bronzo con tre onde, condiviso con Elio. | Ricevere aiuto senza poterlo restituire. |
+| Nino Venturi - Il Debito | Si oppone all'idea che la propria sopravvivenza debba essere ripagata con un altro sacrificio. | La designazione subita, la fuga e la sostituzione con Nera. | 4. La sostituzione | Unico ciondolo fisico: sul corpo in cripta; Nino non ne possiede una copia. | Ricevere aiuto senza poterlo restituire. |
 | Marta Lodi - Il Ritorno | Riconosce che il residuo appartiene a un sacrificio passato e contesta la falsa designazione di Mara. | Lia, la figlia perduta, e il modo in cui Tomaso ha reinterpretato il suo residuo. | 2. I residui | Chiave della casa di Marta, custodita da Gemma. | Descrivere una casa che non esiste più. |
 
 I ricordi fondamentali sono costi personali distinti dagli oggetti. Nel true ending ogni PG superstite presente sceglie volontariamente se offrire il proprio ricordo; il token non lo contiene e non lo sostituisce.
@@ -36,10 +38,10 @@ I ricordi fondamentali sono costi personali distinti dagli oggetti. Nel true end
 
 ### Nodo 3 - L'oblio
 
-- **Token:** foglietto non firmato con la frase «Non correggere. Chiediti perché manca.»
-- **Cosa rappresenta:** il metodo di Ada davanti a una contraddizione e la possibilità che qualcuno abbia lasciato intenzionalmente una traccia. Non identifica da solo il mittente della lettera né la grafia di Ivo.
-- **Dove si trova:** piegato nella rilegatura accanto alla pagina del frottage, nel registro delle consegne in municipio. È stato lasciato lì da Ivo, ma il foglietto non lo dichiara.
-- **Come ottenerlo:** Ada lo trova durante il confronto delle pagine; non richiede tiro né una scelta specifica su come trattare Ivo.
+- **Token:** registro originale delle consegne, con il primo record strappato.
+- **Cosa rappresenta:** la scelta di Ada di conservare e portare con sé una prova della cancellazione; il conto leggibile e l'assenza materiale restano insieme nello stesso oggetto.
+- **Dove si trova:** sul tavolo dei registri in municipio. È un volume sottile e trasportabile.
+- **Come ottenerlo:** dopo il frottage rendi evidente che Ada può prenderlo e portarlo con sé; non richiede tiro. Non c'è un foglietto separato da cercare o raccogliere.
 - **Ricordo associato tematicamente:** quello fondamentale di Ada, riportato nella tabella; non è legato fisicamente al registro.
 
 ### Nodo 4 - La sostituzione
@@ -67,9 +69,9 @@ I ricordi fondamentali sono costi personali distinti dagli oggetti. Nel true end
 - [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio]]
 - [[PG/INDICE_PG_La_Campana]]
 - [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria]]
-- [[PG/La_Promessa/PG-02_Elio_Varda_La_Promessa]]
+- [[PG/La_Promessa/PG-02_Elio_Venturi_La_Promessa]]
 - [[PG/La_Voce/PG-03_Silvio_Serra_La_Voce]]
-- [[PG/Il_Debito/PG-04_Nino_Varda_Il_Debito]]
+- [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito]]
 - [[PG/Il_Ritorno/PG-05_Marta_Lodi_Il_Ritorno]]
 - [[Luoghi/LUO-02_La_Cappella_Sommersa]]
 - [[NPCs/NPC-08_Gemma]]

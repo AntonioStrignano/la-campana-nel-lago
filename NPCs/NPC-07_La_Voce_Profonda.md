@@ -1,7 +1,7 @@
 # La Voce Profonda
 
 > Pubblico: riservato al master. Non è un PNG umano: gestirla come presenza, non come personaggio.
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 ## Domande e risposte
 
@@ -30,7 +30,7 @@ La Voce è una presenza, non un secondo combattimento; gli ostacoli fisici sono 
 - Natura: residuo di tutte le promesse, i lutti e i nomi pronunciati davanti al lago nel corso delle generazioni — non nacque come un mostro
 - Distinzione chiave: non è la campana e non è il sigillo; la campana rende udibile il suo indebolimento e ne applica le conseguenze
 - Obiettivo (di fatto, non intenzionale): nutrirsi di ricordi condivisi quando il sigillo si indebolisce
-- Vulnerabilità: si indebolisce quando un PG nomina ad alta voce un ricordo condiviso; il patto perde nutrimento se il nome di Elian viene pronunciato da più di una voce; nel true ending l'avatar viene eliminato
+- Vulnerabilità: si indebolisce quando un PG nomina ad alta voce un ricordo condiviso; il patto perde nutrimento quando il nome e la storia di Elian tornano a essere condivisi; nel true ending l'avatar viene eliminato
 
 ## Avatar di una divinità antica
 
@@ -61,13 +61,13 @@ Si svolge nella cripta, dopo gli zombie acquatici. L'avatar è presenza nell'ari
 
 - **Ricordi:** Ricordo III è già stato ceduto al terzo rintocco; la Voce non lo restituisce né lo scambia per una vittima.
 - **Costo:** prima della dichiarazione, chiarisce che ogni PG presente che accetta il true ending perderà il proprio ricordo fondamentale.
-- **Dichiarazione:** i PG pronunciano il nome di Elian e dichiarano i nodi sciolti; ognuno offre in modo permanente un ricordo fondamentale.
+- **Consenso:** i PG entrano nel cerchio; la Voce chiarisce a ciascuno il ricordo fondamentale che perderebbe e chiede se acconsente. Non serve una formula corale.
 - **Chiusura:** l'avatar viene eliminato; la cripta e la torre crollano nel lago e la campana resta spaccata e muta sul fondo.
 
 ## Appendice meccanica (opzionale)
 - Nessuna scheda da combattimento: non è pensata per essere affrontata direttamente; l'ostacolo fisico in scena sono gli zombie acquatici dei sacrificati, non la Voce.
 - Stat blocco essenziale (se serve renderla fisica): resistente, non aggressiva salvo mostrare presenza; vulnerabile solo quando un PG nomina ad alta voce un ricordo condiviso.
-- Trigger scenici: rintocchi (primo/secondo/terzo), rottura del sigillo, pronuncia condivisa del nome di Elian.
+- Trigger scenici: rintocchi (primo/secondo/terzo), rottura del sigillo, ritorno della memoria condivisa di Elian.
 
 ## Verità nascosta: estrazione dalla Matrix (solo master)
 
@@ -78,7 +78,7 @@ Nella sottotrama successiva, quando la Voce Profonda "mangia" una persona la por
 - Retroscena campagna successiva (solo master, mai in oneshot): [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita]]
 - [[Oggetti/OBJ-01_La_Campana]]
 - [[Luoghi/LUO-02_La_Cappella_Sommersa]]
-- [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode]]
+- [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode]]
 - [[NPCs/NPC-06_Nera]]
 - [[PG/Il_Ritorno/PG-05_Marta_Lodi_Il_Ritorno]]
 - [[Sessioni/Master/SES-06_Verita_La_Campana]]

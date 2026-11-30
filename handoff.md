@@ -1,4 +1,52 @@
-# Avanzamento operativo - 22/11/2026
+# Avanzamento operativo - 30/11/2026
+
+- Creato e collegato `Sessioni/Master/INDICE_Scene_La_Campana.md` dall'indice master: percorso per scene, link diretti e distinzione tra registro/frottage e anagrafe. Verificate l'esistenza dei documenti di destinazione e l'assenza di errori nei file modificati.
+- Collegato l'indice scene all'apertura della run sheet e aggiornata la data di modifica; le destinazioni del nuovo indice restano raggiungibili senza spostare i file.
+- Riscritto HND-03 nel sorgente e nel reperto stampabile: quattro oggetti al centro, ingresso nel cerchio e consenso individuale dopo che la Voce chiarisce il costo; nessuna formula corale richiesta.
+- Aggiornati HND-01 e HND-02: la lettura della Terza Via chiede di entrare nel cerchio e dare consenso informato, mentre il registro parla di memoria condivisa, non di pronuncia corale.
+- Aggiornato il canone in `SES-00`: la Terza Via si attiva con ingresso volontario nel cerchio e consenso informato di ogni superstite presente; Elian torna nella memoria condivisa senza formula recitata.
+- Allineati run sheet e manuale operativo alla procedura canonica della Terza Via; preservate le altre modifiche locali presenti nel manuale.
+- Allineati verità master e scena di cripta: i nodi sono conoscenza ricostruita, mentre l'azione finale è entrare e acconsentire al costo; nessuna recita corale.
+- Aggiornati scheda della Voce, battute di Ivo ed epilogo di Mara: nessuna istruzione o dialogo residuale presenta il coro sul nome di Elian come requisito della Terza Via.
+- Aggiornata la scheda master di Elian e sincronizzato HND-02 stampabile; il nome corale non compare più come condizione della Terza Via.
+- Aggiornato il tracker: il registro originale delle consegne è il token del Nodo 3; chiariti trasporto e assenza di un foglietto-token separato.
+- Aggiornata la scena del municipio: il registro è portatile e si prende come token; l'anagrafe viene proposta come pista distinta dal frottage o ripresa in convergenza.
+- Aggiornati run sheet e manuale operativo: il token del Nodo 3 è il registro e l'anagrafe viene riproposta prima della discesa se i PG la rimandano.
+- Aggiornati mappa PG/token, wiki, cripta e nota master di HND-03: il set di quattro token ora elenca registro delle consegne al posto del foglietto.
+- Chiarita la scheda di Elio e il sorgente giocatori: il ricordo del ciondolo di Alba non significa che Elio ne possieda una copia.
+- Allineate mappa, scheda di Nera, oggetto e dialoghi master: il ciondolo sul corpo è l'unico fisico; Elio conserva solo il ricordo di averne visto uno con Alba.
+- Rivisto il background pubblico di Nino: resta la partenza a tredici anni e la scheda 014, ma non gli viene anticipato che il villaggio lo avesse designato.
+- Rimossa la stessa anticipazione residua dal legame pubblico di Nino; la scelta del 1007 resta confinata al segreto master.
+- Aggiunte alla scena in piazza reazioni divergenti alla testimonianza di Nino e la nota che lega il primo rintocco al nastro solo per coincidenza narrativa.
+- Fissata la storia di Marta: sacrificio di Lia nel ciclo 1002, esilio ordinato da Tomaso nel 1003 e prima conversazione pubblica al ritorno nel 1026; definito Giorgio Lodi, marito vivo fuori Varda e non coinvolto negli indizi.
+- Aggiornati verità, tracker, dialoghi e piazza con la cronologia 1002/1003 e l’accoglienza pubblica di Tomaso al ritorno di Marta.
+- Allineati i cognomi nei materiali attivi: Ivo, Alba, Elio e Nino Venturi; Elian e Mara Varesi. Rinominate le tre schede master e aggiornati i link e il riferimento alla scheda di Elio in workspace. Archivio_Grezzo e storico handoff invariati.
+- Aggiunta al sorgente di stampa una selezione `?pg=Nome` per generare il PDF individuale dallo stesso HTML; senza parametro resta il fascicolo completo.
+- Rigenerato `Sessioni/Giocatori/PG-10_Pregenerati_Stampa.pdf` dal sorgente HTML aggiornato; verifica del conteggio pagine da completare.
+- Generato `Sessioni/Giocatori/PG-02_Elio_Venturi_Stampa.pdf` dal sorgente HTML con selezione individuale; verifica della singola pagina da completare.
+- Generato `Sessioni/Giocatori/PG-04_Nino_Venturi_Stampa.pdf` dal sorgente HTML con selezione individuale; verifica della singola pagina da completare.
+- Aggiornati indice giocatori e riferimento PDF in workspace ai nuovi PDF Venturi.
+- Rimossi i vecchi PDF individuali di Elio e Nino dopo aver verificato i nuovi file Venturi, entrambi validi a una pagina.
+- Aggiornate al 30/11 le date di modifica delle schede, scene e indici attivi toccati in questa revisione.
+- Rigenerato `Sessioni/Handout/HND-04_Reperti_Cripta_Stampa.pdf` dal sorgente aggiornato con la procedura esplicita della Terza Via.
+- Aggiunte cinque pagine di background narrativo giocatore e collegate agli indici; la scheda stampata non mostra più caselle numerate o l'etichetta “Fondamentale”. La guida spiega che i ricordi sono già posseduti e il costo finale si chiarisce prima del consenso.
+- Rigenerato il fascicolo `PG-10_Pregenerati_Stampa.pdf` dopo aver rimosso la sezione ricordi numerata; verificare il conteggio pagine.
+- Rigenerato `PG-02_Elio_Venturi_Stampa.pdf` dal template aggiornato senza caselle di ricordi; verificare che resti una pagina.
+- Rigenerato `PG-04_Nino_Venturi_Stampa.pdf` dal template aggiornato senza caselle di ricordi; verificare che resti una pagina.
+- Aggiunte le conoscenze iniziali condivise in SES-00 e il riepilogo del sistema anagrafico in SES-15; Ivo può spiegarne lo scopo senza risolvere i fascicoli mancanti.
+- Rimossa dal profilo giocatore di Nino l'ultima menzione esplicita di una sua precedente consegna; gli abitanti hanno ricordi discordanti senza spiegarne la causa.
+- Ripristinato il titolo Markdown della scena 03 in `SES-12`: il marcatore `<` locale impediva al collegamento dalla run sheet di raggiungere l'anagrafe.
+- Semplificata la conduzione a un solo foglio principale; indice scene, run sheet e README non richiedono più l'affiancamento di due pannelli.
+- Aggiornata la prep per consegnare insieme background e scheda meccanica, leggere le conoscenze iniziali e trattare i passaggi come ricordi già posseduti, non caselle di sblocco.
+- Allineato l'indice PG ai quattro passaggi narrativi non numerati e alla mappa master dei costi; rimossa la vecchia sezione comune che descriveva la scheda meccanica precedente.
+- Rigenerato `PG-01_Ada_Ferri_Stampa.pdf` dal template aggiornato senza caselle di ricordi; verificare che resti una pagina.
+- Rigenerato `PG-03_Silvio_Serra_Stampa.pdf` dal template aggiornato senza caselle di ricordi; verificare che resti una pagina.
+- Aggiunta la data di revisione alla scheda del ciondolo, allineata alla correzione che ne fissa l'unicità fisica.
+- Completata la matrice delle conoscenze iniziali per i cinque PG; aggiunto un riepilogo leggibile in piazza e allineati i testi stampati di Elio, Nino e Marta.
+- Rigenerato il fascicolo `PG-10_Pregenerati_Stampa.pdf` dopo l'aggiornamento delle storie; verificare che mantenga cinque pagine.
+- Rigenerato `PG-02_Elio_Venturi_Stampa.pdf` con i ruoli espliciti di Ivo e Alba; verificare che resti una pagina.
+- Rigenerato `PG-04_Nino_Venturi_Stampa.pdf` dopo aver chiarito la storia iniziale e il numero 014; verificare che resti una pagina.
+- Rigenerato `PG-05_Marta_Lodi_Stampa.pdf` con esilio nel 1003 e ritorno nel 1026; verificare che resti una pagina.
 
 - Aggiornato l'indice giocatori con la guida da inoltrare e la lettera anonima integrata. Verificati nella guida assenza di anticipazioni e link ai materiali di scoperta, anonimato della lettera, coerenza dell'aggancio e microregola Shadowdark; schede e PDF invariati.
 - Preparata la guida da inoltrare ai giocatori: lettera anonima comune, premessa essenziale e consigli di gioco; rimossi rintocchi, scelte finali e collegamenti ai materiali di scoperta. Conservati avvisi sui contenuti e limiti; verifica del testo e aggiornamento indice da completare.

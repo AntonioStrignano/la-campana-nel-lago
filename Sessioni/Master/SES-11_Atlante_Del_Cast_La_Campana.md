@@ -23,7 +23,7 @@ I dettagli di aspetto e abbigliamento sono proposte visive stabili: riusali nell
 
 ### Elio
 
-**Ruolo.** Elio Varda, La Promessa: fratello maggiore di Nino, guarda sempre chi potrebbe restare indietro. **Profilo.** Vuole mantenere la parola; teme di aver protetto la persona sbagliata. Quando la situazione si guasta cerca l'uscita prima del colpevole. Corpo di tre quarti come a riparare qualcuno, mento girato a controllare chi lo segue, labbra premute.
+**Ruolo.** Elio Venturi, La Promessa: fratello maggiore di Nino, guarda sempre chi potrebbe restare indietro. **Profilo.** Vuole mantenere la parola; teme di aver protetto la persona sbagliata. Quando la situazione si guasta cerca l'uscita prima del colpevole. Corpo di tre quarti come a riparare qualcuno, mento girato a controllare chi lo segue, labbra premute.
 
 **Design.** Circa 37 anni, pelle abbronzata, corporatura robusta ma non da culturista, spalle e mani larghe; volto squadrato, occhi nocciola. Capelli castani corti, pettinati di lato, barba corta e baffi. Camicia ruvida color ruggine con maniche rimboccate, pantaloni marroni e cintura di cuoio marrone. In piedi, corpo di tre quarti, si volta a controllare chi segue, con le mani libere. `1boy, solo, cowboy_shot, simple_background, tan, broad_shoulders, brown_eyes, brown_hair, short_hair, side_part, beard, mustache, brown_shirt, collared_shirt, sleeves_rolled_up, brown_pants, brown_belt, standing, looking_back, serious, closed_mouth`
 
@@ -35,7 +35,7 @@ I dettagli di aspetto e abbigliamento sono proposte visive stabili: riusali nell
 
 ### Nino
 
-**Ruolo.** Nino Varda, Il Debito: viaggiatore, fratello minore di Elio, porta la propria scheda anagrafica. **Profilo.** Vuole capire perché è sopravvissuto; teme che ogni aiuto diventi un conto da saldare. Sotto pressione misura percorsi e distanze. Occhi verso l'uscita, una spalla avanti, mezzo sorriso breve che non scioglie la tensione della mascella.
+**Ruolo.** Nino Venturi, Il Debito: viaggiatore, fratello minore di Elio, porta la propria scheda anagrafica. **Profilo.** Vuole capire perché è sopravvissuto; teme che ogni aiuto diventi un conto da saldare. Sotto pressione misura percorsi e distanze. Occhi verso l'uscita, una spalla avanti, mezzo sorriso breve che non scioglie la tensione della mascella.
 
 **Design.** Circa 33 anni, pelle chiara, longilineo e magro, spalle meno larghe di Elio, zigomi alti e barba di pochi giorni. Occhi castani; capelli castani corti e arruffati, con frangia irregolare. Giacca verde oliva rammendata sopra camicia avorio, pantaloni marroni. In piedi, una spalla avanzata, stringe un documento piegato e guarda verso l'uscita; testo non leggibile. `1boy, solo, cowboy_shot, simple_background, skinny, brown_eyes, brown_hair, short_hair, messy_hair, uneven_bangs, beard_stubble, green_jacket, white_shirt, brown_pants, standing, holding_paper, looking_to_the_side, light_smile, nervous`
 
@@ -49,7 +49,7 @@ I dettagli di aspetto e abbigliamento sono proposte visive stabili: riusali nell
 
 ### Ivo
 
-**Ruolo.** Custode, mentore di Ada, marito di Alba e padre di Elio, Nino e Nera. **Profilo.** Vuole che qualcuno sopravviva abbastanza da ricordare, ma mantiene la procedura che gli evita di confessare. Quando lo incalzano offre istruzioni in luogo di risposte. Mani composte, sguardo che non sale fino agli occhi dell'interlocutore, fronte corrucciata. **Design.** Uomo anziano, pelle pallida, alto e magro, volto scavato e mani ossute. Occhi grigi, capelli grigi corti pettinati all'indietro, barba corta grigia e baffi. Mantello marrone scuro su camicia grigia, cinghia di cuoio, niente armatura. In piedi sul molo, mani giunte davanti al petto, distoglie lo sguardo. `1boy, solo, upper_body, old_man, pale_skin, skinny, grey_eyes, grey_hair, short_hair, hair_slicked_back, beard, mustache, brown_cloak, grey_shirt, standing, own_hands_clasped, looking_away, worried, furrowed_brow, closed_mouth, dock, lake`
+**Ruolo.** Custode, mentore di Ada, marito di Alba e padre di Elio, Nino e Nera. **Profilo.** Vuole che qualcuno sopravviva abbastanza da ricordare, ma mantiene la procedura che gli evita di confessare. Quando lo incalzano offre istruzioni in luogo di risposte. Mani composte, sguardo che non sale fino agli occhi dell'interlocutore, fronte corrucciata. **Design.** Uomo anziano, pelle pallida, alto e magro, volto scavato e mani ossute. Occhi grigi, capelli grigi corti pettinati all'indietro, barba corta grigia e baffi. Mantello marrone scuro su camicia grigia, cinghia di cuoio, niente armatura. In piedi sul molo, mani giunte davanti al petto, distoglie lo sguardo. `1boy, solo, cowboy_shot, old_man, pale_skin, skinny, gaunt, grey_eyes, grey_hair, short_hair, hair_slicked_back, short_beard, mustache, brown_cloak, grey_shirt, belt, standing, arms_crossed, looking_away, worried, furrowed_brow, closed_mouth, dock, lake`
 
 ### Mara
 

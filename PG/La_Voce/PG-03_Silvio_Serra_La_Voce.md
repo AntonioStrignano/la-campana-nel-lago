@@ -1,6 +1,6 @@
 # Silvio Serra - La Voce
 
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 > Pubblico: misto. La sezione **Segreto del master** non va consegnata ai giocatori.
 
@@ -20,7 +20,7 @@ Silvio ha imparato ad ascoltare le persone quando non riuscivano a parlarsi e si
 
 ## Legami
 
-- **Mara Varda:** la Persona Designata le chiede di testimoniare che il proprio silenzio non vale come consenso.
+- **Mara Varesi:** la Persona Designata le chiede di testimoniare che il proprio silenzio non vale come consenso.
 - **Varda:** la comunità ascolta Silvio proprio perché preferisce spesso le sue versioni alle proprie responsabilità.
 
 ## Desiderio e paura

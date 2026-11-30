@@ -1,7 +1,7 @@
-# Elian Varda, il Primo Custode
+# Elian Varesi, il Primo Custode
 
 > Pubblico: riservato al master. Contiene la verità d'origine del patto.
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 ## Domande e risposte
 
@@ -11,11 +11,11 @@ Figura storica morta prima della nascita di Mara: era il compagno di Tomaso e il
 
 ### Elian - Che cosa rivela il registro?
 
-Il frottage dice: «Elian Varda. Entrato nel cerchio per sua volontà. Io, Tomaso, ho richiuso il passaggio.» Il sogno di Mara può confermare la volontarietà, ma non offre nome o volto.
+Il frottage dice: «Elian Varesi. Entrato nel cerchio per sua volontà. Io, Tomaso, ho richiuso il passaggio.» Il sogno di Mara può confermare la volontarietà, ma non offre nome o volto.
 
 ### Elian - Perché il suo nome conta?
 
-Con i quattro nodi e HND-02, i PG possono pronunciarlo insieme nella cripta e accettare volontariamente il costo chiarito dalla Voce. Il nome da solo non elimina il costo e non riporta in vita Elian.
+Con i quattro nodi e HND-02, i PG possono entrare nel cerchio e accettare volontariamente il costo chiarito dalla Voce. Il nome da solo non spezza il patto né riporta in vita Elian.
 
 ### Elian - Chi lo ricorda?
 
@@ -27,8 +27,8 @@ Tomaso ricorda il nome, non il volto; Mara non lo ha conosciuto. Se il patto si 
 - Legami: compagno di Tomaso e padre biologico di Mara. Arrivò a Varda per conto dell'associazione, concepì Mara durante la sua permanenza e morì prima che nascesse. Mara non ha ricordi vissuti di lui; nel finale può chiedere testimonianze a chi lo conobbe.
 - Obiettivo (all'epoca): richiudere la Voce Profonda dopo che Tomaso ruppe il sigillo antico
 - Segreto utile: il suo sacrificio fu volontario e consapevole, non un ordine della campana; la comunità lo trasformò in tradizione anonima solo dopo, per dolore
-- Legame vivente: Mara Varda (NPC-02) è sua figlia e l'ultimo legame vivo con lui
-- Perché conta ora: pronunciare il suo nome insieme, in pubblico, toglie al patto il nutrimento della rimozione — è la "soluzione quasi impossibile" della terza via
+- Legame vivente: Mara Varesi (NPC-02) è sua figlia e l'ultimo legame vivo con lui
+- Perché conta ora: ricostruire e condividere la sua storia toglie al patto il nutrimento della rimozione — è la Terza Via
 
 ## Cosa accadde davvero
 
@@ -40,14 +40,14 @@ La comunità non avrebbe dovuto dimenticarlo: avrebbe dovuto ricordare il suo no
 
 ## Perché il suo nome è la chiave
 
-Il patto si nutre della rimozione, non della morte in sé: finché nessuno pronuncia e condivide il nome di Elian, la comunità continua a "dover" designare qualcuno di nuovo a ogni ciclo. Ricostruire il suo nome, pronunciarlo insieme e far ricordare al villaggio la colpa originaria toglie al patto quel nutrimento. Questa è la premessa della terza via: non un rituale alternativo, ma la fine della rimozione che alimenta il ciclo.
+Il patto si nutre della rimozione, non della morte in sé: finché la comunità non recupera e condivide la storia di Elian, continua a "dover" designare qualcuno di nuovo a ogni ciclo. Ricostruire ciò che è stato cancellato e far ricordare al villaggio la colpa originaria toglie al patto quel nutrimento. La Terza Via non è una formula né un rituale alternativo, ma la fine della rimozione che alimenta il ciclo.
 
 Il suo nome non annulla il costo del sigillo indebolito né riporta indietro nessuno: rende solo inutile continuare a designare vittime per mantenere un segreto già svelato.
 
 ## Uso al tavolo
 - Frammento nel registro (handout): la pagina strappata e la nota a margine — "Il nome non basta. Nessuno può dire sì al posto di un altro." — sono la prima traccia concreta della sua esistenza
 - Frase firma incisa/residuo: "Un custode non è una condanna. Un custode è una memoria tenuta da una sola persona quando tutti gli altri hanno scelto di lasciarla cadere."
-- Momento di emersione: nel true ending i PG pronunciano insieme il nome di Elian nella cripta, davanti alla Voce; le loro voci risuonano attraverso il campanile e rendono pubblica la memoria al villaggio
+- Momento di emersione: nel true ending i PG entrano nel cerchio e accettano consapevolmente il costo; quando il patto si spezza, la memoria di Elian torna condivisa nel villaggio
 - Mara può riconoscerlo come antenato solo se i PG collegano registro, cera nera e cripta; non lo sa spontaneamente all'inizio
 - Non dargli mai una voce diretta in scena: parla solo attraverso residui, registri e ciò che Mara o il custode riferiscono
 

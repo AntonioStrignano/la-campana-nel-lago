@@ -1,8 +1,8 @@
 # Run sheet live - La Campana sotto il Lago
 
-> Solo master · Ultima modifica: 2026-11-22. **Pannello sinistro: regia e letture.** Tieni il [[Sessioni/Master/SES-12_Manuale_Operativo_La_Campana|manuale operativo]] a destra. I numeri coincidono; spunta lo stato in Anteprima dal vivo.
+> Solo master · Ultima modifica: 2026-11-30. Foglio principale per regia, letture e stato live; può essere usato da solo. Apri il [[Sessioni/Master/SES-12_Manuale_Operativo_La_Campana|manuale operativo]] o la [[Sessioni/Master/INDICE_Wiki_La_Campana|wiki]] se ti serve un approfondimento.
 
-**Consultazione per luoghi e domande:** [[Sessioni/Master/INDICE_Wiki_La_Campana|Wiki master]] · [[Sessioni/Master/SES-13_Piazza_Del_Mercato|Inizia dalla piazza]].
+**Consultazione:** [[Sessioni/Master/INDICE_Scene_La_Campana|Indice scene]] · [[Sessioni/Master/INDICE_Wiki_La_Campana|Wiki per luoghi e domande]] · [[Sessioni/Master/SES-13_Piazza_Del_Mercato|Inizia dalla piazza]].
 
 [[#Apertura - Assemblea in piazza|01 Piazza]] · [[#Indagine - Tra il primo e il secondo rintocco|02 Indagine]] · [[#Convergenza|03 Anagrafe e torre]] · [[#Finestra del terzo rintocco (circa 20 minuti)|04 Cripta]] · [[#Risoluzione dei rami|05 Finali]]
 
@@ -13,7 +13,7 @@
 - [ ] Terzo rintocco: Ricordo III
 - [ ] Nodo 1: nastro di Mara
 - [ ] Nodo 2: chiave di Gemma
-- [ ] Nodo 3: foglietto nel registro
+- [ ] Nodo 3: registro delle consegne
 - [ ] Nodo 4: ciondolo a tre onde
 - [ ] HND-02 trovato (quinta chiave)
 
@@ -39,7 +39,7 @@
 1. Leggi [[Sessioni/Handout/HND-01_Testualita_La_Campana#Incipit]].
 2. Chiedi a ogni PG perché è a Varda e quale legame lo tiene nel gruppo; non richiedere un giro completo se rallenta l'apertura.
 3. **[[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita|Tomaso]]** prende la parola e annoda il nastro a Mara: «Il segno chiama. Il prossimo è già scelto.» Se lo incalzano: «La decisione politica è mia. Voi decidete se chiamarla necessità o colpa.» Non far passare la proposta per un verdetto soprannaturale. [[NPCs/NPC-08_Gemma|Gemma]] riconosce la formula dal fondo, ma non interrompe la scena.
-4. **[[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]]** chiede a [[PG/La_Voce/PG-03_Silvio_Serra_La_Voce|Silvio]] di farle spazio: «Il mio silenzio non è consenso.» Se lui non interviene, parla da sola. Dopo le obiezioni chiede a Silvio: «Che cosa hai sentito?» Se riconosce la pressione senza scegliere per lei, Mara gli affida il nastro e gli confida che non vuole offrirsi. Altrimenti lo trattiene, ma ciò che ha detto resta valido. Quando [[PG/Il_Debito/PG-04_Nino_Varda_Il_Debito|Nino]] riceve il nastro, descrivi un déjà-vu, non un ricordo completo.
+4. **[[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]]** chiede a [[PG/La_Voce/PG-03_Silvio_Serra_La_Voce|Silvio]] di farle spazio: «Il mio silenzio non è consenso.» Se lui non interviene, parla da sola. Dopo le obiezioni chiede a Silvio: «Che cosa hai sentito?» Se riconosce la pressione senza scegliere per lei, Mara gli affida il nastro e gli confida che non vuole offrirsi. Altrimenti lo trattiene, ma ciò che ha detto resta valido. Quando [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] riceve il nastro, descrivi un déjà-vu, non un ricordo completo.
 5. Alla prima transizione dopo l'assemblea leggi [[Sessioni/Handout/HND-01_Testualita_La_Campana#Primo rintocco|Primo rintocco]]. Ogni giocatore barra Ricordo I e può descrivere il vuoto.
 
 > [!quote]- Apertura e primo rintocco
@@ -63,7 +63,9 @@
 
 **Dove:** municipio. **Ingresso:** [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria|Ada]] mette a confronto l'insediamento di Tomaso con le consegne ogni diciotto mesi. Se non vedono la lacuna, chiedi: «Quale data dovrebbe aprire il registro?» Poi indica le impronte sulla pagina successiva.
 
-**Indizio:** il frottage rivela che [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode|Elian]] entrò di sua volontà e Tomaso richiuse il passaggio. **Token:** foglietto nella rilegatura. Se interrogano [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]], il sogno corrobora il gesto volontario ma non identifica l'uomo; [[NPCs/NPC-01_Ivo_Il_Custode|Ivo]] non risolve il nodo al posto dei PG.
+**Indizio:** il frottage rivela che [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode|Elian]] entrò di sua volontà e Tomaso richiuse il passaggio. **Token:** il registro delle consegne rilegato; dopo il frottage rendi evidente che Ada può prenderlo e portarlo con sé. Non c'è un foglietto separato. Se interrogano [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]], il sogno corrobora il gesto volontario ma non identifica l'uomo; [[NPCs/NPC-01_Ivo_Il_Custode|Ivo]] non risolve il nodo al posto dei PG.
+
+**Seconda pista, stessa scena:** prima di lasciare il municipio, proponi esplicitamente di confrontare la scheda di [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] con l'anagrafe. Registro/frottage e anagrafe sono indagini distinte: se il gruppo rimanda, riproponi il Nodo 4 durante la convergenza, prima della discesa in cripta.
 
 Se una scena viene saltata, trasferisci il clue core al prossimo luogo o testimone pertinente. Un tiro fallito può aggiungere tempo, pressione o chiusura di una fonte, ma non rimuove il clue né impedisce di raggiungere il climax.
 
@@ -76,7 +78,7 @@ Alla transizione successiva leggi [[Sessioni/Handout/HND-01_Testualita_La_Campan
 
 **03 · A destra:** [[Sessioni/Master/SES-12_Manuale_Operativo_La_Campana#03 - Anagrafe e torre|Anagrafe e torre: fascicoli, barca e botola]].
 
-- **Nodo 4, anagrafe:** 42 fascicoli attesi, 40 presenti. [[PG/Il_Debito/PG-04_Nino_Varda_Il_Debito|Nino]] confronta la sua scheda con il registro: spiega l'assenza del 014, non quella del 019. Se si bloccano: «La tua scheda spiega entrambe le assenze o soltanto una?» Nessun tiro; il 019 resta anonimo.
+- **Nodo 4, anagrafe:** 42 fascicoli attesi, 40 presenti. [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] confronta la sua scheda con il registro: spiega l'assenza del 014, non quella del 019. Se si bloccano: «La tua scheda spiega entrambe le assenze o soltanto una?» Nessun tiro; il 019 resta anonimo.
 - Riepiloga ad alta voce i fatti scoperti, senza trasformarli in una soluzione imposta.
 - **[[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]]** chiede che la scelta venga detta apertamente: «Ditemelo guardandomi. Voglio sapere cosa avete scelto e perché.» **[[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita|Tomaso]]** sposta il peso sul paese: «Vi chiedo di contare chi perderà tutto se non fate nulla.»
 - **Accesso alla [[Luoghi/LUO-02_La_Cappella_Sommersa|cappella]]:** [[NPCs/NPC-01_Ivo_Il_Custode|Ivo]] può offrire la barca («Posso guidarvi. Non significa che abbia deciso per voi»); se non si fidano, [[NPCs/NPC-04_Alba_La_Battelliera|Alba]] o [[NPCs/NPC-09_Dario|Dario]] possono traghettarli. Ivo spiega la consegna, non sceglie la vittima.
@@ -141,7 +143,7 @@ Verifica comprensione e consenso; una designazione o un nome pronunciato non bas
 
 ### Terza Via
 
-Con HND-02 e i quattro token nel cerchio, [[NPCs/NPC-07_La_Voce_Profonda|la Voce]] chiarisce il costo. Ogni PG superstite presente decide se offrire il proprio ricordo fondamentale; nessuno può pagare per un assente. Se uno rifiuta, non si barra nulla e restano aperti gli altri esiti. Se tutti accettano, pronunciano insieme il nome di [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode|Elian]] e barrano i ricordi offerti. La Voce non è un secondo combattimento.
+Con HND-02 e i quattro token al centro, invita chi vuole tentare la Terza Via a entrare nel cerchio. [[NPCs/NPC-07_La_Voce_Profonda|La Voce]] chiarisce a ciascun PG superstite presente quale ricordo fondamentale perderebbe e chiede il consenso individuale; nessuno può pagare per un assente. Se uno rifiuta, non si barra nulla e restano aperti gli altri esiti. Se tutti accettano, il patto si spezza e i ricordi tornano condivisi: non serve pronunciare insieme il nome di [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode|Elian]]. La Voce non è un secondo combattimento.
 
 Dopo il successo leggi «Terza Via» dagli epiloghi; usa le scene dei PG presenti e chiudi con Mara o Alba. Se c'è già stata un'offerta, nomina la vittima ma non riportarla in vita. Usa la lettura di Nera da HND-01 se serve un'immagine in più, senza ripetere gli altri testi di chiusura.
 

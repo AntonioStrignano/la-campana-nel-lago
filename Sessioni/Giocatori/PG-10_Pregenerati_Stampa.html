@@ -12,8 +12,6 @@
   table { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: center; }
   td, th { border: 1px solid #59655e; padding: .25rem .1rem; }
   ul { list-style: none; padding: 0; margin: 0; } li { padding: .25rem 0; border-bottom: 1px solid #aab0aa; }
-  .box { display: inline-block; width: .75rem; height: .75rem; border: 1px solid; margin-right: .35rem; }
-  .fundamental { border: 2px solid; padding: .45rem; margin-top: .5rem; }
   .notes { border-bottom: 1px solid #aab0aa; min-height: 1.3rem; }
   @page { size: A4; margin: 10mm 12mm; }
   @media print { :root { background: white; font-size: 16px; } article { padding: 0; margin: 0; break-after: page; } article:last-child { break-after: auto; } }
@@ -29,13 +27,13 @@ const characters = [
     drive: 'Vuoi distinguere la verità dalla versione più comoda. Temi che la fiducia in Ivo abbia protetto una menzogna.',
     attack: 'Bastone −1, 1d4, mischia corta, due mani', gear: ['Bastone', 'Quaderno', 'Carboncino', 'Torcia', 'Acciarino'],
     memories: ['L’odore di cera calda sui fascicoli.', 'Ivo che ti aspettava perché non tornassi sola dall’archivio.', 'La prima correzione a margine che Ivo accolse con orgoglio.', 'Ivo ti insegna a non cancellare una contraddizione prima di averla capita.'] },
-  { name: 'Elio Varda', role: 'La Promessa', background: 'Protettore', stats: [14, 10, 14, 8, 12, 10],
+  { name: 'Elio Venturi', role: 'La Promessa', background: 'Protettore', stats: [14, 10, 14, 8, 12, 10],
     birth: '12/10/0989', age: 37, code: 'EV-09891012-01',
     appearance: 'Pelle abbronzata, corporatura robusta, occhi nocciola, capelli castani corti e barba corta. Porti una camicia color ruggine con le maniche rimboccate.',
-    identity: 'Sei cresciuto a Varda con tua madre Alba e tuo fratello Nino. Hai imparato a badare agli altri e a contare chi potrebbe restare indietro. Dopo la fuga di Nino ti sei aggrappato alla promessa di non lasciarlo solo; ora è tornato. Conservi un’immagine di Alba con un ciondolo di bronzo.',
+    identity: 'Sei cresciuto a Varda con tuo padre Ivo Venturi, il Custode, tua madre Alba Venturi, la battelliera, e tuo fratello minore Nino. Hai imparato a badare agli altri e a controllare che nessuno resti indietro. Quando Nino partì, gli promettesti di non lasciarlo solo. Ricordi Alba che custodiva un ciondolo di bronzo, ma non ne possiedi uno.',
     drive: 'Vuoi mantenere la parola data. Temi di aver protetto la persona sbagliata per tutta la vita.',
     attack: 'Mazza +2, 1d6, mischia corta', gear: ['Mazza', 'Corda (18 m)', 'Bende'],
-    memories: ['Una filastrocca per calmare qualcuno durante un temporale.', 'Alba che ti chiude un ciondolo nel pugno.', 'Nino che dorme accanto a te dopo la promessa di non lasciarlo solo.', 'Scegliere di mantenere una promessa impossibile mentre una voce amata ti chiede di restare.'] },
+    memories: ['Una filastrocca per calmare qualcuno durante un temporale.', 'Alba che ti mostra un ciondolo di bronzo.', 'Nino che dorme accanto a te dopo la promessa di non lasciarlo solo.', 'Scegliere di mantenere una promessa impossibile mentre una voce amata ti chiede di restare.'] },
   { name: 'Silvio Serra', role: 'La Voce', background: 'Mediatore', stats: [8, 10, 10, 12, 14, 14],
     birth: '25/08/0986', age: 40, code: 'SS-09860825-01',
     appearance: 'Pelle chiara, corporatura media, occhi verdi e capelli ramati mossi fino alle spalle; hai il viso rasato. Indossi uno scialle rosso scuro su una camicia grigia.',
@@ -43,24 +41,28 @@ const characters = [
     drive: 'Vuoi impedire che una versione comoda diventi verità. Temi di rendere ancora una confessione troppo facile da accettare.',
     attack: 'Bastone −1, 1d4, mischia corta, due mani', gear: ['Bastone', 'Lanterna', 'Olio (1 fiaschetta)', 'Acciarino'],
     memories: ['Una tazza posata prima di una confessione.', 'Qualcuno che ti ringraziava per aver parlato al suo posto.', 'Una piazza che cambia idea quando viene pronunciata una verità scomoda.', 'Rendere accettabile una confessione convincendoti di aver salvato qualcuno.'] },
-  { name: 'Nino Varda', role: 'Il Debito', background: 'Ricognitore', stats: [10, 14, 12, 14, 10, 8],
+  { name: 'Nino Venturi', role: 'Il Debito', background: 'Ricognitore', stats: [10, 14, 12, 14, 10, 8],
     birth: '02/06/0993', age: 33, code: 'NV-09930602-01',
     appearance: 'Pelle chiara, corporatura magra, occhi castani, capelli castani corti e arruffati e barba di pochi giorni. Indossi una giacca verde oliva rammendata.',
-    identity: 'Sei cresciuto a Varda con tua madre Alba e tuo fratello Elio. Da ragazzo Alba ti aiutò a fuggire quando il villaggio ti aveva scelto. Hai vissuto viaggiando e restituisci ogni favore appena possibile. Ora sei tornato con la tua scheda anagrafica; Alba ti riconosce e ti raccomanda prudenza.',
+    identity: 'Sei cresciuto a Varda con tuo padre Ivo Venturi, il Custode, tua madre Alba Venturi, la battelliera, e tuo fratello maggiore Elio. A tredici anni Alba ti fece partire prima dell’alba, senza spiegarti perché. Hai vissuto viaggiando e restituisci ogni favore appena possibile. Ora sei tornato con la tua scheda anagrafica, il numero 014 che non sai spiegare.',
     drive: 'Vuoi capire quale prezzo ti è stato risparmiato. Temi che sopravvivere significhi dover pagare un debito senza fine.',
     attack: 'Pugnale +2, 1d4, mischia corta o lancio fino a distanza media', gear: ['Pugnale', 'Spago', 'Scheda anagrafica: 014, NV-09930602-01, nato il 02/06/0993'],
     memories: ['Una coperta mentre qualcuno vegliava su di te.', 'Alba che ti lava una macchia scura dal viso.', 'Elio che ti cerca con lo sguardo prima di una scelta pericolosa.', 'Ricevere aiuto senza poterlo restituire.'] },
   { name: 'Marta Lodi', role: 'Il Ritorno', background: 'Esiliata', stats: [12, 10, 14, 10, 14, 8],
     birth: '08/03/0975', age: 51, code: 'ML-09750308-01',
     appearance: 'Pelle chiara, corporatura solida, occhi grigi e capelli neri corti striati d’argento. Indossi un mantello da viaggio di lana marrone scuro e una sciarpa senape.',
-    identity: 'Vivevi nel Borgo Vecchio e conoscevi il paese dalle finestre e dai saluti. Circa venticinque anni fa fosti allontanata; il motivo è sfocato e la tua casa non c’è più. Sei tornata dopo anni di esilio. Tomaso insiste che a Varda ci sia ancora un posto per te.',
+    identity: 'Vivevi nel Borgo Vecchio e conoscevi il paese dalle finestre e dai saluti. Nel 1003 fosti costretta a lasciare Varda dopo aver contestato Tomaso; non partisti di tua volontà. Hai sposato Giorgio Lodi durante l’esilio, ma sei tornata da sola. Oggi Tomaso ti rivolge per la prima volta «A Varda c’è sempre posto per te».',
     drive: 'Vuoi capire il torto nascosto dietro il tuo esilio. Temi che l’accoglienza sia un modo per chiederti di tacere.',
     attack: 'Piede di porco +1, 1d4, mischia corta (randello improvvisato)', gear: ['Piede di porco', 'Torcia', 'Cunei', 'Acciarino'],
     memories: ['Il cigolio di una bicicletta contro un muro del Borgo Vecchio.', 'Una porta chiusa dall’esterno e l’ordine di non voltarti.', 'La decisione di tornare pur sapendo che qualcuno avrebbe preferito non rivederti.', 'Descrivere una casa che non esiste più.'] }
 ];
 const modifier = score => Math.floor((score - 10) / 2);
 const signed = value => value >= 0 ? `+${value}` : `−${-value}`;
-document.getElementById('sheets').innerHTML = characters.map(pg => `
+const selectedCharacter = new URLSearchParams(window.location.search).get('pg');
+const printableCharacters = selectedCharacter
+  ? characters.filter(pg => pg.name === selectedCharacter)
+  : characters;
+document.getElementById('sheets').innerHTML = printableCharacters.map(pg => `
   <article>
     <div class="role">La Campana sotto il Lago · ${pg.role}</div>
     <h1>${pg.name}</h1>
@@ -78,9 +80,7 @@ document.getElementById('sheets').innerHTML = characters.map(pg => `
     <h2>Equipaggiamento</h2>
     <p>${pg.gear.join(' · ')}</p>
     <p><strong>Slot:</strong> ${pg.gear.length} / ${Math.max(10, pg.stats[0])} · <strong>Gratuito:</strong> abiti comuni · MO 0 / MA 0 / MR 0</p>
-    <h2>Ricordi</h2>
-    <ul>${pg.memories.slice(0, 3).map((memory, index) => `<li><span class="box"></span><strong>${['I', 'II', 'III'][index]}.</strong> ${memory}</li>`).join('')}</ul>
-    <p class="fundamental"><span class="box"></span><strong>Fondamentale.</strong> ${pg.memories[3]}</p>
+    <p><strong>Background esteso:</strong> consulta il foglio narrativo di ${pg.name}.</p>
     <h2>Note</h2><div class="notes"></div><div class="notes"></div>
   </article>`).join('');
 </script>

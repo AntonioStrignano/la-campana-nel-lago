@@ -1,13 +1,15 @@
 # Indice PNG
 
+> Ultima modifica: 2026-11-30.
+
 ## Tabella PG e PNG
 
 | PNG | PG collegato/i | Tipo di legame | Funzione emotiva |
 |---|---|---|---|
-| [[NPCs/NPC-01_Ivo_Il_Custode\|Ivo, il Custode]] | **La Memoria**, **La Promessa**, **Il Debito**, **Il Ritorno** | Mentore di Ada; padre di Elio e Nino; condusse il rito che prese Lia, figlia di Marta. Fu Tomaso a decidere l'esilio di Marta. | Ada scopre che ha controllato ciò che poteva conoscere; Elio e Nino scoprono il ricatto e la sostituzione. |
-| [[NPCs/NPC-02_Mara_La_Persona_Designata\|Mara Varda, la Persona Designata]] | **La Memoria** e **La Voce** | Ada verifica i registri su richiesta di Mara; Silvio testimonia che il suo silenzio non vale come consenso. | Mara chiede ad Ada di controllare la versione ufficiale e a Silvio di darle voce davanti al villaggio. |
+| [[NPCs/NPC-01_Ivo_Il_Custode\|Ivo Venturi, il Custode]] | **La Memoria**, **La Promessa**, **Il Debito**, **Il Ritorno** | Mentore di Ada; padre di Elio e Nino; condusse il rito che prese Lia, figlia di Marta. Fu Tomaso a decidere l'esilio di Marta. | Ada scopre che ha controllato ciò che poteva conoscere; Elio e Nino scoprono il ricatto e la sostituzione. |
+| [[NPCs/NPC-02_Mara_La_Persona_Designata\|Mara Varesi, la Persona Designata]] | **La Memoria** e **La Voce** | Ada verifica i registri su richiesta di Mara; Silvio testimonia che il suo silenzio non vale come consenso. | Mara chiede ad Ada di controllare la versione ufficiale e a Silvio di darle voce davanti al villaggio. |
 | [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita\|Tomaso Riva, sindaco di Varda]] | Tutti i PG sono coinvolti nella decisione politica; legame personale con **Il Ritorno**, ruolo pubblico specifico con **La Voce** | Coinvolgimento collettivo nella scelta; rapporto personale con Marta; chiede a Silvio di formulare la posizione pubblica del villaggio | Tomaso propone Mara e presenta il residuo come ordine; la comunità può ratificare o contestare, i PG possono intervenire pubblicamente e materialmente. |
-| [[NPCs/NPC-04_Alba_La_Battelliera\|Alba, la Battelliera]] | **La Promessa** e **Il Debito** | Madre condivisa e complice del sacrificio di Nera | La Promessa protegge il fratello senza ricordare l'origine della promessa; Il Debito scopre di essere sopravvissuto al posto della sorella. |
+| [[NPCs/NPC-04_Alba_La_Battelliera\|Alba Venturi, la Battelliera]] | **La Promessa** e **Il Debito** | Madre condivisa e complice del sacrificio di Nera | La Promessa protegge il fratello senza ricordare l'origine della promessa; Il Debito scopre di essere sopravvissuto al posto della sorella. |
 
 ## Rete dei rapporti nella trama
 
@@ -33,14 +35,14 @@
 
 ## PNG attuali
 
-- [[NPCs/NPC-01_Ivo_Il_Custode|Ivo, il Custode]] — padre di La Promessa, Il Debito e Nera; marito di Alba
-- [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara Varda, la Persona Designata]] — discendente di Elian, custode dei registri civici correnti e candidata al vincolo
+- [[NPCs/NPC-01_Ivo_Il_Custode|Ivo Venturi, il Custode]] — padre di La Promessa, Il Debito e Nera; marito di Alba
+- [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara Varesi, la Persona Designata]] — discendente di Elian, custode dei registri civici correnti e candidata al vincolo
 - [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita|Tomaso Riva, sindaco di Varda]] — decisore politico della comunità
-- [[NPCs/NPC-04_Alba_La_Battelliera|Alba, la Battelliera]] — madre di La Promessa, Il Debito e Nera; moglie di Ivo
+- [[NPCs/NPC-04_Alba_La_Battelliera|Alba Venturi, la Battelliera]] — madre di La Promessa, Il Debito e Nera; moglie di Ivo Venturi
 
 ## Figure storiche o cancellate
 
-- [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode|Elian Varda, il Primo Custode]] — primo sacrificato e padre biologico di Mara; la sua scelta è stata rimossa dalla storia ufficiale
+- [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode|Elian Varesi, il Primo Custode]] — primo sacrificato e padre biologico di Mara; la sua scelta è stata rimossa dalla storia ufficiale
 - [[NPCs/NPC-06_Nera|Nera]] — figlia di Ivo e Alba, sacrificata al posto de Il Debito e cancellata dalla memoria
 
 ## Entità

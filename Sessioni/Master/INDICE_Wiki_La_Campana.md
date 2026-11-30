@@ -1,6 +1,6 @@
 # La Campana sotto il Lago - Wiki master
 
-> Solo master · Ultima modifica: 2026-11-22. Le risposte sono collegate direttamente alle sezioni utili. Canone: [[Sessioni/Master/SES-00_Andamento]].
+> Solo master · Ultima modifica: 2026-11-30. Le risposte sono collegate direttamente alle sezioni utili. Canone: [[Sessioni/Master/SES-00_Andamento]].
 
 [[#Partenza|Partenza]] · [[#Stato al tavolo|Stato]] · [[#Luoghi|Luoghi]] · [[#Domande per argomento|Domande]] · [[#Personaggi|Personaggi]] · [[#Oggetti e indizi|Oggetti]] · [[#Eventi e finali|Eventi]] · [[#Altri indici|Indici]]
 
@@ -21,7 +21,7 @@ Prima di iniziare, distribuisci i [[Sessioni/Giocatori/PG-10_Pregenerati_Stampa.
 - [ ] Nodo sostituzione
 - [ ] Token nastro
 - [ ] Token chiave
-- [ ] Token foglietto
+- [ ] Token registro
 - [ ] Token ciondolo
 - [ ] HND-02 trovato · PG presenti: __________ · Finestra finale rimasta: __________
 
@@ -38,6 +38,9 @@ I quattro nodi e HND-02 sono requisiti distinti; i token vanno al centro del cer
 - [[Luoghi/INDICE_Luoghi|Indice delle schede originali dei luoghi]].
 
 ## Domande per argomento
+
+- Che cosa sanno i PG prima di iniziare? [[Sessioni/Master/SES-00_Andamento#Conoscenze iniziali dei PG|Conoscenze condivise e limiti]]
+- A cosa serve l'anagrafe e come si distingue dal registro delle consegne? [[Sessioni/Master/SES-15_Municipio_E_Anagrafe#Che cos'è l'anagrafe|Sistema e codici]]
 
 ### Designazione e consenso
 
@@ -65,8 +68,8 @@ I quattro nodi e HND-02 sono requisiti distinti; i token vanno al centro del cer
 
 ### Elian, registri e sogni
 
-- Chi era Elian? [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode#Elian - Chi era?|Figura storica]] · [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita#Tomaso - Chi era Elian?|Tomaso]]
-- Cosa rivelano il registro e il frottage? [[Sessioni/Master/SES-15_Municipio_E_Anagrafe#Il frottage|Scoperta e foglietto]] · [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode#Elian - Che cosa rivela il registro?|Risposta breve]]
+- Chi era Elian? [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode#Elian - Chi era?|Figura storica]] · [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita#Tomaso - Chi era Elian?|Tomaso]]
+- Cosa rivelano il registro e il frottage? [[Sessioni/Master/SES-15_Municipio_E_Anagrafe#Il frottage|Scoperta e token-registro]] · [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode#Elian - Che cosa rivela il registro?|Risposta breve]]
 - Cosa sogna Mara? [[NPCs/NPC-02_Mara_La_Persona_Designata#Mara - Che cosa sogni?|Mara]] · [[NPCs/NPC-02_Mara_La_Persona_Designata#Mara - Che cosa sai di tuo padre?|Suo padre]]
 - Chi ha rimosso la pagina? [[Sessioni/Master/SES-15_Municipio_E_Anagrafe#Chi ha tolto la prima registrazione?|Pagina e note]] · [[NPCs/NPC-01_Ivo_Il_Custode#Ivo - Perché hai nascosto pagine ad Ada?|Ivo e Ada]]
 
@@ -88,13 +91,13 @@ I quattro nodi e HND-02 sono requisiti distinti; i token vanno al centro del cer
 
 **PNG presenti:** [[NPCs/NPC-01_Ivo_Il_Custode#Domande e risposte|Ivo]] · [[NPCs/NPC-02_Mara_La_Persona_Designata#Domande e risposte|Mara]] · [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita#Domande e risposte|Tomaso]] · [[NPCs/NPC-04_Alba_La_Battelliera#Domande e risposte|Alba]] · [[NPCs/NPC-08_Gemma#Domande e risposte|Gemma]] · [[NPCs/NPC-09_Dario#Domande e risposte|Dario]].
 
-**Figure e presenza:** [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode#Domande e risposte|Elian]] · [[NPCs/NPC-06_Nera#Domande e risposte|Nera]] · [[NPCs/NPC-07_La_Voce_Profonda#Domande e risposte|Voce Profonda]] · [[Sessioni/Master/SES-18_Altri_Quartieri#Altri incontri|Abitanti]].
+**Figure e presenza:** [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode#Domande e risposte|Elian]] · [[NPCs/NPC-06_Nera#Domande e risposte|Nera]] · [[NPCs/NPC-07_La_Voce_Profonda#Domande e risposte|Voce Profonda]] · [[Sessioni/Master/SES-18_Altri_Quartieri#Altri incontri|Abitanti]].
 
-**PG:** [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria|Ada]] · [[PG/La_Promessa/PG-02_Elio_Varda_La_Promessa|Elio]] · [[PG/La_Voce/PG-03_Silvio_Serra_La_Voce|Silvio]] · [[PG/Il_Debito/PG-04_Nino_Varda_Il_Debito|Nino]] · [[PG/Il_Ritorno/PG-05_Marta_Lodi_Il_Ritorno|Marta]]. Le sezioni master delle schede non vanno consegnate ai giocatori.
+**PG:** [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria|Ada]] · [[PG/La_Promessa/PG-02_Elio_Venturi_La_Promessa|Elio]] · [[PG/La_Voce/PG-03_Silvio_Serra_La_Voce|Silvio]] · [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] · [[PG/Il_Ritorno/PG-05_Marta_Lodi_Il_Ritorno|Marta]]. Le sezioni master delle schede non vanno consegnate ai giocatori.
 
 ## Oggetti e indizi
 
-- [[Sessioni/Master/SES-13_Piazza_Del_Mercato#Il nastro di Mara|Nastro]] · [[Sessioni/Master/SES-14_Borgo_Vecchio#La chiave|Chiave]] · [[Sessioni/Master/SES-15_Municipio_E_Anagrafe#Il frottage|Foglietto]] · [[Sessioni/Master/SES-17_Cripta_E_Finali#I resti e il ciondolo|Ciondolo e 019]].
+- [[Sessioni/Master/SES-13_Piazza_Del_Mercato#Il nastro di Mara|Nastro]] · [[Sessioni/Master/SES-14_Borgo_Vecchio#La chiave|Chiave]] · [[Sessioni/Master/SES-15_Municipio_E_Anagrafe#Il registro delle consegne|Registro delle consegne]] · [[Sessioni/Master/SES-17_Cripta_E_Finali#I resti e il ciondolo|Ciondolo e 019]].
 - [[Sessioni/Master/SES-17_Cripta_E_Finali#I reperti vicino al cerchio|HND-02 e HND-03]] · [[Oggetti/OBJ-01_La_Campana|Campana]] · [[Piste/INDICE_Piste|Indice piste]].
 
 ## Eventi e finali

@@ -1,6 +1,6 @@
 # Marta Lodi - Il Ritorno
 
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 > Pubblico: misto. La sezione **Segreto del master** non va consegnata ai giocatori.
 
@@ -16,11 +16,12 @@ Marta è un'esiliata tornata a Varda dopo anni. Conosce il paese attraverso abit
 
 ## Background
 
-Marta viveva nel Borgo Vecchio, dove conosceva il paese dalle finestre e dai saluti. Circa venticinque anni fa fu allontanata da Varda; il motivo è ormai sfocato e la sua casa non c'è più. Ha attraversato anni di esilio prima di tornare, decisa a capire quale torto si nasconda dietro il silenzio della comunità.
+Marta viveva nel Borgo Vecchio, dove conosceva il paese dalle finestre e dai saluti. Fu costretta a lasciare Varda nel 1003, dopo aver contestato pubblicamente una decisione di Tomaso; non partì di sua volontà. La casa non c'è più e il motivo preciso dell'allontanamento si è sfocato. Durante l'esilio si è costruita una vita fuori Varda e ha sposato Giorgio Lodi. È tornata da sola per capire quale torto si nasconda dietro il silenzio della comunità.
 
 ## Legami
 
-- **Tomaso Riva:** sindaco che la riconosce e insiste che Varda abbia ancora un posto per lei.
+- **Tomaso Riva:** sindaco che ordinò il suo allontanamento. Non si parlano dal 1003; alla sua prima assemblea di ritorno, oggi, lui le dice in pubblico: «A Varda c'è sempre posto per te.»
+- **Giorgio Lodi:** marito, vivo e residente fuori Varda. Sa che Marta è tornata da sola per affrontare il proprio passato; non è coinvolto nelle vicende del villaggio.
 - **Varda:** casa che deve decidere se riconoscerla o riconoscere il torto commesso.
 
 ## Desiderio e paura
@@ -42,7 +43,7 @@ Marta riconosce che gli indizi emersi dalla cappella appartengono ai sacrificati
 
 ## Segreto del master
 
-Circa 25 anni fa il villaggio offrì Lia, figlia piccola di Marta, e la dimenticò. Il residuo lasciato dalla Voce fu il campanello della sua bicicletta, rimasta in casa, che prese a suonare da solo; Tomaso lo presentò come designazione. Marta riconobbe il suono senza sapere perché, disse in assemblea che non indicava nessuno e tentò di fermare il rito, condotto da Ivo. Il villaggio dimenticò ciò che aveva detto e la prese per pazza, senza incolparla; Tomaso la fece esiliare, la sua casa fu chiusa dall'esterno e il campanello smise quando fu demolita: la bici è rimasta sotto le macerie. Il sigillo indebolito le ha lasciato la certezza dell'inganno e il vuoto di Lia senza la memoria cosciente. Gemma e Dario la sostengono. Lia torna a lei solo nel true ending.
+Nel ciclo del 19 novembre 1002 il villaggio offrì Lia, la figlia piccola di Marta, e la dimenticò. Nei mesi successivi il campanello della sua bicicletta, rimasta in casa, prese a suonare da solo; Tomaso lo presentò come una nuova designazione. Marta riconobbe il suono, disse in assemblea che non indicava nessuno e tentò di fermare il rito condotto da Ivo. Nel 1003 Tomaso ordinò che lasciasse Varda; gli anziani lo sostennero e la comunità non si oppose. Marta non partì spontaneamente. Il villaggio dimenticò la sua protesta e la prese per pazza, senza incolparla. La casa fu chiusa dall'esterno e demolita; il campanello smise e la bici restò sotto le macerie. Dopo l'esilio Marta sposò Giorgio Lodi, che vive ancora fuori Varda e non è coinvolto nei fatti del villaggio. Lei e Tomaso non si sono parlati in questi anni: «A Varda c'è sempre posto per te» è la prima frase che lui le rivolge al suo ritorno, detta in pubblico per controllare la situazione, non per riparare il torto. Gemma e Dario la sostengono. Lia torna alla memoria di Marta solo nel true ending.
 
 ## Frase
 
@@ -52,7 +53,7 @@ Circa 25 anni fa il villaggio offrì Lia, figlia piccola di Marta, e la dimentic
 - [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita]]
 - [[Sessioni/Master/SES-00_Andamento]]
 - [[NPCs/NPC-01_Ivo_Il_Custode]]
-- [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode]]
+- [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode]]
 - [[NPCs/NPC-07_La_Voce_Profonda]]
 - [[NPCs/NPC-08_Gemma]]
 - [[NPCs/NPC-09_Dario]]

@@ -1,6 +1,6 @@
 # Vault One-Shot Mastering
 
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 Vault operativo progettato per one-shot brevi ad alta resa: investigazione + azione + horror psicologico, con spazio reale alle scelte dei PG e convergenza morbida verso il climax.
 
@@ -33,7 +33,7 @@ Il canone dello scenario è [[Sessioni/Master/SES-00_Andamento]]: se un altro do
 
 Per lo stato delle attività e i collegamenti ai materiali da preparare, consulta [[TODO_La_Campana]].
 
-Per condurre la versione attiva in Obsidian, parti dalla [[Sessioni/Master/INDICE_Wiki_La_Campana|wiki master]]: collega luoghi, personaggi, domande, indizi e finali. Restano disponibili [[Sessioni/Master/SES-01_Run_Sheet_La_Campana|run sheet]] e [[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana|tracker dettagliato]]. I testi da consegnare sono in [[Sessioni/Handout/INDICE_Sessioni_Handout]]; la guida senza spoiler è in [[Sessioni/Giocatori/INDICE_Sessioni_Giocatori]].
+Per condurre la versione attiva in Obsidian, parti dall'[[Sessioni/Master/INDICE_Scene_La_Campana|indice scene]] e usa il [[Sessioni/Master/SES-01_Run_Sheet_La_Campana|run sheet]] come foglio operativo unico. La [[Sessioni/Master/INDICE_Wiki_La_Campana|wiki master]] serve per trovare risposte per argomento; il [[Sessioni/Master/SES-12_Manuale_Operativo_La_Campana|manuale operativo]] e il [[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana|tracker]] approfondiscono le procedure. I testi da consegnare sono in [[Sessioni/Handout/INDICE_Sessioni_Handout]]; le schede e i background giocatore sono in [[Sessioni/Giocatori/INDICE_Sessioni_Giocatori]].
 
 ## Convenzione nomi file
 

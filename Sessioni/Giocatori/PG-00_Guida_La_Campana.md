@@ -1,5 +1,7 @@
 # Guida giocatori - La Campana sotto il Lago
 
+> Ultima modifica: 2026-11-30.
+
 Una storia da giocare insieme in una sola sessione. Non serve aver già giocato di ruolo né conoscere il regolamento.
 
 ## Premessa
@@ -50,5 +52,7 @@ Prima di iniziare, concordiamo cosa escludere e cosa tenere fuori scena. Puoi pa
 ## Prima di iniziare
 
 Riceverai una scheda con passato, legami, desideri e ricordi del personaggio. Leggila: non devi impararla a memoria. Se un dettaglio o un ricordo non è adatto a te, concorda con il master una modifica. Le regole specifiche di questa storia saranno spiegate quando servono.
+
+I ricordi nel background sono già parte della tua storia, non obiettivi da sbloccare. Durante il gioco il master può chiederti di barrare un intero passaggio quando quel ricordo viene perso; non devi recitarlo o inventarne uno nuovo. Prima di chiederti una scelta irreversibile, il master ti spiegherà il costo concreto e ti chiederà il consenso.
 
 Ti basta arrivare con due idee: **perché rispondi alla lettera?** E **che rapporto hai con almeno uno degli altri personaggi?** Potete definirlo insieme all'inizio: parentela, amicizia, una promessa o un'esperienza condivisa. Non è necessario che tutti conoscano Varda da sempre.

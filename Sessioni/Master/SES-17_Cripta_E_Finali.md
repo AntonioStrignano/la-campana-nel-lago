@@ -1,6 +1,6 @@
 # Cripta - La scelta
 
-> Solo master · Ultima modifica: 2026-11-22. Canone: [[Sessioni/Master/SES-00_Andamento]].
+> Solo master · Ultima modifica: 2026-11-30. Canone: [[Sessioni/Master/SES-00_Andamento]].
 
 [[#Discesa|Discesa]] · [[#La cripta|Cripta]] · [[#I resti e il ciondolo|Resti]] · [[#I reperti vicino al cerchio|Reperti]] · [[#Domande e tentativi|Domande]] · [[#La scelta e i finali|Finali]] · [[#Da qui|Destinazioni]]
 
@@ -41,7 +41,7 @@ Il registro designava Nino, la cui scheda è il 014; il corpo ha il 019. I PG po
 Una pietra è sollevata: sotto il bordo si vedono cera nera e un lembo di carta. Una ricerca dichiarata vicino al cerchio trova senza tiro due fogli distinti, anche senza Ivo e anche se i PG non intendono fare un'offerta:
 
 - [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02, pagina della notte originaria]]: quinta chiave, separata dai quattro nodi. Il passo sul rito può completare il Nodo 1; i richiami ai Nodi 2 e 3 non sostituiscono le rispettive indagini.
-- [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio|HND-03, istruzioni al centro del cerchio]]: i quattro token sono nastro, chiave, foglietto e ciondolo.
+- [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio|HND-03, istruzioni al centro del cerchio]]: i quattro token sono nastro, chiave, registro delle consegne e ciondolo.
 
 ## Domande e tentativi
 
@@ -93,7 +93,7 @@ La Terza Via resta possibile prima della scadenza, anche dopo l'offerta. Se ries
 
 **Requisiti:** tutti e quattro i nodi scoperti, i loro token e HND-02. La Voce chiarisce a ogni PG superstite presente quale ricordo fondamentale perderebbe; nessuno può scegliere o pagare per un assente.
 
-Se tutti accettano volontariamente, pronunciano insieme il nome di Elian, dichiarano i nodi sciolti e offrono i ricordi fondamentali. Se anche uno rifiuta, nessuno barra il fondamentale: restano offerta, inazione o, se c'è tempo e ne ricorrono le condizioni, indagine.
+Invita chi vuole tentare la Terza Via a entrare nel cerchio. La Voce chiarisce individualmente a ogni PG superstite presente quale ricordo fondamentale perderebbe e chiede se acconsente. Nessuno può rispondere per un assente. Se tutti accettano volontariamente, il patto si spezza e i ricordi tornano condivisi; non è richiesta una formula o la pronuncia corale del nome di Elian. Se anche uno rifiuta, nessuno perde il fondamentale: restano offerta, inazione o, se c'è tempo e ne ricorrono le condizioni, indagine.
 
 > Il campanile restituisce il nome di Elian. Sulla riva una donna lascia cadere il secchio: si è appena ricordata di aver insegnato a qualcuno a nuotare. Un uomo apre la propria porta e chiama una persona morta da anni, con il tono con cui le chiedeva se volesse cenare. Per un respiro Varda sembra piena di gente. Le porte restano aperte. Da nessuna entra chi manca.
 

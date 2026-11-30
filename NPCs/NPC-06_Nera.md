@@ -1,7 +1,7 @@
 # Nera
 
 > Pubblico: riservato al master. Contiene la verità completa della famiglia di Ivo e Alba.
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 ## Domande e risposte
 
@@ -38,7 +38,7 @@ Ivo aveva promesso ad Alba che, se il sigillo fosse stato spezzato, Nera sarebbe
 
 ## Cosa resta di lei prima della rivelazione
 
-- **Il ciondolo**: il corpo nella cripta lo porta ancora addosso; La Promessa, Il Debito e Il Ritorno possono riconoscere il gesto o la forma senza recuperare subito il nome
+- **Il ciondolo**: il corpo nella cripta porta l'unico ciondolo fisico. Elio ricorda Alba che gli mostrava un oggetto simile, ma non ne possiede una copia; Nino avverte solo una familiarità incompleta. Nessuno recupera subito il nome.
 - **La Promessa (Elio)**: ricorda una promessa di protezione verso Nino, ma quella protezione era stata fatta originariamente a Nera; il dovere si è spostato sul fratello dopo la cancellazione
 - **Il Debito (Nino)**: ricorda solo la fuga e un debito verso Alba, senza sapere che chi ha preso il suo posto è sua sorella
 - **Il Ritorno (Marta)**: resta estranea alla famiglia; il vuoto che riaffiora in lei è quello di Lia, non di Nera
@@ -67,7 +67,7 @@ La terza via non restituisce un indizio graduale: restituisce una storia intera 
 - [[Sessioni/Master/INDICE_Wiki_La_Campana|Indice generale della wiki]]
 - [[NPCs/NPC-01_Ivo_Il_Custode]]
 - [[NPCs/NPC-04_Alba_La_Battelliera]]
-- [[PG/La_Promessa/PG-02_Elio_Varda_La_Promessa]]
-- [[PG/Il_Debito/PG-04_Nino_Varda_Il_Debito]]
+- [[PG/La_Promessa/PG-02_Elio_Venturi_La_Promessa]]
+- [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito]]
 - [[Oggetti/OBJ-01_La_Campana]]
 - [[Sessioni/Master/SES-06_Verita_La_Campana]]

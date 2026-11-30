@@ -1,5 +1,7 @@
 # Epiloghi - La Campana sotto il Lago
 
+> Ultima modifica: 2026-11-30.
+
 > Solo master. Leggi il finale corrispondente, poi scegli le scene dei PG presenti. I vivi possono rispondere; i morti compaiono solo nei ricordi. Non dire ai giocatori cosa provano. Se un ricordo è stato sostituito per accordo al tavolo, usa quello nuovo.
 
 ## Nessuna offerta
@@ -30,7 +32,7 @@ La Voce tace, l'acqua si ferma se stava salendo. Dai ai PG il tempo di risalire 
 
 ### Mara: una memoria che non è sua
 
-> «Grazie per aver detto il suo nome.» Mara guarda chi ha parlato nel cerchio. «So che era mio padre. Non so che voce avesse. Qualcuno se la ricorda?»
+> «Grazie per avergli restituito un posto nella storia.» Mara guarda il gruppo. «So che era mio padre. Non so che voce avesse. Qualcuno se la ricorda?»
 
 Se in assemblea le hanno dato spazio, aggiunge: «In piazza avete aspettato che rispondessi io.» Elian arrivò per conto dell'associazione e morì prima che Mara nascesse. Lei non ha ricordi vissuti di lui. I frammenti sognati erano residui del patto, non infanzia rimossa. Se Tomaso è vivo, riconosce il volto di Elian e può offrirle un dettaglio ordinario prima di ogni ammissione: «Mentre parlava arrotolava sempre le maniche. Anche d'inverno.» Mara può chiedergli chi fosse prima di chiedergli che cosa gli abbia fatto. Se Tomaso è morto o assente, Mara chiede ai PG di conservare il registro: la risposta può arrivare in un altro giorno, non da una memoria inventata. Se la vittima è Mara, non leggere questa scena: qualcuno sulla riva pronuncia il suo nome e può porre la domanda a Tomaso in sua memoria.
 

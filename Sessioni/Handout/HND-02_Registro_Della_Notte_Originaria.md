@@ -1,6 +1,6 @@
 # Registro della notte originaria
 
-> Ultima modifica: 2026-11-19.
+> Ultima modifica: 2026-11-30.
 
 > Handout da consegnare ai giocatori quando lo trovano nella cripta. Non include le note tra parentesi quadre.
 
@@ -10,7 +10,7 @@
 
 **Notte della piena, terzo giorno**
 
-Elian Varda.
+Elian Varesi.
 
 *Una striscia di carta è stata strappata.*
 
@@ -36,7 +36,7 @@ Un custode non è una condanna.
 
 È una memoria tenuta da una sola persona quando tutti gli altri hanno scelto di lasciarla cadere.
 
-Se il nome di Elian verrà pronunciato da più di una voce, la rimozione non potrà più nutrire il patto. La campana dovrà restituire ciò che conserva, o chiedere qualcosa che nessuno ha ancora saputo nominare.
+Se il nome e la storia di Elian torneranno a essere condivisi, la rimozione non potrà più nutrire il patto. La campana dovrà restituire ciò che conserva, o chiedere qualcosa che nessuno ha ancora saputo nominare.
 
 Non chiamate risposta il silenzio che viene dopo.
 

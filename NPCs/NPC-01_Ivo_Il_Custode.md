@@ -1,6 +1,6 @@
-# Il Custode
+# Ivo Venturi, il Custode
 
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 ## Domande e risposte
 
@@ -15,6 +15,10 @@
 ### Ivo - Chi è stato sacrificato prima?
 
 Ricorda i sacrificati ma protegge la propria responsabilità. Se c'è fiducia, può ammettere di aver condotto il rito della notte dell'esilio di Marta, senza nominare Lia. Resta vago sulla persona consegnata al posto di Nino e non pronuncia il nome di Nera.
+
+### Ivo - A cosa serve l'anagrafe?
+
+«Tomaso la fece mettere in ordine quando divenne sindaco. Serve a contare gli abitanti e registrare nascite, morti e trasferimenti; ogni persona ha una scheda e un codice.» Se chiedono la differenza, spiega che il registro delle consegne annota i cicli e non è l'anagrafe. Non sa, o non ammette, perché manchino i fascicoli 014 e 019; non risolve il Nodo 4.
 
 ### Ivo - Che cosa significano i segni?
 
@@ -121,8 +125,8 @@ Se i PG collegano la fuga del Debito, il travestimento, la cicatrice di Alba e l
 - [[Sessioni/Master/INDICE_Wiki_La_Campana|Indice generale della wiki]]
 - [[Sessioni/Master/SES-00_Andamento]]
 - [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria]]
-- [[PG/La_Promessa/PG-02_Elio_Varda_La_Promessa]]
-- [[PG/Il_Debito/PG-04_Nino_Varda_Il_Debito]]
+- [[PG/La_Promessa/PG-02_Elio_Venturi_La_Promessa]]
+- [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito]]
 - [[Luoghi/LUO-02_La_Cappella_Sommersa]]
 - [[NPCs/NPC-06_Nera]]
 - [[NPCs/NPC-04_Alba_La_Battelliera]]

@@ -1,6 +1,6 @@
-# Mara Varda, la Persona Designata
+# Mara Varesi, la Persona Designata
 
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 ## Domande e risposte
 
@@ -68,4 +68,4 @@ Se Ada o i PG chiedono della notte originaria, descrive una figura impaurita che
 - [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria]]
 - [[NPCs/NPC-01_Ivo_Il_Custode]]
 - [[Luoghi/LUO-02_La_Cappella_Sommersa]]
-- [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode]]
+- [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode]]

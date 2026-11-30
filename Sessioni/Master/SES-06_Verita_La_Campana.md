@@ -1,5 +1,7 @@
 # Verità del Master - La Campana sotto il Lago
 
+> Ultima modifica: 2026-11-30.
+
 > Meccaniche e sottotrame valide; ordine degli eventi, finali, Voce come avatar, Tomaso–Elian e Marta–Lia sono in [[Sessioni/Master/SES-00_Andamento]], che prevale.
 > Questo file contiene spoiler completi. Non condividerlo con i giocatori.
 
@@ -19,13 +21,13 @@ Il sacrificio stabilì la Voce nella cripta e lasciò un residuo del ricordo del
 
 Quando il sigillo si indebolisce, il lago si ritira a ogni rintocco: prima si vede solo la punta del campanile con la campana, poi un terzo della torre, poi la cima calpestabile dalla barca; dopo il terzo rintocco la torre è tutta fuori e le scale scendono asciutte fino alla cripta. Se il villaggio non offre nessuno entro il terzo rintocco, la Voce comincia a divorare autonomamente volti, legami e infine la storia comune. Il prosciugamento non è la conseguenza del rito: è la finestra in cui il rito può essere compiuto o spezzato.
 
-Il primo custode, Elian Varda, accettò volontariamente. La comunità non avrebbe dovuto dimenticarlo: avrebbe dovuto ricordare il suo nome e raccontare la sua scelta. Invece, quando il dolore divenne insopportabile, gli anziani cancellarono il suo nome dai registri e trasformarono il rito in una tradizione anonima.
+Il primo custode, Elian Varesi, accettò volontariamente. La comunità non avrebbe dovuto dimenticarlo: avrebbe dovuto ricordare il suo nome e raccontare la sua scelta. Invece, quando il dolore divenne insopportabile, gli anziani cancellarono il suo nome dai registri e trasformarono il rito in una tradizione anonima.
 
 Da quel momento la campana ha mantenuto il villaggio in una stabilità falsa. Ogni persona offerta è stata dimenticata dal villaggio e lasciata morire nel campanile sommerso. I resti dei sacrificati sono ancora lì, coperti di alghe; la Voce può muoverli quando qualcuno entra. Sono prigionieri della tradizione, ripetono l'ultimo ordine ricevuto e difendono il rito perché credono che interromperlo renda inutile la loro morte. Il custode attuale conosce la verità, ma non può spezzare il patto da solo.
 
 ## La persona designata
 
-La persona designata è **Mara Varda**, figlia di Elian e archivista dei registri civici correnti. Nacque dopo il sacrificio del padre e non lo conobbe. Sogna frammenti della notte originaria perché le arrivano residui della Voce, non ricordi personali. Il suo sangue non la rende predestinata: il ciclo fa emergere residui, non sceglie vittime. Tomaso, compagno di Elian, la propone perché è l'ultimo legame vivente con lui e presenta la proposta come conseguenza dei segni.
+La persona designata è **Mara Varesi**, figlia di Elian e archivista dei registri civici correnti. Nacque dopo il sacrificio del padre e non lo conobbe. Sogna frammenti della notte originaria perché le arrivano residui della Voce, non ricordi personali. Il suo sangue non la rende predestinata: il ciclo fa emergere residui, non sceglie vittime. Tomaso, compagno di Elian, la propone perché è l'ultimo legame vivente con lui e presenta la proposta come conseguenza dei segni.
 
 La designazione non è una lista magica e non è un ordine della Voce Profonda. È una procedura umana nata dopo la cancellazione del nome di Elian. In questa sessione Tomaso propone Mara e porta la proposta davanti all'assemblea; gli abitanti possono ratificarla, contestarla o rifiutarsi di seguirla. Non c'è un voto formale né una scelta soprannaturale: Tomaso risponde della proposta, la comunità della sua adesione e il Custode conduce il passaggio senza poter imporre l'offerta.
 
@@ -45,7 +47,7 @@ Il custode è **Ivo**, marito di Alba e padre di La Promessa, Il Debito e Nera. 
 
 Tomaso è vincolato alla Voce perché fu lui a rompere il sigillo originario. Elian era il suo compagno: Tomaso ricorda il suo nome, non il suo volto, ed è stato lui a richiudere il passaggio con Elian dentro. Il vincolo gli permette di ricordare i sacrificati e riconoscere che i segni sono residui del passato, mentre il villaggio dimentica ogni vittima. Il prezzo è non poter sottrarsi alla memoria della propria responsabilità. Tomaso ha usato questa posizione per presentare i residui come ordini della Voce e mantenere il controllo della comunità.
 
-Il Ritorno aveva ricostruito la stessa verità prima dell’esilio: aveva riconosciuto nel segno un suono della propria casa e capito che gli indizi appartenevano alle vittime già dimenticate e non designavano automaticamente il prossimo sacrificio. Tomaso lo fece allontanare perché la sua testimonianza avrebbe distrutto la legittimità della procedura. L’indebolimento del sigillo gli ha sottratto la memoria cosciente dell’indagine, ma gli ha lasciato frammenti, reazioni fisiche al lago e la certezza che Tomaso gli abbia mentito. Circa 25 anni fa il villaggio offrì Lia, figlia piccola di Marta, e la dimenticò; il residuo fu il campanello della sua bicicletta, rimasta in casa, che prese a suonare da solo. Marta lo riconobbe, disse in assemblea che non indicava nessuno e tentò di fermare il rito; Ivo, già Custode, condusse il passaggio. Il villaggio dimenticò ciò che aveva detto e la prese per pazza, senza incolparla; la sua casa fu chiusa dall'esterno, il campanello smise quando fu demolita e la bici è rimasta sotto le macerie. Gemma e Dario le sono rimasti vicini.
+Il Ritorno aveva ricostruito la stessa verità prima dell’esilio: aveva riconosciuto nel segno un suono della propria casa e capito che gli indizi appartenevano alle vittime già dimenticate e non designavano automaticamente il prossimo sacrificio. Tomaso lo fece allontanare perché la sua testimonianza avrebbe distrutto la legittimità della procedura. L’indebolimento del sigillo gli ha sottratto la memoria cosciente dell’indagine, ma gli ha lasciato frammenti, reazioni fisiche al lago e la certezza che Tomaso gli abbia mentito. Nel ciclo del 19/11/1002 il villaggio offrì Lia, figlia piccola di Marta, e la dimenticò; il residuo fu il campanello della sua bicicletta, rimasta in casa, che prese a suonare da solo. Marta lo riconobbe, disse in assemblea che non indicava nessuno e tentò di fermare il rito; Ivo, già Custode, condusse il passaggio. Nel 1003 Tomaso ordinò che lasciasse Varda; gli anziani sostennero la decisione e la comunità non si oppose. Il villaggio dimenticò la protesta e la prese per pazza, senza incolparla; la casa fu chiusa dall'esterno, il campanello smise quando venne demolita e la bici rimase sotto le macerie. Durante l'esilio Marta sposò Giorgio Lodi, che vive fuori Varda e non è coinvolto nei fatti del villaggio. Lei e Tomaso non si parlarono fino al ritorno di lei nel 1026. Gemma e Dario le sono rimasti vicini.
 
 Nel 1007 il villaggio designò Il Debito, tredicenne, come vittima. Ivo propose ad Alba di consegnare Nera al suo posto e la manipolò con una falsa urgenza: le fece credere che senza una consegna immediata la Voce avrebbe divorato tutti i ricordi. Alba accettò. Nera comprese la sostituzione e accettò fidandosi ciecamente del padre; non fu lei a proporla. Ivo e Alba organizzarono il travestimento; Il Debito fuggì prima di essere visto entrare nel rito. Il nastro nuovo assegnato a Nino passò a Nera e le restò largo perché era stato fatto per lui. Il villaggio non vide la sostituzione e conservò versioni diverse: tutti ricordarono di aver perso un figlio, ma nessuno seppe quale, mentre un altro figlio era partito per il dolore. Alba tentò di interrompere il rito, venne ferita dai resti annegati e fu trattenuta da Ivo mentre Nera veniva presa. Ivo le disse che, spezzando il sigillo, la figlia sarebbe tornata. Era una menzogna: il sigillo restituisce i ricordi, non i morti.
 
@@ -115,9 +117,9 @@ La persona scelta perde identità e ricordi, viene condotta nella cripta attrave
 
 ### Terza via: ricordare tutti
 
-La soluzione quasi impossibile è ricostruire il nome di Elian e pronunciarlo insieme nella cripta, davanti alla Voce. Le voci dei PG risuonano attraverso il campanile e raggiungono il villaggio: la dichiarazione è pubblica perché viene condivisa da più persone e udita dalla comunità, non perché i PG debbano tornare in piazza. In questo modo il patto perde il nutrimento della rimozione. Quando il patto si spezza, Alba e i PG ricordano Nera tutto insieme, compresa la fuga del Debito, il travestimento, la ferita e la menzogna di Ivo.
+La Terza Via non richiede una formula: richiede di ricostruire ciò che la comunità ha rimosso e scegliere consapevolmente di spezzare il patto. Con i quattro nodi e HND-02, i PG entrano nel cerchio; la Voce chiarisce a ciascuno il ricordo fondamentale che perderebbe e chiede se acconsente. Solo il consenso di tutti i PG superstiti presenti avvia lo scambio. Quando il patto si spezza, la memoria di Elian torna condivisa e Alba e i PG ricordano Nera, compresa la fuga del Debito, il travestimento, la ferita e la menzogna di Ivo.
 
-Per riuscirci bisogna sciogliere quattro nodi: come funziona il rito (il nome da solo non è un ordine), i segni come residui dei sacrificati, il patto che si nutre dell'oblio, la storia di Nera e Ivo. Poi si pronuncia il nome di Elian insieme e ogni PG offre in modo permanente un ricordo fondamentale; la Voce prende quei ricordi in cambio, l'avatar viene eliminato, la torre crolla e la campana resta spaccata e muta sul fondo. Il lago resta lago, sulla riva sbocciano nontiscordardime e tutti ricordano tutto.
+Per riuscirci bisogna sciogliere quattro nodi: come funziona il rito (un nome da solo non è un ordine), i segni come residui dei sacrificati, il patto che si nutre dell'oblio, la storia di Nera e Ivo. I PG dichiarano la propria intenzione con le azioni e le parole che preferiscono; non devono pronunciare insieme il nome di Elian. Dopo il consenso individuale, ogni PG offre in modo permanente un ricordo fondamentale; la Voce prende quei ricordi in cambio, l'avatar viene eliminato, la torre crolla e la campana resta spaccata e muta sul fondo. Il lago resta lago, sulla riva sbocciano nontiscordardime e tutti ricordano tutto.
 
 La terza via non è una ricompensa per aver trovato tutti gli indizi. È una scelta disperata per salvare la comunità senza consegnare una persona, accettando però una ferita personale permanente.
 
@@ -160,6 +162,6 @@ Questo retroscena riguarda ciò che succede dopo l'estrazione e non modifica gli
 ## Note correlate
 
 - [[Sessioni/Master/SES-00_Andamento]]
-- [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode]]
+- [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode]]
 - [[NPCs/NPC-06_Nera]]
 - [[NPCs/NPC-07_La_Voce_Profonda]]

@@ -8,7 +8,7 @@
 
 Nino è un viaggiatore abituato a restituire subito ogni aiuto. È il fratello minore di Elio e porta addosso un debito che non ricorda di aver contratto.
 
-Porta con sé la propria scheda anagrafica, che sottrasse durante la fuga da Varda. Riporta il codice NV-09930602-01, corrispondente alla nascita del 2 giugno 993; non elenca i genitori e porta il riferimento al fascicolo 014. Al suo ritorno Alba lo riconosce e gli raccomanda prudenza; nascondersi resta una sua scelta. Più a lungo si espone in paese, più gli abitanti si chiedono se davvero lui sia il figlio che ricordano come consegnato.
+Porta con sé la propria scheda anagrafica, presa quando Alba lo fece partire da Varda senza spiegargli il motivo. Riporta il codice NV-09930602-01, corrispondente alla nascita del 2 giugno 993; non elenca i genitori e porta il riferimento al fascicolo 014, che Nino non ha mai saputo interpretare. Al suo ritorno Alba lo riconosce e gli raccomanda prudenza; nascondersi resta una sua scelta. Più a lungo si espone in paese, più gli abitanti si chiedono se davvero lui sia il figlio che ricordano come consegnato.
 
 ## Anagrafica e aspetto
 
@@ -18,11 +18,11 @@ Porta con sé la propria scheda anagrafica, che sottrasse durante la fuga da Var
 
 ## Background
 
-Nino è cresciuto a Varda con Alba ed Elio. Da ragazzo sua madre lo ha aiutato a fuggire, quando il villaggio lo aveva scelto; da allora ha vissuto viaggiando e ha imparato a cavarsela restituendo ogni favore appena possibile. È tornato con la propria scheda anagrafica e con domande sul prezzo della sua sopravvivenza.
+Nino è cresciuto a Varda con Alba ed Elio. A tredici anni Alba lo fece partire prima dell'alba, senza spiegargli perché né cosa fosse successo in paese. Da allora ha vissuto viaggiando e ha imparato a cavarsela restituendo ogni favore appena possibile. È tornato con la propria scheda anagrafica, il numero 014 che non sa spiegare e domande su ciò che sua madre non gli ha mai raccontato.
 
 ## Legami
 
-- **Alba:** madre. Lo ha fatto fuggire quando il villaggio lo aveva scelto.
+- **Alba:** madre. A tredici anni lo fece partire da Varda senza spiegargli il motivo.
 - **Elio:** fratello maggiore, la persona che lo cerca prima di ogni decisione pericolosa.
 
 ## Desiderio e paura

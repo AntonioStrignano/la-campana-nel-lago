@@ -1,5 +1,7 @@
 # Testualità da leggere - La Campana sotto il Lago
 
+> Ultima modifica: 2026-11-30.
+
 > Categoria: letture. Pubblico: tavolo. Le note tra parentesi quadre sono per il master e non vanno lette. L'ordine degli eventi è in [[Sessioni/Master/SES-00_Andamento]].
 
 ## Incipit
@@ -62,7 +64,7 @@
 >
 > Non ha l'aria di chi è appena arrivata. Sembra piuttosto qualcuno che ha camminato molto per raggiungere un punto che conosceva già.
 >
-> "Mi chiamo Mara Varda", dice. "Da bambina mi hanno detto che mio padre se n'era andato e che non c'era altro da sapere. Non lo ricordo. Ricordo solo che mi manca."
+> "Mi chiamo Mara Varesi", dice. "Da bambina mi hanno detto che mio padre se n'era andato e che non c'era altro da sapere. Non lo ricordo. Ricordo solo che mi manca."
 >
 > Guarda la campana in lontananza, poi voi.
 >
@@ -200,7 +202,7 @@
 
 ## Finale: ricordare tutti
 
-> Pronunciate il nome di Elian insieme.
+> Entrate nel cerchio. La Voce vi dirà a ciascuno che cosa perdereste e vi chiederà se acconsentite. Nessuno può rispondere per un altro.
 >
 > Per la prima volta, la campana produce un suono che non ferisce. Dal villaggio arriva un coro di voci: persone che ricordano chi hanno perduto, cosa hanno promesso e quale paura li ha spinti a cancellarlo.
 >

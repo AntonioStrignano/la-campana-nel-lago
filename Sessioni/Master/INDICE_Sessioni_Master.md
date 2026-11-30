@@ -2,15 +2,13 @@
 
 > Materiale con spoiler completi, riservato al master. Non condividere con i giocatori.
 
-> Ultima modifica: 2026-11-22.
+> Ultima modifica: 2026-11-30.
 
 ## Al tavolo
 
-**Percorso wiki:** [[Sessioni/Master/INDICE_Wiki_La_Campana|Apri la wiki master]] per navigare tra luoghi, personaggi e risposte direttamente per argomento.
+**Scene:** [[Sessioni/Master/INDICE_Scene_La_Campana|Apri l'indice di conduzione per scene]].
 
-**Sinistra:** [[Sessioni/Master/SES-01_Run_Sheet_La_Campana|Run sheet]] per ordine, battute e letture. **Destra:** [[Sessioni/Master/SES-12_Manuale_Operativo_La_Campana|Manuale operativo]] per indizi, PNG, regole e deviazioni.
-
-In Obsidian apri le due note in schede separate e trascina la scheda del manuale sul bordo destro. Blocca il run sheet dal menu della scheda. Usa i numeri 01–05 in cima alle due note per passare alla stessa scena: i pannelli scorrono indipendentemente.
+**Conduzione in un pannello:** [[Sessioni/Master/INDICE_Scene_La_Campana|Indice scene]] per orientarti · [[Sessioni/Master/SES-01_Run_Sheet_La_Campana|Run sheet]] per leggere e gestire la sessione. Consulta il [[Sessioni/Master/SES-12_Manuale_Operativo_La_Campana|manuale operativo]] o la [[Sessioni/Master/INDICE_Wiki_La_Campana|wiki per argomento]] solo quando serve un dettaglio.
 
 ## Quando serve
 
