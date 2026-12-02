@@ -1,5 +1,13 @@
 # Avanzamento operativo - 30/11/2026
 
+- 02/12/2026: riscritto il background giocatore di Elio con informazioni permanenti, tre ricordi affettivi in corsivo e la promessa separata; ciondolo e conoscenze indispensabili restano fuori dalle parti cancellabili. Da allineare scheda master ed epilogo.
+- 02/12/2026: registrati nell'indice PG i criteri generali concordati per i background; allineata la scheda master di Elio ai quattro passaggi e alla nuova cronologia di Nera. Gli altri PG e le fonti master sulla famiglia sono ancora da rivedere.
+- 02/12/2026: allineati canone, Nera, Alba, tracker, mappa, lettura ed epilogo: Nera è la sorella minore, dodicenne nel 1007; la promessa eventualmente offerta non ritorna a Elio. Indicata in guida e run sheet la gestione del corsivo di Elio.
+- 02/12/2026: allineati verità e atlante alla Nera dodicenne; corretto il riconoscimento del ciondolo in HND-01 e rimosso dalla scheda stampabile di Elio il riferimento permanente alla promessa. PDF di Elio e fascicolo da rigenerare.
+- 02/12/2026: rigenerato il PDF individuale di Elio dal riepilogo aggiornato; verificare la versione finale e aggiornare il fascicolo completo.
+- 02/12/2026: rigenerato il fascicolo completo dei pregenerati con la scheda aggiornata di Elio; verificare il numero di pagine.
+- 02/12/2026: precisati l'ordine dei ricordi di Elio e il fatto che sospetta, ma non conosce, la fuga di Nino; rimossa dalla scheda master la nota di allineamento ormai superata.
+
 - Creato e collegato `Sessioni/Master/INDICE_Scene_La_Campana.md` dall'indice master: percorso per scene, link diretti e distinzione tra registro/frottage e anagrafe. Verificate l'esistenza dei documenti di destinazione e l'assenza di errori nei file modificati.
 - Collegato l'indice scene all'apertura della run sheet e aggiornata la data di modifica; le destinazioni del nuovo indice restano raggiungibili senza spostare i file.
 - Riscritto HND-03 nel sorgente e nel reperto stampabile: quattro oggetti al centro, ingresso nel cerchio e consenso individuale dopo che la Voce chiarisce il costo; nessuna formula corale richiesta.

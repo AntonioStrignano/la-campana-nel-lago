@@ -134,7 +134,7 @@ Se il good ending viene seguito dalla Terza Via prima della scadenza, gli esiti 
 ### Regole trasversali
 - **Campana colpita:** si frattura, emette un rintocco debole che non conta nella scala, consuma Ricordo I (poi II, mai III) a tutti i presenti entro il perimetro del lago e si rigenera. I PNG presenti perdono un dettaglio leggero.
 - **Violenza contro il villaggio:** non c'è combattimento. Nives e la folla possono presidiare il molo, chiudere il municipio, isolare Mara, zittire i testimoni o evacuare i bambini. Costa 5-10 minuti e non blocca mai i core clue; i rintocchi cadono ai tempi previsti.
-- **Età:** Tomaso circa 55, Mara circa 25 (figlia di Elian, nata dopo la sua morte nel 1001), Elio circa 37, Nino circa 33 e Nera circa 39. Al sacrificio del 1007 Elio, Nino e Nera avevano rispettivamente 17, 13 e 19 anni.
+- **Età:** Tomaso circa 55, Mara circa 25 (figlia di Elian, nata dopo la sua morte nel 1001), Elio 37 e Nino 33. Al sacrificio del 19 maggio 1007 Elio aveva 17 anni, Nino 13 e Nera, la più piccola, 12. Il giorno esatto di nascita di Nera non è ancora stabilito.
 - **Ivo** è già Custode da circa 25 anni: condusse il rito di Lia e quello di Nera.
 
 Per ogni PNG: stato, cosa fa, leva dei PG, record da segnare live.

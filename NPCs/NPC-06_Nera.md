@@ -1,7 +1,7 @@
 # Nera
 
 > Pubblico: riservato al master. Contiene la verità completa della famiglia di Ivo e Alba.
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-02.
 
 ## Domande e risposte
 
@@ -22,8 +22,8 @@ Solo dopo il ritorno della memoria: Ivo propose lo scambio e creò una falsa urg
 No. È morta e non è un PNG con battute proprie: appare attraverso resti, oggetti e ricordi. Spezzare il patto restituisce la memoria di Nera, non la sua vita.
 
 ## Scheda 30 secondi
-- Ruolo in storia: terza figlia di Ivo e Alba, sorella di La Promessa (Elio) e Il Debito (Nino); cancellata dalla memoria di tutti, compresa la propria famiglia
-- Stato: morta nel 1007, a circa diciannove anni, consegnata al posto del fratello; il suo ricordo torna solo quando il patto viene spezzato
+- Ruolo in storia: figlia più piccola di Ivo e Alba, sorella minore di Elio e Nino; cancellata dalla memoria del villaggio e della propria famiglia, mentre Ivo e Tomaso la ricordano
+- Stato: morta il 19 maggio 1007, a dodici anni, consegnata al posto di Nino; la sua memoria torna al villaggio quando il patto viene spezzato
 - Segreto utile: Ivo propose ad Alba di consegnare Nera al posto di Nino e la manipolò con una falsa urgenza. Nera comprese la sostituzione e accettò fidandosi ciecamente del padre.
 - Oggetto simbolo: un ciondolo di bronzo con tre onde incise, fatto da Alba per i tre figli — vedi [[Oggetti/OBJ-01_La_Campana]]
 - Perché conta ora: la sua cancellazione è la ferita segreta che tiene unita e insieme deformata la famiglia; la sua rivelazione è il climax emotivo della Terza Via
@@ -32,7 +32,7 @@ No. È morta e non è un PNG con battute proprie: appare attraverso resti, ogget
 
 Nel 1007 il villaggio designò Nino (Il Debito), tredicenne, come vittima del ciclo. Ivo propose ad Alba di consegnare Nera al posto suo e la spinse a decidere in fretta, facendole credere che senza una consegna immediata la Voce avrebbe divorato tutti i ricordi. Nera comprese che avrebbe preso il posto del fratello e accettò perché si fidava del padre; non fu lei a proporre lo scambio. Ivo e Alba organizzarono il travestimento; Nino fuggì prima che il villaggio potesse vederlo entrare nel rito.
 
-Il villaggio non conservò una versione stabile dell'accaduto: ogni abitante ricorda una variante, ma tutti credono di aver perso un figlio e che un altro sia fuggito per il dolore. Nera indossava il ciondolo quando fu consegnata nella cripta. Il nastro assegnato a Nino passò a lei; le resta largo perché era stato fatto per lui. Alba tentò di interrompere il rito e venne ferita dai resti annegati; Ivo la trattenne mentre Nera veniva presa. La cicatrice di Alba resta, ma prima del ritorno della memoria lei non sa che cosa la causò né che cosa accettò.
+Molti abitanti ricordano la designazione di Nino e credono che sia stato sacrificato, senza ricordare la persona effettivamente consegnata né interrogarsi sulla contraddizione. Elio ricorda il volto del fratello e sospetta che sia vivo, ma non sa come sia fuggito. Nera indossava il ciondolo quando fu consegnata nella cripta. Il nastro assegnato a Nino passò a lei; le resta largo perché era stato fatto per lui. Alba tentò di interrompere il rito e venne ferita dai resti annegati; Ivo la trattenne mentre Nera veniva presa. La cicatrice di Alba resta, ma prima del ritorno della memoria lei non sa che cosa la causò né che cosa accettò.
 
 Ivo aveva promesso ad Alba che, se il sigillo fosse stato spezzato, Nera sarebbe tornata. Era una menzogna: il sigillo restituisce i ricordi, non i morti.
 
@@ -49,7 +49,7 @@ Ivo aveva promesso ad Alba che, se il sigillo fosse stato spezzato, Nera sarebbe
 
 La terza via non restituisce un indizio graduale: restituisce una storia intera e insostenibile, tutta insieme e non a frammenti. Il ricordo torna a tutto il villaggio mentre i fiori sbocciano; Alba e i PG ricordano simultaneamente Nera e il proprio ruolo nella notte del sacrificio: la proposta di Ivo, l'accettazione di Alba e Nera, il travestimento, la fuga di Nino, la ferita di Alba e Ivo che la trattiene mentre la figlia viene presa.
 
-- La Promessa ricorda che la protezione apparteneva a Nera.
+- Elio ricorda Nera; se ha offerto la promessa nel cerchio, non ricorda di averla fatta né il dovere di proteggerla che ne derivava. L'affetto e le sue scelte future restano suoi.
 - Il Debito ricorda la fuga e che deve la vita ad Alba.
 - Alba raggiunge Ivo e gli chiede: "Dimmi che non mi hai mentito. Dimmi che spezzare il sigillo l'avrebbe riportata indietro."
 - Dopo la confessione (o il rifiuto) di Ivo, Alba si volta verso i PG: "Adesso che ricordo, cosa dovrei fare?"

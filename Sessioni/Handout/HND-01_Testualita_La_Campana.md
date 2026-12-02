@@ -142,9 +142,9 @@
 >
 > Al polso dello stesso corpo il nastro è largo e allentato, come se fosse stato fatto per una misura diversa.
 >
-> Per un attimo, La Promessa e Il Debito hanno la stessa sensazione: di aver già visto qualcuno chiuderlo nel pugno.
->
-> Non sanno chi. Sanno che mancava sempre qualcuno.
+> Le onde sono incise con tratti irregolari, consumati ai bordi.
+
+[Elio riconosce il ciondolo che Alba gli mostrò: questo ricordo è nella parte permanente del suo background. Il ciondolo suggerisce un legame, ma non restituisce il nome o la parentela della persona sul corpo.]
 
 ## La Voce
 
@@ -230,7 +230,9 @@
 >
 > Alba ha le mani sul ciondolo. Poi è a terra, la pelle aperta dai corpi che la circondano. Ivo la trattiene. Non la lascia raggiungere Nera. Non la lascia morire con lei.
 >
-> E ricordate tutto: la voce di Nera, la promessa che La Promessa aveva fatto, la fuga che Il Debito ha trasformato in una vita intera, il silenzio di Alba e la promessa falsa di Ivo.
+> E tornano la voce di Nera, la fuga che Il Debito ha trasformato in una vita intera, il silenzio di Alba e la promessa falsa di Ivo.
+
+[Elio ricorda Nera, ma se ha offerto il ricordo della propria promessa non ricorda di averla fatta né il dovere che ne derivava. Non leggere una memoria collettiva come se restituisse a lui il ricordo pagato.]
 
 ## Alba chiede ai PG cosa fare
 

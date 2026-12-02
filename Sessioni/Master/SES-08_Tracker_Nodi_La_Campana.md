@@ -28,7 +28,7 @@
 | 1. Il rito | Pronunciare un nome o designare una persona non basta: serve una consegna compresa e consenziente nel cerchio. | Silvio, La Voce: dà parola a chi non l'ha | Nastro nuovo annodato al polso di Mara secondo la consuetudine | Rendere accettabile una confessione | ☐ |
 | 2. I residui | I segni sono residui di persone sacrificate in passato, non designazioni future; Tomaso lo sa. | Marta, Il Ritorno: ciò che torna è ciò che è già stato dato | Chiave della casa di Marta (custodita da Gemma) | Descrivere una casa che non c'è più | ☐ |
 | 3. L'oblio | Elian si offrì volontariamente; Tomaso ne rimosse il primo record. | Ada, La Memoria: tiene il conto che altri hanno cancellato | Registro originale delle consegne, con il primo record strappato | Non cancellare una contraddizione | ☐ |
-| 4. La sostituzione | Nino era il designato, ma in cripta fu consegnata un'altra persona; sostituire il designato non impedì il sacrificio. | Nino, Il Debito all'anagrafe; Elio, La Promessa in cripta | Ciondolo a tre onde sul corpo in cripta | Mantenere una promessa impossibile / ricevere un aiuto non ripagabile | ☐ |
+| 4. La sostituzione | Nino era il designato, ma in cripta fu consegnata un'altra persona; sostituire il designato non impedì il sacrificio. | Nino, Il Debito all'anagrafe; Elio, La Promessa in cripta | Ciondolo a tre onde sul corpo in cripta | La parola data / ricevere un aiuto non ripagabile | ☐ |
 
 I token escono dal puzzle o dalla fonte alternativa del nodo e si depongono al centro del cerchio; vedi [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio]]. HND-02 contiene un segno per nodo; una riga sbiadita indica il token mancante.
 

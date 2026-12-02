@@ -27,6 +27,7 @@
 - Prepara le [schede PG](../Giocatori/PG-10_Pregenerati_Stampa.pdf) e i [due reperti della cripta](../Handout/HND-04_Reperti_Cripta_Stampa.pdf). Il Ritorno può non essere presente.
 - Concorda limiti e segnali di sicurezza usando [[Sessioni/Giocatori/PG-00_Guida_La_Campana]].
 - Segna quali giocatori interpretano i PG e quali ricordi non vanno cancellati o descritti.
+- Per Elio usa il [[PG/La_Promessa/PG-02_Elio_Venturi_Background|background narrativo]] e la [[PG/La_Promessa/PG-02_Elio_Venturi_La_Promessa#Ricordi|mappa dei ricordi]]: ai tre rintocchi si barrano solo i primi tre passaggi in corsivo; la promessa resta intatta fino a un'eventuale offerta volontaria.
 
 **Ritmo:** circa 120 minuti totali; tienine circa 20 per il finale. Fai suonare i rintocchi a una transizione, mai nel mezzo di una scelta. Se il tavolo rallenta, accorcia l'indagine, non la scelta finale.
 

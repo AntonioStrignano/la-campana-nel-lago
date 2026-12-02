@@ -1,6 +1,6 @@
 # Indice PG - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-02.
 
 > Le cinque schede autonome mantengono i titoli narrativi e aggiungono un nome proprio. Le sezioni riservate al master non vanno consegnate ai giocatori.
 
@@ -24,7 +24,16 @@
 
 ## Meccanica dei ricordi
 
-I quattro passaggi sono ricordi già posseduti, non abilità o indizi da sbloccare. I primi tre vengono persi ai rispettivi rintocchi; nella Terza Via un passaggio distinto può essere offerto volontariamente. La mappa dei costi è solo master in [[Sessioni/Master/SES-09_Mappa_PG_Token_La_Campana]]. Non numerare i passaggi né indicare ai giocatori quale potrebbe essere offerto: la Voce chiarisce il costo concreto prima di chiedere il consenso.
+I background sono da rivedere uno alla volta secondo questi criteri; **Elio è il primo** e gli altri non sono ancora allineati.
+
+- **Parte permanente:** una o più sezioni raccontano vita quotidiana, carattere, relazioni, conoscenze e motivi per agire. Le informazioni indispensabili, compresi gli indizi da riconoscere più avanti, non vanno perse ai rintocchi.
+- **Tre capitoli di ricordi:** raccontano momenti personali in ordine cronologico. Ogni capitolo integra un ricordo affettivo già posseduto, non un'abilità o un obiettivo da sbloccare; le parti da cancellare sono in *corsivo*. Al primo, secondo e terzo rintocco si barra rispettivamente il corsivo del primo, secondo e terzo capitolo.
+- **Cosa si perde:** scegli momenti umani che diano peso alla perdita senza cancellare identità, rapporti, conoscenze necessarie o possibilità di continuare l'indagine. Non imporre al giocatore come il personaggio reagisce o chi deve diventare.
+- **Un ultimo capitolo:** contiene un ricordo realmente vissuto, centrale per il personaggio e abbastanza importante da rendere difficile offrirlo. Può essere precedente agli altri tre nella cronologia: sta in fondo per praticità e impatto. La parte sacrificabile è in *corsivo* e non viene duplicata nei testi permanenti o nei ricordi dei rintocchi.
+- **Costo volontario:** non etichettare nel testo giocatore l'ultimo ricordo come costo del finale. La Voce chiarisce che cosa andrebbe perduto prima del consenso; se qualcuno rifiuta, nessuno paga. Indicare al master che cosa resta e cosa non ritorna, senza rivelarlo prima della scelta.
+- **Verifica al tavolo:** confronta ogni perdita con le scene successive, i legami e gli indizi; il master deve sapere cosa resta accessibile e quale ricordo torna se il patto viene spezzato. Segreti e verità della memoria alterata restano nei materiali master.
+
+La mappa dei costi è in [[Sessioni/Master/SES-09_Mappa_PG_Token_La_Campana]].
 
 ## Uso
 

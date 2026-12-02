@@ -78,7 +78,7 @@ Se Il Debito accusa Alba prima del true ending, lei non capisce a cosa si riferi
 
 ## La scena della memoria restituita
 
-Il ricordo torna tutto di colpo, non a frammenti: Ivo che propone lo scambio, Alba che accetta manipolata, Nera che comprende e accetta fidandosi del padre, il travestimento, Il Debito che fugge, la ferita dei resti annegati e Ivo che la trattiene mentre la figlia viene presa. La Promessa ricorda di aver promesso di proteggere Nera; Il Debito ricorda la fuga e che deve la vita ad Alba.
+Il ricordo torna tutto di colpo, non a frammenti: Ivo che propone lo scambio, Alba che accetta manipolata, Nera che comprende e accetta fidandosi del padre, il travestimento, Il Debito che fugge, la ferita dei resti annegati e Ivo che la trattiene mentre la figlia viene presa. Elio ricorda Nera, ma se ha offerto la promessa non ricorda di averla fatta né il dovere di proteggerla che ne derivava; Nino ricorda la fuga e che deve la vita ad Alba.
 
 Alba non sceglie al posto dei figli e non offre una soluzione pronta. La domanda ai PG è un passaggio di responsabilità: la direzione che le danno modifica ciò che farà nel mondo di gioco. Può testimoniare davanti al villaggio, affrontare Ivo o raggiungere il campanile, ma non può più fingere che la propria scelta sia stata soltanto protezione.
 
