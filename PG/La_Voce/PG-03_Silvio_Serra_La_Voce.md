@@ -1,6 +1,6 @@
 # Silvio Serra - La Voce
 
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
 
 > Pubblico: misto. La sezione **Segreto del master** non va consegnata ai giocatori.
 
@@ -20,7 +20,7 @@ Silvio ha imparato ad ascoltare le persone quando non riuscivano a parlarsi e si
 
 ## Legami
 
-- **Mara Varesi:** la Persona Designata le chiede di testimoniare che il proprio silenzio non vale come consenso.
+- **Mara Varesi:** la Persona Designata gli chiede di testimoniare che il proprio silenzio non vale come consenso.
 - **Varda:** la comunità ascolta Silvio proprio perché preferisce spesso le sue versioni alle proprie responsabilità.
 
 ## Desiderio e paura
@@ -30,15 +30,15 @@ Silvio ha imparato ad ascoltare le persone quando non riuscivano a parlarsi e si
 
 ## Ricordi
 
-- **Contesto:** distinguere il silenzio dell'ascolto da quello dell'elusione.
-- **Ricordo I:** una tazza posata prima di una confessione; dopo il primo rintocco resta l'attesa, non la persona.
-- **Ricordo II:** qualcuno che la ringraziava per aver parlato al suo posto; dopo il secondo rintocco resta il dubbio tra sollievo e resa.
-- **Ricordo III:** una piazza che cambia idea quando una verità scomoda viene pronunciata.
-- **Ricordo fondamentale:** rendere accettabile una confessione convincendosi di aver salvato qualcuno.
+- **Parte permanente:** il ruolo di mediatore, il rapporto con Mara e la capacità di ascoltare e riconoscere la pressione.
+- **Ricordo I:** il corsivo di «La tazza», l'attesa prima che una persona cominciasse a parlare.
+- **Ricordo II:** il corsivo di «Le parole prestate», il ringraziamento e la persona ferma sulla porta.
+- **Ricordo III:** il corsivo di «La piazza cambia», la testimonianza sulla famiglia e le domande della piazza.
+- **Ricordo fondamentale:** il corsivo di «La confessione resa accettabile», le parole attenuate e il dubbio su chi abbia protetto. Si offre solo volontariamente dopo che la Voce chiarisce il costo.
 
 ## Spotlight
 
-Silvio convoca una testimonianza pubblica e decide se usare la propria autorevolezza per mantenere la pace o per rendere visibile la colpa. Il suo intervento impedisce che il consenso venga inventato a posteriori.
+Silvio può creare spazio per la testimonianza di Mara; anche un altro PG può ascoltarla e sostenerla. Se offre il fondamentale, non rivive quella confessione né la propria scelta di attenuarla; conserva le capacità e può decidere come usare la propria voce.
 
 ## Segreto del master
 

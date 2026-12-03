@@ -1,6 +1,6 @@
 # Ada Ferri - La Memoria
 
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
 
 > Pubblico: misto. La sezione **Segreto del master** non va consegnata ai giocatori.
 
@@ -30,15 +30,15 @@ Cresciuta a Varda, Ada ha imparato a cercare nelle carte le domande che nessuno 
 
 ## Ricordi
 
-- **Contesto:** il tavolo dell'archivio, una lampada a olio e la grafia minuta di Ivo.
-- **Ricordo I:** odore di cera calda sui fascicoli. Dopo il primo rintocco resta il senso di sicurezza, non il motivo.
-- **Ricordo II:** Ivo che la aspettava perché non tornasse sola dall'archivio. Dopo il secondo rintocco resta la premura, non la fiducia che la fondava.
-- **Ricordo III:** la prima correzione a margine accolta da Ivo con orgoglio.
-- **Ricordo fondamentale:** Ivo le insegna a non cancellare una contraddizione prima di averla capita.
+- **Parte permanente:** ricerca storica, metodo, rapporto con Ivo e documenti preclusi; nessun rintocco cancella le sue capacità.
+- **Ricordo I:** il corsivo di «La cera sui fascicoli», il sigillo storto e la risata con Ivo.
+- **Ricordo II:** il corsivo di «Tornare dall'archivio», il ritorno sotto il mantello e la discussione sulla data. Resta la premura generale di Ivo.
+- **Ricordo III:** il corsivo di «La prima correzione», la nota lasciata sul fascicolo e il sorriso di Ivo. Resta il suo metodo di ricerca.
+- **Ricordo fondamentale:** il corsivo di «Una contraddizione lasciata aperta», le due pagine e la lezione di Ivo. Si offre solo volontariamente dopo che la Voce chiarisce il costo.
 
 ## Spotlight
 
-Ada riconosce le omissioni costruite nei registri e dimostra che la versione ufficiale non è neutrale. Per contribuire alla Terza Via deve scegliere se esporre Ivo davanti alla comunità o costringerlo a dire la verità in privato.
+Ada può riconoscere le omissioni nei registri e mettere in discussione la versione ufficiale. Se offre il fondamentale, non rivive quella lezione, ma conserva il proprio metodo e il rapporto con Ivo; sceglie liberamente come affrontarlo.
 
 ## Segreto del master
 

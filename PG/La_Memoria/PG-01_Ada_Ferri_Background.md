@@ -1,22 +1,30 @@
 # Ada Ferri - Background
 
 > Pubblico: giocatori. Background narrativo senza segreti master.
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
+
+## La tua vita
 
 Sei una ricercatrice storica, nata a Varda e tornata dopo un periodo lontana. Confronti date, grafie, materiali e silenzi: una carta incompleta è una domanda, non una conclusione. Ivo, il Custode, ti ha insegnato il mestiere e ti è caro come una figura paterna. Mara custodisce i registri civici correnti; tu studi soprattutto le fonti storiche. Ti fidi di Ivo, anche se non tutti i documenti ti sono stati accessibili.
 
 ## La cera sui fascicoli
 
-L'archivio ha un odore che riconosci prima ancora di leggere: cera calda, carta e legno. Per te i documenti sono oggetti vissuti, non solo contenitori d'informazioni. Quando una pagina manca, ti chiedi chi l'abbia toccata, piegata o strappata.
+Da ragazza passavi tempo nell'archivio con Ivo, imparando a trattare i documenti con cura.
+
+*Una sera Ivo scaldò la cera per richiudere un fascicolo e te ne affidò il sigillo. Avevi paura di rovinare la carta; lui tenne ferma la copertina mentre premevi. Quando sollevasti il sigillo, l'impronta era storta e vi metteste a ridere.*
 
 ## Tornare dall'archivio
 
-Per un periodo Ivo ti aspettava fuori dall'archivio perché non tornassi sola. Non ti sembrava un dovere: era una premura semplice, diventata parte della strada di casa. Ora non sai se la fiducia che accompagnava quei rientri regga ancora tutte le tue domande.
+Per un periodo Ivo ti aspettava fuori dall'archivio perché non tornassi sola.
+
+*Una volta uscisti più tardi del previsto e lo trovasti ancora lì, sotto la pioggia, con un mantello per entrambi. Camminaste stretti sotto il tessuto troppo corto; arrivaste a casa con le scarpe bagnate e una discussione ancora aperta su una data.*
 
 ## La prima correzione
 
-Una volta trovasti un errore a margine e lo segnalasti a Ivo. Lui lo accolse con orgoglio, senza cancellare la tua nota né fingere che la pagina fosse perfetta. Da allora hai cercato di distinguere una correzione utile da una traccia fatta sparire troppo in fretta.
+Col tempo hai imparato a confrontare le fonti e a segnalare gli errori senza nascondere le tracce precedenti.
+
+*Una volta trovasti un errore a margine e lo mostrasti a Ivo. Lui lesse la tua nota, sorrise e ti chiese di lasciarla dov'era. Riprendesti in mano il fascicolo con la sensazione che la tua osservazione avesse trovato posto accanto alle sue.*
 
 ## Una contraddizione lasciata aperta
 
-Ivo ti insegnò a non cancellare una contraddizione prima di averla capita. Quella lezione ti serve ancora: la applichi anche a chi ami, soprattutto quando la risposta più comoda coinciderebbe con ciò che già vuoi credere.
+*Davanti a due documenti che raccontavano versioni diverse dello stesso fatto, avevi preso la gomma per togliere la nota che ti sembrava sbagliata. Ivo ti fermò e lasciò entrambe le pagine aperte sul tavolo. «Non cancellare una contraddizione prima di averla capita», ti disse. Restaste a cercare insieme finché la lampada non cominciò a spegnersi.*

@@ -29,7 +29,7 @@
 > [!note]- Nodo 2: strati, indizi, tentativi e alternativa
 > ![[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana#Nodo 2 - I residui]]
 
-**Nodo 3 · Municipio.** [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria|Ada]] confronta registro e insediamento. Se si fermano alla lacuna, indica le impronte sulla pagina seguente. Il frottage dà il nome di [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode|Elian]] e la scelta volontaria; il registro stesso è il token e Ada può portarlo con sé. Il sogno di [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]] conferma il gesto, non l'identità.
+**Nodo 3 · Municipio.** [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria|Ada]] confronta il registro con l'atto: la prima consegna fu il giorno dell'insediamento, 19/05/1001. Se si fermano alla lacuna, indica le impronte. Il frottage dà il nome di [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode|Elian]] e la scelta volontaria; Ada può portare il registro. In alternativa, pagina e striscia in cripta ricostruiscono il nodo; se il volume manca, la striscia può rappresentarlo. Il sogno di [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]] conferma il gesto, non l'identità.
 
 **Anagrafe · pista distinta.** Prima di chiudere la scena, proponi il confronto della scheda di [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] con l'inventario dei fascicoli. Se rimandano, riproponilo nella convergenza, prima della discesa.
 
@@ -61,9 +61,9 @@
 
 | Se succede | Fai così |
 |---|---|
-| Cercano presso il cerchio | Dai [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02]] e [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio|HND-03]], senza tiro. Il primo è la chiave, il secondo le istruzioni. |
+| Cercano presso il cerchio | Dai [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02]], [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio|HND-03]] e la striscia originale, senza tiro. La striscia combacia con HND-02 e dice «Entrato nel cerchio per sua volontà»; insieme completano il Nodo 3. Se il volume manca, la striscia può rappresentarlo. |
 | Mostrano le tre onde ad Alba | Le riconosce, ma non ricorda una terza figlia. Ivo non completa la deduzione per loro. |
-| Manca un solo nodo e hanno HND-02 | Durante la finestra, risolvi solo il passaggio essenziale alla fonte ancora raggiungibile. Per il Nodo 3 serve il registro. |
+| Mancano nodi e hanno HND-02 | Pagina e striscia completano il Nodo 3 anche se mancano altri nodi. Poi, se ne manca uno solo, risolvi il passaggio essenziale alla fonte ancora raggiungibile. |
 
 > [!info]- Iniziativa, attacchi e morenti
 > ![[Sessioni/Master/SES-04_Regole_Shadowdark#Combattimento]]

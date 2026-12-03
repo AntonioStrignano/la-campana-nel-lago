@@ -6,7 +6,9 @@
 
 ## Pagina strappata
 
-[Nota master: il resoconto è il primo record del registro, scritto da Tomaso e strappato. Dalla pagina rimossa è stata poi strappata la riga sulla scelta di Elian; il frammento è perduto, ma la sua impronta resta sulla pagina seguente del registro. Ivo aggiunse la nota a margine e le sezioni successive dopo la rimozione; non hanno lasciato impronte sulla pagina seguente.]
+[Nota master: il resoconto è il primo record del registro, scritto da Tomaso e strappato. Dalla pagina rimossa è stata poi strappata la riga sulla scelta di Elian; la sua impronta resta sulla pagina seguente del registro. Ivo ritrovò la striscia originale e la conservò separata sotto la stessa pietra, senza riattaccarla. Aggiunte dopo la rimozione, la nota a margine e le sezioni successive non hanno lasciato impronte sulla pagina seguente.]
+
+[La striscia è un reperto separato, stampato nell'ultima pagina del fascicolo A4. Quando viene trovata, consegna il testo: «Entrato nel cerchio per sua volontà.» Combacia con lo strappo e, insieme alla pagina, è una fonte alternativa del Nodo 3. Se il registro non è disponibile in cripta, può rappresentarlo al centro del cerchio.]
 
 **Notte della piena, terzo giorno**
 

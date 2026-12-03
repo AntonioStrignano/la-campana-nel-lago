@@ -38,10 +38,11 @@ Il registro designava Nino, la cui scheda è il 014; il corpo ha il 019. I PG po
 
 ## I reperti vicino al cerchio
 
-Una pietra è sollevata: sotto il bordo si vedono cera nera e un lembo di carta. Una ricerca dichiarata vicino al cerchio trova senza tiro due fogli distinti, anche senza Ivo e anche se i PG non intendono fare un'offerta:
+Una pietra è sollevata: sotto il bordo si vedono cera nera e lembi di carta. Una ricerca dichiarata vicino al cerchio trova senza tiro tre reperti distinti, anche senza Ivo e anche se i PG non intendono fare un'offerta:
 
-- [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02, pagina della notte originaria]]: quinta chiave, separata dai quattro nodi. La nota degli anziani può sostenere la riflessione sulla pressione e sulla tradizione del Nodo 1; la procedura è già nota. I richiami ai Nodi 2 e 3 non sostituiscono le rispettive indagini.
-- [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio|HND-03, istruzioni al centro del cerchio]]: i quattro token sono nastro, chiave, registro delle consegne e ciondolo.
+- [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02, pagina della notte originaria]]: quinta chiave, separata dai quattro nodi. La nota degli anziani può sostenere la riflessione sulla pressione del Nodo 1; il richiamo al Nodo 2 non sostituisce la sua indagine.
+- [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio|HND-03, istruzioni al centro del cerchio]]: i token sono nastro, chiave, registro delle consegne e ciondolo.
+- **Striscia strappata:** combacia con HND-02 e dice «Entrato nel cerchio per sua volontà.» Insieme alla pagina identifica Elian, la sua scelta e la rimozione del nome: è una fonte completa del Nodo 3. Se il registro non è disponibile, la striscia originale può rappresentarlo nel cerchio. È stampata separatamente nel fascicolo reperti.
 
 ## Domande e tentativi
 
@@ -55,7 +56,7 @@ No. Deve comprendere e accettare volontariamente la consegna nel cerchio. Un nom
 
 ### Possiamo recuperare un nodo mancante?
 
-Se hanno HND-02 e manca **un solo nodo**, possono recuperare il passaggio essenziale da una fonte ancora raggiungibile entro la finestra, anche dopo un'offerta. Per il Nodo 3 serve ancora il registro: HND-02 non sostituisce il frottage. Se mancano più nodi o HND-02, restano offerta, inazione o fuga.
+La pagina e la striscia sotto la pietra completano il Nodo 3 anche se mancano altri nodi, senza frottage o ritorno in municipio. Con HND-02 e un solo nodo ancora mancante, i PG possono recuperarne il passaggio essenziale da una fonte raggiungibile entro la finestra, anche dopo un'offerta. Lascia il tempo di leggere i reperti prima della scadenza. Se mancano ancora più nodi o HND-02, restano offerta, inazione o fuga.
 
 ### Possiamo spezzare la campana o forzare il sigillo?
 

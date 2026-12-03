@@ -10,7 +10,7 @@ Il Borgo Vecchio è il nucleo più antico di Varda: vicoli stretti, case di anzi
 
 > Tra le macerie spunta un cerchio di ruota arrugginito. Accanto ci sono un anello di pietra e un tratto di muretto. Le erbacce crescono tra i sassi; nessuno sembra aver toccato il cumulo da molto tempo.
 
-Marta ricorda che qui c'era una casa, ma poco altro. Se non è presente, Gemma conduce ugualmente il gruppo al lotto.
+Marta riconosce il luogo della sua casa e ricorda il pozzetto in cucina, anche dopo i rintocchi. Se non è presente, Gemma conduce ugualmente il gruppo al lotto.
 
 ## Persone
 
@@ -62,7 +62,7 @@ Quando Marta dice di ricordare qualcosa del luogo o di fidarsi di Gemma, lei le 
 - **Gemma viene cercata presto:** prima del primo rintocco può dire «Non adesso, le vecchie guardano»; se il rintocco tarda, si avvicina comunque a una pausa utile.
 - **Gemma si chiude o il lotto non viene visitato:** usa le testimonianze di Gemma e Dario alla fonte ancora raggiungibile. Il diario di Tomaso è facoltativo e non sostituisce il clue.
 - **Marta è assente:** Gemma ricorda la porta e il pozzetto e consegna la chiave a un altro PG.
-- **La scena avviene dopo il secondo rintocco:** Marta conserva il riferimento alla porta del Ricordo II; non recupera il nome di Lia prima della Terza Via.
+- **La scena avviene dopo il secondo rintocco:** Marta conserva i riferimenti permanenti alla porta e al pozzetto; non recupera il nome di Lia prima della Terza Via.
 
 ## Da qui
 

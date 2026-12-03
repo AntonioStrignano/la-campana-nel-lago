@@ -73,9 +73,7 @@ Questo rende l'affetto autentico e il controllo imperdonabile. La Memoria non sc
 
 La Memoria deve scoprire prima dai registri che le omissioni seguono una volontà precisa. Solo dopo, nel confronto con Ivo, deve capire che il mentore ha controllato il percorso della sua ricerca. Ivo può confessare di averle insegnato la verità mentre decideva quanta verità potesse sopportare.
 
-Il ricordo fondamentale di La Memoria riguarda la fiducia in Ivo, non Nera. Nella terza via il giocatore può offrire quel ricordo: La Memoria conserva i fatti su Ivo, Alba e Nera, ma perde il senso di sicurezza che il mentore le dava. Ricorda di essersi fidata di lui, senza ricordare perché.
-
-Se il giocatore vuole rendere il costo più concreto, La Memoria perde il ricordo della prima volta in cui Ivo ha corretto un suo appunto senza cancellare la contraddizione. Conserva la lezione e la frase, ma non ricorda più il calore con cui lui le fece spazio. La verità resta; scompare la certezza che quel gesto fosse rivolto soltanto a lei.
+Il ricordo fondamentale di La Memoria è la lezione di Ivo davanti alle due pagine discordanti, non il ricordo di Nera. Nella Terza Via la giocatrice o il giocatore può offrirlo dopo averne ascoltato il costo: Ada non rivive quella scena né le parole che Ivo le disse allora. Conserva il proprio metodo, il rapporto con lui e i fatti su Ivo, Alba e Nera; la sua reazione resta una scelta del giocatore.
 
 Ivo sa che il rito protegge gli abitanti solo perché il villaggio continua a nutrire la Voce con la propria paura e i propri ricordi condivisi. Quando Alba ricorda la figlia e lo affronta, mente anche attivamente: nega di aver creato l'urgenza, di aver proposto lo scambio e di aver promesso che la figlia sarebbe tornata. Non pronuncia il nome della figlia. La negazione gli serve a non affrontare il proprio dolore; solo dopo che il patto si spezza confessa ad Alba questi atti, senza rivelare il motivo più ampio della campagna.
 

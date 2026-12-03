@@ -33,7 +33,7 @@
 ## Checklist pre-sessione
 
 - [ ] Stampare e assegnare scheda meccanica e background narrativo per ogni PG presente.
-- [ ] Tenere a vista il blocco dei resti nel run sheet e i due reperti separati.
+- [ ] Tenere a vista il blocco dei resti nel run sheet e i tre reperti separati: pagina originaria, procedura e striscia strappata.
 - [ ] Concordare temi da escludere o velare e un segnale per fermare o modificare una scena.
 - [ ] Chiedere ai giocatori di leggere la guida safe e concordare eventuali passaggi del background da modificare, velare o non cancellare.
 - [ ] I passaggi sono ricordi già posseduti, senza caselle o ordine da sbloccare. Il master tiene riservato quale passaggio può essere offerto nella Terza Via e ne chiarisce il costo prima di chiedere il consenso.

@@ -13,6 +13,7 @@
   td, th { border: 1px solid #59655e; padding: .25rem .1rem; }
   ul { list-style: none; padding: 0; margin: 0; } li { padding: .25rem 0; border-bottom: 1px solid #aab0aa; }
   .notes { border-bottom: 1px solid #aab0aa; min-height: 1.3rem; }
+  .background h2 { margin-top: .9rem; }
   @page { size: A4; margin: 10mm 12mm; }
   @media print { :root { background: white; font-size: 16px; } article { padding: 0; margin: 0; break-after: page; } article:last-child { break-after: auto; } }
   @media screen and (max-width: 520px) { article { margin: 0 0 .5rem; padding: 1rem; } }
@@ -25,8 +26,7 @@ const characters = [
     appearance: 'Pelle pallida, corporatura asciutta, occhi castani e capelli neri in uno chignon basso. Indossi una camicia chiara e un gilet verde spento.',
     identity: 'Sei cresciuta a Varda e hai imparato da Ivo a cercare nelle carte le domande che nessuno faceva a voce. Dopo un periodo lontano sei tornata a studiare la storia del paese. Ti fidi del tuo maestro, ma alcuni registri ti sono sempre rimasti preclusi; Mara custodisce quelli correnti.',
     drive: 'Vuoi distinguere la verità dalla versione più comoda. Temi che la fiducia in Ivo abbia protetto una menzogna.',
-    attack: 'Bastone −1, 1d4, mischia corta, due mani', gear: ['Bastone', 'Quaderno', 'Carboncino', 'Torcia', 'Acciarino'],
-    memories: ['L’odore di cera calda sui fascicoli.', 'Ivo che ti aspettava perché non tornassi sola dall’archivio.', 'La prima correzione a margine che Ivo accolse con orgoglio.', 'Ivo ti insegna a non cancellare una contraddizione prima di averla capita.'] },
+    attack: 'Bastone −1, 1d4, mischia corta, due mani', gear: ['Bastone', 'Quaderno', 'Carboncino', 'Torcia', 'Acciarino'] },
   { name: 'Elio Venturi', role: 'La Promessa', background: 'Protettore', stats: [14, 10, 14, 8, 12, 10],
     birth: '12/10/0989', age: 37, code: 'EV-09891012-01',
     appearance: 'Pelle abbronzata, corporatura robusta, occhi nocciola, capelli castani corti e barba corta. Porti una camicia color ruggine con le maniche rimboccate.',
@@ -38,8 +38,7 @@ const characters = [
     appearance: 'Pelle chiara, corporatura media, occhi verdi e capelli ramati mossi fino alle spalle; hai il viso rasato. Indossi uno scialle rosso scuro su una camicia grigia.',
     identity: 'Hai imparato ad ascoltare chi non riusciva a parlarsi e Varda ha cominciato a cercarti come mediatore. Sai però che parole accettabili possono nascondere le responsabilità. Mara ti chiede di testimoniare che il suo silenzio non significa consenso: dovrai ascoltarla senza decidere al posto suo.',
     drive: 'Vuoi impedire che una versione comoda diventi verità. Temi di rendere ancora una confessione troppo facile da accettare.',
-    attack: 'Bastone −1, 1d4, mischia corta, due mani', gear: ['Bastone', 'Lanterna', 'Olio (1 fiaschetta)', 'Acciarino'],
-    memories: ['Una tazza posata prima di una confessione.', 'Qualcuno che ti ringraziava per aver parlato al suo posto.', 'Una piazza che cambia idea quando viene pronunciata una verità scomoda.', 'Rendere accettabile una confessione convincendoti di aver salvato qualcuno.'] },
+    attack: 'Bastone −1, 1d4, mischia corta, due mani', gear: ['Bastone', 'Lanterna', 'Olio (1 fiaschetta)', 'Acciarino'] },
   { name: 'Nino Venturi', role: 'Il Debito', background: 'Ricognitore', stats: [10, 14, 12, 14, 10, 8],
     birth: '02/06/0993', age: 33, code: 'NV-09930602-01',
     appearance: 'Pelle chiara, corporatura magra, occhi castani, capelli castani corti e arruffati e barba di pochi giorni. Indossi una giacca verde oliva rammendata.',
@@ -51,9 +50,97 @@ const characters = [
     appearance: 'Pelle chiara, corporatura solida, occhi grigi e capelli neri corti striati d’argento. Indossi un mantello da viaggio di lana marrone scuro e una sciarpa senape.',
     identity: 'Vivevi nel Borgo Vecchio e conoscevi il paese dalle finestre e dai saluti. Nel 1003 fosti costretta a lasciare Varda dopo aver contestato Tomaso; non partisti di tua volontà. Hai sposato Giorgio Lodi durante l’esilio, ma sei tornata da sola. Tomaso non ti parla dal tuo allontanamento.',
     drive: 'Vuoi capire il torto nascosto dietro il tuo esilio. Temi che l’accoglienza sia un modo per chiederti di tacere.',
-    attack: 'Piede di porco +1, 1d4, mischia corta (randello improvvisato)', gear: ['Piede di porco', 'Torcia', 'Cunei', 'Acciarino'],
-    memories: ['Il cigolio di una bicicletta contro un muro del Borgo Vecchio.', 'Una porta chiusa dall’esterno e l’ordine di non voltarti.', 'La decisione di tornare pur sapendo che qualcuno avrebbe preferito non rivederti.', 'Descrivere una casa che non esiste più.'] }
+    attack: 'Piede di porco +1, 1d4, mischia corta (randello improvvisato)', gear: ['Piede di porco', 'Torcia', 'Cunei', 'Acciarino'] }
 ];
+const backgrounds = {
+  'Ada Ferri': `
+    <h2>La tua vita</h2>
+    <p>Sei una ricercatrice storica, nata a Varda e tornata dopo un periodo lontana. Confronti date, grafie, materiali e silenzi: una carta incompleta è una domanda, non una conclusione. Ivo, il Custode, ti ha insegnato il mestiere e ti è caro come una figura paterna. Mara custodisce i registri civici correnti; tu studi soprattutto le fonti storiche. Ti fidi di Ivo, anche se non tutti i documenti ti sono stati accessibili.</p>
+    <h2>La cera sui fascicoli</h2>
+    <p>Da ragazza passavi tempo nell'archivio con Ivo, imparando a trattare i documenti con cura.</p>
+    <p><em>Una sera Ivo scaldò la cera per richiudere un fascicolo e te ne affidò il sigillo. Avevi paura di rovinare la carta; lui tenne ferma la copertina mentre premevi. Quando sollevasti il sigillo, l'impronta era storta e vi metteste a ridere.</em></p>
+    <h2>Tornare dall'archivio</h2>
+    <p>Per un periodo Ivo ti aspettava fuori dall'archivio perché non tornassi sola.</p>
+    <p><em>Una volta uscisti più tardi del previsto e lo trovasti ancora lì, sotto la pioggia, con un mantello per entrambi. Camminaste stretti sotto il tessuto troppo corto; arrivaste a casa con le scarpe bagnate e una discussione ancora aperta su una data.</em></p>
+    <h2>La prima correzione</h2>
+    <p>Col tempo hai imparato a confrontare le fonti e a segnalare gli errori senza nascondere le tracce precedenti.</p>
+    <p><em>Una volta trovasti un errore a margine e lo mostrasti a Ivo. Lui lesse la tua nota, sorrise e ti chiese di lasciarla dov'era. Riprendesti in mano il fascicolo con la sensazione che la tua osservazione avesse trovato posto accanto alle sue.</em></p>
+    <h2>Una contraddizione lasciata aperta</h2>
+    <p><em>Davanti a due documenti che raccontavano versioni diverse dello stesso fatto, avevi preso la gomma per togliere la nota che ti sembrava sbagliata. Ivo ti fermò e lasciò entrambe le pagine aperte sul tavolo. «Non cancellare una contraddizione prima di averla capita», ti disse. Restaste a cercare insieme finché la lampada non cominciò a spegnersi.</em></p>`,
+  'Elio Venturi': `
+    <h2>La tua vita a Varda</h2>
+    <p>Sei cresciuto a Varda. Non hai un incarico ufficiale, ma sai chi ha bisogno di un pasto caldo, chi non riesce più a raggiungere il porto da solo e a quale porta bussare se un vicino manca da troppo tempo. Dai una mano perché conosci queste persone e perché qualcuno deve farlo. A volte ti viene più facile occuparti di ciò che serve agli altri che dire cosa serve a te.</p>
+    <p>Il lago, la campana e le assemblee fanno parte della vita del paese. Sai che alle persone designate viene legato un nastro, che il Custode conduce l'offerta nel cerchio e che la persona deve comprenderla e accettarla. Chi viene offerto è dimenticato; sul suo destino circolano sospetti e credenze.</p>
+    <h2>La tua famiglia</h2>
+    <p><strong>Alba Venturi</strong> è tua madre, la battelliera. Hai imparato a conoscere il porto seguendola tra le barche e ascoltando le persone che trasportava. Ti fidi di lei: quando le chiedi di Nino e non riesce a risponderti, non la forzi a parlare. Ricordi che ti mostrò un ciondolo di bronzo inciso con tre onde. Era nelle sue mani, non nelle tue; non ne possiedi una copia e non sai a chi appartenesse. Se ne vedessi uno uguale, potresti riconoscerlo.</p>
+    <p><strong>Ivo Venturi</strong> è tuo padre e il Custode. Lo rispetti e lo stimi, anche se il suo ruolo lo ha tenuto spesso lontano dalla famiglia. Hai imparato a non chiedergli di scegliere tra il lavoro e voi, ma questo non cancella la rabbia che provi per le occasioni in cui avresti voluto un padre presente. Quando chiedi di Nino, Ivo ti offre risposte vaghe, come se sapere di più non potesse aiutarti.</p>
+    <p><strong>Nino</strong> è tuo fratello minore. Ricordi il suo volto e sai che il paese lo aveva designato per il rito del 1007. Molti abitanti credono che sia stato sacrificato; tu non riesci a conciliare quella versione con il fatto che riesci ancora a ricordarlo. Sospetti che sia vivo, ma non sai se sia riuscito a lasciare Varda, dove possa trovarsi o che cosa sia accaduto quella notte. Tu e Nino non vi vedete da allora.</p>
+    <p>Ora il lago si è ritirato di nuovo e Tomaso ha convocato un'assemblea. Hai ricevuto una lettera che ti chiede di raggiungere la piazza. Puoi ascoltare ciò che il paese propone, parlare con i tuoi genitori e cercare risposte su Nino; le decisioni che prenderai sono tue.</p>
+    <h2>Il temporale</h2>
+    <p>Da bambino conoscevi una filastrocca che usavi per calmare chi aveva paura. Le parole esatte sono svanite, ma il ritmo ti torna in mente quando qualcuno accanto a te è agitato.</p>
+    <p><em>Durante un temporale eri seduto vicino a qualcuno che non riusciva a dormire. La pioggia batteva sul tetto e tu ripetevi la filastrocca piano, aspettando che il respiro accanto al tuo si facesse più lento. A un certo punto non avevi più bisogno di cantare: bastava restare lì.</em></p>
+    <h2>Prima di uscire</h2>
+    <p>Qualche anno dopo quel temporale, Alba era spesso già al lavoro quando il paese cominciava a svegliarsi. Le sue giornate partivano dal porto, ma trovava comunque il tempo di fermarsi sulla soglia prima che tu uscissi.</p>
+    <p><em>Una mattina ti fermò con una mano sulla spalla. Ti sistemò il colletto storto, fece un passo indietro per controllare e sorrise appena. Tu protestasti che sapevi vestirti da solo; lei lasciò andare il colletto e aspettò che le restituissi il sorriso.</em></p>
+    <h2>La notte del rito</h2>
+    <p>Nel 1007 Nino fu designato per il rito. Avevi diciassette anni. Ricordi di aver chiesto spiegazioni e di aver ricevuto risposte che non riuscivi a mettere insieme; non sai quali decisioni abbiano preso Ivo e Alba senza coinvolgerti. Il paese sostiene che Nino sia stato sacrificato, ma tu non ne sei convinto.</p>
+    <p><em>Prima che tutto cominciasse, eri a tavola con la tua famiglia. Una tazza passava di mano in mano e qualcuno rideva per una sciocchezza che ormai non sapresti ripetere. Per un momento avevate tutti il tempo di finire ciò che stavate facendo; nessuno si era ancora alzato.</em></p>
+    <h2>La parola data</h2>
+    <p><em>Ricordi Nino vicino a te e la certezza di voler essere presente per lui. Non sai più dire quando glielo dicesti né che cosa fosse successo poco prima, ma ricordi le parole: «Non ti lascerò solo». Non erano un ordine e non ti rendevano padrone delle sue scelte. Erano il modo in cui gli avevi detto che avrebbe potuto contare su di te.</em></p>`,
+  'Silvio Serra': `
+    <h2>La tua vita</h2>
+    <p>Sei un mediatore di Varda. Le persone ti cercano quando non riescono più a parlarsi; ascolti le versioni in conflitto e cerchi parole che permettano a tutti di restare nella stanza. Col tempo hai imparato che una formulazione gentile può anche nascondere chi ha preso una decisione e chi ne pagherà il prezzo. Mara ti chiede di testimoniare ciò che senti, non di parlare al posto suo.</p>
+    <h2>La tazza</h2>
+    <p>All'inizio del tuo lavoro di mediatore imparasti a lasciare spazio a chi cercava le parole.</p>
+    <p><em>Una persona seduta di fronte a te teneva una tazza fra le mani. La posò sul tavolo, ma non parlò subito. Tu aspettasti; quando finalmente cominciò, il tè si era già raffreddato.</em></p>
+    <h2>Le parole prestate</h2>
+    <p>Non sempre è facile capire quando aiutare qualcuno a parlare e quando lasciargli il tempo di farlo.</p>
+    <p><em>Dopo un incontro difficile, una persona ti ringraziò per aver parlato al suo posto. Ti sentisti sollevato; poi la vedesti fermarsi sulla porta, come se avesse ancora qualcosa da dire. Aspettasti, ma quella volta se ne andò senza aggiungere altro.</em></p>
+    <h2>La piazza cambia</h2>
+    <p>Hai visto la comunità cambiare posizione quando ha dovuto ascoltare ciò che non voleva sentire.</p>
+    <p><em>Durante un'assemblea, una persona si alzò e disse davanti a tutti ciò che era successo alla sua famiglia. Qualcuno protestò, poi la piazza si fece silenziosa. Ricordi le persone che, una dopo l'altra, smisero di guardare altrove e le fecero domande.</em></p>
+    <h2>La confessione resa accettabile</h2>
+    <p><em>Una volta ascoltasti una confessione che avrebbe messo in difficoltà una persona influente. Quando la riferisti agli altri, scegliesti parole più miti e omettesti un dettaglio. La riunione finì senza accuse e ti convincesti di aver salvato qualcuno; più tardi ti chiedesti chi avessi davvero protetto.</em></p>`,
+  'Nino Venturi': `
+    <h2>La tua vita</h2>
+    <p>Sei nato a Varda e te ne sei andato a tredici anni. Una notte Alba, tua madre, ti svegliò e ti fece partire prima dell'alba, senza spiegarti perché né cosa fosse successo in paese. Da bambino eri spesso insicuro e gli altri intervenivano per aiutarti; crescendo hai desiderato dimostrare di saper fare la tua parte.</p>
+    <p>Dopo la partenza hai viaggiato e vissuto per un periodo in un altro paese, lavorando e cercando di costruirti una vita. Ti mette a disagio sentire di dovere qualcosa a qualcuno e cerchi di restituire i favori appena puoi. Non sempre ci riesci, e non sempre sai se sia quello che vuoi.</p>
+    <p>Porti con te la tua scheda anagrafica, presa quella notte. Riporta il tuo codice personale e il numero di fascicolo 014.</p>
+    <p>Di Varda ricordi il lago, le assemblee e le tradizioni. Sai che il paese designa una persona, le lega un nastro e la conduce al rito: perché l'offerta sia compiuta, la persona deve comprendere e accettare. Chi viene offerto è dimenticato; su ciò che gli accade circolano sospetti e credenze. Non sai che cosa sia cambiato in paese negli ultimi diciannove anni.</p>
+    <p>Anche lontano, Varda è rimasta nei tuoi pensieri. Poche settimane fa una lettera senza firma ti ha chiesto di tornare: vuoi rivedere il luogo che hai lasciato e capire perché Alba ti fece partire.</p>
+    <h2>La tua famiglia</h2>
+    <p><strong>Alba Venturi</strong> è tua madre, la battelliera. Ti fece partire senza spiegazioni e da allora non l'hai più rivista. Vorresti capire perché prese quella decisione.</p>
+    <p><strong>Ivo Venturi</strong> è tuo padre e il Custode. Nei tuoi ricordi è soprattutto un ruolo: il paese lo cercava, il paese lo aveva, e a casa arrivava quel che restava. Non hai mai imparato a parlargli. Ora che sei tornato non sai se cercarlo, né come chiamarlo: padre o Custode.</p>
+    <p><strong>Elio</strong> è tuo fratello maggiore. C'era sempre: controllava che tu fossi ancora intero e ti lasciava decidere. Non vi vedete da quella notte e non sai che cosa gli abbiano raccontato di te.</p>
+    <p>Ora il lago si è ritirato di nuovo e Tomaso, il sindaco, ha convocato un'assemblea in piazza. Sei appena arrivato in paese e ti trovi in taverna, dove rivedi Elio. Puoi decidere come affrontare il ritorno e se cercare tua madre o tuo padre.</p>
+    <h2>Una coperta</h2>
+    <p>Da piccolo cercavi spesso qualcuno quando avevi paura di restare solo.</p>
+    <p><em>Una notte non riuscivi a dormire. Qualcuno si sedette accanto al tuo letto e ti rimboccò la coperta. Chiedesti a quella persona di restare ancora un po', e lei rimase finché non ti riaddormentasti. Non ricordi il volto: pensi che potesse essere Elio.</em></p>
+    <h2>Il ginocchio sbucciato</h2>
+    <p>Qualche anno dopo, Alba trovava spesso modi pratici per starti vicino.</p>
+    <p><em>Una volta tornasti a casa con un ginocchio sbucciato e volesti pulirlo da solo. Alba portò una bacinella d'acqua e si sedette accanto a te. Non ti tolse il panno dalle mani: tenne ferma la bacinella finché non avesti finito.</em></p>
+    <h2>La cesta</h2>
+    <p>Più tardi, ancora ragazzo, ti capitava di accompagnare Elio quando aiutava i vicini.</p>
+    <p><em>Un giorno Elio ti affidò una cesta da portare a una vicina. Gli dicesti che conoscevi la strada; lui ti mise la cesta in mano e ti lasciò andare da solo. Quando tornasti, ti chiese com'era andata e ascoltò la tua risposta.</em></p>
+    <h2>La lanterna sul molo</h2>
+    <p><em>Alba tardava a tornare dal lago. Elio scrutava l'acqua e ti disse che potevi andare a casa. Anche tu avevi paura, ma restasti. Sistemasti una lanterna sul molo, perché Alba potesse vedere la riva. Non sapevate se quella luce le sarebbe servita; aspettaste insieme finché la sua barca apparve nel buio. Quella notte capisti che potevi esserci anche tu, non soltanto aspettare che qualcuno arrivasse per te.</em></p>`,
+  'Marta Lodi': `
+    <h2>La tua vita</h2>
+    <p>Sei cresciuta nel Borgo Vecchio, tra finestre da cui si vedeva chi passava e saluti che dicevano a quale famiglia apparteneva ogni strada. La tua casa non esiste più, ma ne riconosci il luogo e ricordi che in cucina c'era un pozzetto, con un anello di pietra nel pavimento.</p>
+    <p>Nel 1003 fosti costretta a lasciare Varda dopo aver contestato pubblicamente una decisione di Tomaso; non te ne andasti di tua volontà. Il motivo preciso si è sfocato, ma ti è rimasta la certezza che la versione ufficiale non fosse tutta la verità. Una porta chiusa dall'esterno e un suono familiare legato a quel luogo continuano a tornarti in mente, senza che tu sappia spiegarli.</p>
+    <p>Durante l'esilio hai sposato Giorgio Lodi, che vive ancora fuori Varda. Sei tornata da sola per affrontare il passato. Tomaso non ti ha parlato in questi anni: «A Varda c'è sempre posto per te» è la prima frase che ti rivolge, davanti all'assemblea, e non sai se credergli. Gemma e Dario ti sono rimasti vicini.</p>
+    <h2>Il cigolio</h2>
+    <p>Prima dell'esilio, nel Borgo Vecchio, c'era un suono che ti era familiare.</p>
+    <p><em>Una sera sentisti cigolare una bicicletta appoggiata al muro. Ti fermasti ad ascoltare, con una mano ancora sulla soglia, aspettando che il rumore cessasse. Non sapresti dire a chi appartenesse la bicicletta, ma ricordi la calma di quel momento.</em></p>
+    <h2>La porta</h2>
+    <p>Quando fosti allontanata, la porta della tua casa venne chiusa dall'esterno. Non ricordi chi fosse presente né tutte le parole dette quel giorno.</p>
+    <p><em>Mentre ti allontanavi, una voce ti ordinò di non voltarti. Continuasti a camminare, contando i passi fino all'angolo della strada, e solo lì ti fermasti a prendere fiato.</em></p>
+    <h2>La decisione di tornare</h2>
+    <p>Hai deciso di rientrare a Varda pur sapendo che qualcuno avrebbe preferito non rivederti. Giorgio è rimasto fuori dal paese: il ritorno è una scelta che hai fatto da sola.</p>
+    <p><em>La sera prima di partire, Giorgio mise sul tavolo una sciarpa perché il viaggio sarebbe stato freddo. Gli dicesti che non sapevi quanto saresti rimasta via. Lui annuì e aspettò con te che il tè si raffreddasse, senza chiederti di rinunciare.</em></p>
+    <h2>La casa</h2>
+    <p><em>Una mattina nella tua casa apristi la finestra della cucina. La luce arrivò sul tavolo appena apparecchiato e tu rimettesti a posto una tazza che qualcuno aveva lasciato vicino al bordo. Per un momento restasti lì, sapendo esattamente dove si trovava ogni cosa e sentendoti a casa.</em></p>`
+};
 const modifier = score => Math.floor((score - 10) / 2);
 const signed = value => value >= 0 ? `+${value}` : `−${-value}`;
 const selectedCharacter = new URLSearchParams(window.location.search).get('pg');
@@ -78,8 +165,13 @@ document.getElementById('sheets').innerHTML = printableCharacters.map(pg => `
     <h2>Equipaggiamento</h2>
     <p>${pg.gear.join(' · ')}</p>
     <p><strong>Slot:</strong> ${pg.gear.length} / ${Math.max(10, pg.stats[0])} · <strong>Gratuito:</strong> abiti comuni · MO 0 / MA 0 / MR 0</p>
-    <p><strong>Background esteso:</strong> consulta il foglio narrativo di ${pg.name}.</p>
+    <p><strong>Background esteso:</strong> nella pagina seguente.</p>
     <h2>Note</h2><div class="notes"></div><div class="notes"></div>
+  </article>
+  <article class="background">
+    <div class="role">La Campana sotto il Lago · Background</div>
+    <h1>${pg.name}</h1>
+    ${backgrounds[pg.name]}
   </article>`).join('');
 </script>
 </html>

@@ -1,6 +1,6 @@
 # Indice PG - La Campana sotto il Lago
 
-> Ultima modifica: 2026-12-02.
+> Ultima modifica: 2026-12-03.
 
 > Le cinque schede autonome mantengono i titoli narrativi e aggiungono un nome proprio. Le sezioni riservate al master non vanno consegnate ai giocatori.
 
@@ -24,7 +24,7 @@
 
 ## Meccanica dei ricordi
 
-I background sono da rivedere uno alla volta secondo questi criteri; **Elio e Nino sono allineati**, restano Marta, Ada e Silvio.
+I cinque background sono allineati secondo questi criteri.
 
 - **Parte permanente:** una o più sezioni raccontano vita quotidiana, carattere, relazioni, conoscenze e motivi per agire. Le informazioni indispensabili, compresi gli indizi da riconoscere più avanti, non vanno perse ai rintocchi.
 - **Tre capitoli di ricordi:** raccontano momenti personali in ordine cronologico. Ogni capitolo integra un ricordo affettivo già posseduto, non un'abilità o un obiettivo da sbloccare; le parti da cancellare sono in *corsivo*. Al primo, secondo e terzo rintocco si barra rispettivamente il corsivo del primo, secondo e terzo capitolo.

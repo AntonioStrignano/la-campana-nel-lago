@@ -10,9 +10,9 @@
 
 - **Pronto in bozza:** canone; rete PG-PNG; matrice di memoria e azioni ai rintocchi per i PNG ricorrenti; tre abitanti di contorno; procedure dei Nodi 1-3; HND-01 e HND-02; run sheet, contingenze, prep, dialoghi e guida giocatori. Il Nodo 1 è una scena sociale introduttiva per Mara e Silvio.
 - **Definito:** puzzle e procedura del Nodo 4 in due fasi; da collaudare al tavolo.
-- **Pronto:** cinque pregenerati A4, due reperti A4, blocco dei resti, epiloghi e atlante con tag Danbooru.
+- **Pronto:** cinque pregenerati A4, tre reperti A4, blocco dei resti, epiloghi e atlante con tag Danbooru.
 - **Giocato il primo playtest (novembre 2026):** note raccolte in [[Sessioni/Post-sessione/SES-02_Debrief_La_Campana]] con lo stato di ogni voce.
-- **Prossimo passo:** proseguire la revisione post-playtest qui sotto: Elio e Nino sono rivisti; restano Marta, Ada e Silvio, oltre ai PNG non ancora riallineati.
+- **Prossimo passo:** collaudare i cinque PG e i nodi al tavolo; proseguire la revisione dei PNG non ancora riallineati.
 
 ## Preparare la sessione
 
@@ -22,9 +22,9 @@ I quattro nodi hanno una procedura in [[Sessioni/Master/SES-08_Tracker_Nodi_La_C
 
 - [x] **Nodo 1 - Il rito** — scena sociale senza tiro: tre giustificazioni della tradizione, spotlight di Silvio e nastro condizionato alla fiducia di Mara; da collaudare. Riferimenti: [[PG/La_Voce/PG-03_Silvio_Serra_La_Voce]], [[NPCs/NPC-02_Mara_La_Persona_Designata]], [[Sessioni/Master/SES-00_Andamento]].
 - [x] **Nodo 2 - I residui** — riscritto come «La casa che non c'è»: Gemma porta i PG al lotto, puzzle sugli strati delle macerie, chiave come token; da collaudare. Spotlight: Marta. Riferimenti: [[PG/Il_Ritorno/PG-05_Marta_Lodi_Il_Ritorno]], [[NPCs/NPC-08_Gemma]], [[NPCs/NPC-09_Dario]], [[Sessioni/Master/SES-00_Andamento]].
-- [x] **Nodo 3 - L'oblio** — procedura rielaborata: record iniziale mancante e frottage; da osservare durante il primo playtest. Spotlight: Ada. Riferimenti: [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria]], [[NPCs/NPC-05_Elian_Varda_Il_Primo_Custode]], [[Sessioni/Master/SES-00_Andamento]].
+- [x] **Nodo 3 - L'oblio** — l'atto data la prima consegna, il frottage rivela il record mancante; pagina e striscia in cripta sono una fonte alternativa. Da collaudare. Spotlight: Ada. Riferimenti: [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria]], [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode]], [[Sessioni/Master/SES-00_Andamento]].
 - [x] **Nodo 4 - La sostituzione** — procedura definita in due fasi: inventario anagrafico e scheda di Nino; poi corpo, fascicolo 019 e ciondolo in cripta. Spotlight: Nino all'anagrafe, Elio in cripta. Da collaudare.
-- [x] Verificare che i clue essenziali siano accessibili senza prova riuscita e collaudare le fonti alternative previste; il Nodo 3 non ha un'alternativa instradata.
+- [x] Predisporre clue essenziali senza prova riuscita e fonti alternative, inclusa la striscia per il Nodo 3; da collaudare al tavolo.
 
 ### 2. Coerenza PG-PNG e rintocchi
 
@@ -71,9 +71,9 @@ Le note complete del primo playtest, con lo stato voce per voce, sono in [[Sessi
 
 - [x] Background di Elio nel nuovo formato (parte permanente + corsivi barrabili)
 - [x] Background e ricordi di Nino rivisti e allineati: il rito è noto, la sua designazione resta ignota; verificare il Nodo 1 al prossimo tavolo
-- [ ] Background di Marta nel nuovo formato
-- [ ] Scheda di Marta: asciugare il materiale dispersivo
-- [ ] Ricordi di Ada e Silvio nel nuovo formato
+- [x] Background di Marta nel nuovo formato
+- [x] Scheda di Marta: asciugare il materiale dispersivo
+- [x] Ricordi di Ada e Silvio nel nuovo formato
 - [x] Schede di Ivo e Alba: storia per capitoli, conoscenze e rapporti con i PG; chiariti matrimonio pubblico, nomina di Ivo, oblio e sostituzione. Retroscena dell'associazione separato dalla oneshot.
 - [ ] Revisione delle altre schede PNG: distinguere la verità master dalle percezioni dei personaggi e sviluppare storia, conoscenze e rapporti con i PG dove presenti.
 - [ ] Retroscena di campagna, facoltativo: definire come l'associazione conservi la convinzione che sia stato sacrificato Nino nonostante l'oblio; non introdurlo come indizio nella oneshot.

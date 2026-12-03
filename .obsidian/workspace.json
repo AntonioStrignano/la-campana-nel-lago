@@ -13,130 +13,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "handoff.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "handoff"
-            }
-          },
-          {
-            "id": "97bd1f441efdc1c1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessioni/Master/SES-07_Dialoghi_La_Campana.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "SES-07_Dialoghi_La_Campana"
-            }
-          },
-          {
-            "id": "f79405dc9ff3579a",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Mappa/varda.svg"
-              },
-              "icon": "lucide-image",
-              "title": "varda"
-            }
-          },
-          {
-            "id": "faf0d90278966313",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessioni/Master/SES-12_Manuale_Operativo_La_Campana.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "SES-12_Manuale_Operativo_La_Campana"
-            }
-          },
-          {
-            "id": "67172b39899f4b4f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "HND-02_Registro_Della_Notte_Originaria"
-            }
-          },
-          {
-            "id": "c485e89b0f28eae1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessioni/Master/SES-17_Cripta_E_Finali.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "SES-17_Cripta_E_Finali"
-            }
-          },
-          {
-            "id": "8f353c4c5a7f5c41",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessioni/Master/SES-08_Tracker_Nodi_La_Campana.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "SES-08_Tracker_Nodi_La_Campana"
-            }
-          },
-          {
-            "id": "a3b069e482f6cdc9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "HND-02_Registro_Della_Notte_Originaria"
-            }
-          },
-          {
-            "id": "4821f0769ffe3230",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NPCs/NPC-04_Alba_La_Battelliera.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "NPC-04_Alba_La_Battelliera"
-            }
-          },
-          {
-            "id": "cfddb46b8507edc0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "Sessioni/Giocatori/PG-00_Guida_La_Campana.md",
                 "mode": "source",
                 "source": false
@@ -145,8 +21,7 @@
               "title": "PG-00_Guida_La_Campana"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -313,33 +188,36 @@
       "bases:Crea nuova Base": false
     }
   },
-  "active": "67172b39899f4b4f",
+  "active": "e1ba8d100d63b784",
   "lastOpenFiles": [
-    "Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio.md",
-    "Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria.md",
-    "Sessioni/Master/SES-17_Cripta_E_Finali.md",
-    "Sessioni/Master/SES-08_Tracker_Nodi_La_Campana.md",
-    "Sessioni/Handout/HND-04_Reperti_Cripta_Stampa.pdf",
+    "Sessioni/Giocatori/INDICE_Sessioni_Giocatori.md",
+    "Sessioni/Master/SES-01_Run_Sheet_La_Campana.md",
+    "Sessioni/Master/INDICE_Scene_La_Campana.md",
     "Sessioni/Handout/HND-01_Testualita_La_Campana.md",
+    "Sessioni/Giocatori/PG-10_Pregenerati_Stampa.pdf",
+    "Sessioni/Giocatori/PG-05_Marta_Lodi_Stampa.pdf",
+    "Sessioni/Giocatori/PG-01_Ada_Ferri_Stampa.pdf",
+    "handoff.md",
+    "Sessioni/Master/SES-07_Dialoghi_La_Campana.md",
+    "Mappa/varda.svg",
+    "Sessioni/Master/SES-12_Manuale_Operativo_La_Campana.md",
+    "Sessioni/Giocatori/PG-00_Guida_La_Campana.md",
+    "NPCs/NPC-04_Alba_La_Battelliera.md",
+    "Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria.md",
+    "Sessioni/Master/SES-08_Tracker_Nodi_La_Campana.md",
+    "Sessioni/Master/SES-17_Cripta_E_Finali.md",
+    "Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio.md",
+    "Sessioni/Handout/HND-04_Reperti_Cripta_Stampa.pdf",
     "NPCs/NPC-01_Ivo_Il_Custode.md",
     "NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita.md",
-    "Sessioni/Master/SES-12_Manuale_Operativo_La_Campana.md",
-    "Mappa/varda.svg",
-    "Sessioni/Master/SES-07_Dialoghi_La_Campana.md",
-    "handoff.md",
     "Sessioni/Master/SES-13_Piazza_Del_Mercato.md",
-    "NPCs/NPC-04_Alba_La_Battelliera.md",
-    "Sessioni/Giocatori/PG-00_Guida_La_Campana.md",
     "Sessioni/Master/SES-15_Municipio_E_Anagrafe.md",
     "NPCs/NPC-02_Mara_La_Persona_Designata.md",
     "NPCs/NPC-09_Dario.md",
     "NPCs/NPC-08_Gemma.md",
-    "Sessioni/Giocatori/PG-05_Marta_Lodi_Stampa.pdf",
-    "Sessioni/Master/SES-01_Run_Sheet_La_Campana.md",
     "PG/La_Promessa/PG-02_Elio_Venturi_La_Promessa.md",
     "PG/INDICE_PG_La_Campana.md",
     "Sessioni/Giocatori/PG-02_Elio_Venturi_Stampa.pdf",
-    "Sessioni/Giocatori/INDICE_Sessioni_Giocatori.md",
     "Mappa/varda.png",
     "Sessioni/Master/SES-00_Andamento.md",
     "Sessioni/Master/SES-05_Prep_La_Campana.md",
@@ -357,9 +235,6 @@
     "imgs/PNGs",
     "imgs/cartella senza nome",
     "imgs/PGs",
-    "imgs",
-    "cartella senza nome",
-    "Sessioni/Giocatori/PG-03_Silvio_Serra_Stampa.pdf",
-    "Sessioni/Master/INDICE_Sessioni_Master.md"
+    "imgs"
   ]
 }

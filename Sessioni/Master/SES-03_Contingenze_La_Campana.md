@@ -23,8 +23,9 @@
 
 - Usa la riga della fonte alternativa in [[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana]].
 - Sposta il clue core al testimone già raggiunto, senza pretendere che i PG deducano parole esatte.
-- Se il nodo resta mancante al terzo rintocco, applica la regola della finestra: si può recuperare al massimo un nodo entro circa 20 minuti e solo se HND-02 è stato trovato.
-- Se mancano più nodi o HND-02, mantieni aperti gli altri due finali; non sostituire la chiave con una confessione di Ivo.
+- In cripta HND-02 e la striscia trovata insieme completano il Nodo 3 anche se mancano altri nodi, senza ritorno al municipio. Lascia il tempo di leggerli anche dopo un'offerta.
+- Dopo questa scoperta, se rimane un solo nodo e HND-02 è stato trovato, recupera il passaggio essenziale da una fonte raggiungibile entro la finestra di circa 20 minuti.
+- Se restano più nodi o manca HND-02, mantieni aperti gli altri due finali; non sostituire la chiave con una confessione di Ivo.
 
 ## Ripetono la stessa ipotesi o non emerge un clue per 10 minuti
 

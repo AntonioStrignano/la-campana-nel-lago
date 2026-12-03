@@ -10,11 +10,11 @@
 
 | PG | Ruolo nel one-shot | A cosa si riferisce in questa storia | Nodo | Token | Ricordo fondamentale offerto |
 |---|---|---|---|---|---|
-| Ada Ferri - La Memoria | Riconosce omissioni e contraddizioni nei registri, mettendo in discussione la versione ufficiale e il controllo di Ivo. | Il costo del cancellare una persona dalla memoria collettiva e dai documenti. | 3. L'oblio | Registro originale delle consegne, con il primo record strappato | Ivo le insegna a non cancellare una contraddizione prima di averla capita. |
+| Ada Ferri - La Memoria | Riconosce omissioni e contraddizioni nei registri, mettendo in discussione la versione ufficiale e il controllo di Ivo. | Il costo del cancellare una persona dalla memoria collettiva e dai documenti. | 3. L'oblio | Registro originale delle consegne, con il primo record strappato | La lezione di Ivo davanti alle due pagine discordanti; il metodo resta. |
 | Elio Venturi - La Promessa | Affronta Ivo e decide cosa significhi mantenere una promessa fatta per proteggere un'altra persona. | La promessa fatta alla nascita di Nera e poi attribuita a Nino. | 4. La sostituzione | Unico ciondolo fisico: sul corpo in cripta; Elio ricorda quello mostrato da Alba, ma non ne possiede una copia. | Il corsivo di «La parola data»: la promessa che crede rivolta a Nino. |
-| Silvio Serra - La Voce | Crea lo spazio perché Mara possa parlare per sé e rende pubblico che il silenzio non equivale a consenso. | La differenza tra designazione politica e scelta consapevole nel rito. | 1. Il rito | Nastro nuovo annodato al polso di Mara secondo la consuetudine. | Rendere accettabile una confessione convincendosi di aver salvato qualcuno. |
+| Silvio Serra - La Voce | Crea lo spazio perché Mara possa parlare per sé e rende pubblico che il silenzio non equivale a consenso. | La differenza tra designazione politica e scelta consapevole nel rito. | 1. Il rito | Nastro nuovo annodato al polso di Mara secondo la consuetudine. | La confessione attenuata e il dubbio su chi abbia protetto; la capacità di ascoltare resta. |
 | Nino Venturi - Il Debito | Può interrogarsi sul costo della propria sopravvivenza e su cosa significhi fare la propria parte. | La designazione subita, la fuga e la sostituzione con Nera. | 4. La sostituzione | Unico ciondolo fisico: sul corpo in cripta; Nino non ne possiede una copia. | Il corsivo de «La lanterna sul molo»: la sera con Elio e la scoperta di poter esserci per gli altri. |
-| Marta Lodi - Il Ritorno | Riconosce che il residuo appartiene a un sacrificio passato e contesta la falsa designazione di Mara. | Lia, la figlia perduta, e il modo in cui Tomaso ha reinterpretato il suo residuo. | 2. I residui | Chiave della casa di Marta, custodita da Gemma. | Descrivere una casa che non esiste più. |
+| Marta Lodi - Il Ritorno | Riconosce che il residuo appartiene a un sacrificio passato e contesta la falsa designazione di Mara. | Lia, la figlia perduta, e il modo in cui Tomaso ha reinterpretato il suo residuo. | 2. I residui | Chiave della casa di Marta, custodita da Gemma. | La mattina in cucina e la tazza sul tavolo; casa, pozzetto e memoria restituita di Lia restano. |
 
 I ricordi fondamentali sono costi personali distinti dagli oggetti. Nel true ending ogni PG superstite presente sceglie volontariamente se offrire il proprio ricordo; il token non lo contiene e non lo sostituisce.
 
@@ -38,10 +38,10 @@ I ricordi fondamentali sono costi personali distinti dagli oggetti. Nel true end
 
 ### Nodo 3 - L'oblio
 
-- **Token:** registro originale delle consegne, con il primo record strappato.
+- **Token:** registro originale delle consegne, con il primo record strappato; se il volume non è disponibile in cripta, può rappresentarlo la striscia originale trovata sotto la pietra.
 - **Cosa rappresenta:** la scelta di Ada di conservare e portare con sé una prova della cancellazione; il conto leggibile e l'assenza materiale restano insieme nello stesso oggetto.
 - **Dove si trova:** sul tavolo dei registri in municipio. È un volume sottile e trasportabile.
-- **Come ottenerlo:** dopo il frottage rendi evidente che Ada può prenderlo e portarlo con sé; non richiede tiro. Non c'è un foglietto separato da cercare o raccogliere.
+- **Come ottenerlo:** dopo il frottage rendi evidente che Ada può prendere il volume e portarlo con sé; non richiede tiro. In cripta la striscia si trova insieme a HND-02, senza tiro, anche se il registro non è stato visitato.
 - **Ricordo associato tematicamente:** quello fondamentale di Ada, riportato nella tabella; non è legato fisicamente al registro.
 
 ### Nodo 4 - La sostituzione

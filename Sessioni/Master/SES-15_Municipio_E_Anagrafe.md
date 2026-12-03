@@ -24,7 +24,7 @@ L'anagrafe descrive le persone registrate, non spiega perché un fascicolo manch
 
 ## Il registro delle consegne
 
-L'insediamento pubblico di Tomaso risale al **19 maggio 1001**. La cadenza nota nel paese è di **diciotto mesi**. Il registro comincia con sedici righe leggibili; manca la registrazione iniziale attesa alla data dell'insediamento.
+L'atto pubblico dice: «Tomaso si insedia il **19 maggio 1001**. Nello stesso giorno si tiene la prima consegna del suo mandato.» La cadenza nota nel paese è di **diciotto mesi**. Il registro comincia con sedici righe leggibili; manca la registrazione della consegna attestata dall'atto.
 
 | Consegna leggibile | Codice         | Data e ora        |
 | -----------------: | -------------- | ----------------- |
@@ -53,9 +53,9 @@ Se i PG confrontano date e cadenza, trovano la lacuna. La pagina successiva cons
 
 > «Elian Varesi. Entrato nel cerchio per sua volontà. Io, Tomaso, ho richiuso il passaggio.»
 
-Il registro delle consegne rilegato è il token del Nodo 3: dopo il frottage, rendi evidente che Ada può prenderlo e portarlo con sé. È un volume sottile e trasportabile; non c'è un foglietto separato da cercare. La pagina mancante è in cripta; le note aggiunte da Ivo su HND-02 sono successive e non compaiono nel frottage.
+Il registro delle consegne rilegato è il token abituale del Nodo 3: dopo il frottage, rendi evidente che Ada può prenderlo e portarlo con sé. È un volume sottile e trasportabile. La pagina mancante e la striscia originale sono in cripta; se il volume non è disponibile, la striscia può rappresentarlo. Le note aggiunte da Ivo su HND-02 sono successive e non compaiono nel frottage.
 
-**Se si bloccano:** «Quale data dovrebbe aprire il registro?» Poi indica le impronte sulla pagina seguente. Il clue essenziale non richiede un tiro riuscito. Il sogno di Mara può corroborare il gesto volontario, ma non sostituisce il registro né identifica l'uomo.
+**Se si bloccano:** indica la prima consegna nell'atto e confrontala con la prima data del registro. Poi mostra le impronte e suggerisci il frottage. Il clue non richiede un tiro riuscito; il sogno di Mara corrobora il gesto senza identificare l'uomo. Se lasciano il municipio, la pagina e la striscia in cripta offrono una fonte alternativa completa.
 
 ## Anagrafe
 
@@ -89,7 +89,7 @@ L'anagrafe non lo dice. La scheda è sul corpo in cripta e può dare il nome Ner
 
 ### Che cosa significa il conto su HND-02?
 
-«Diciassette giù, sedici su» riguarda le persone presenti nella notte originaria, non il totale delle sedici consegne leggibili nel registro. HND-02 richiama la lacuna ma non sostituisce il frottage.
+«Diciassette giù, sedici su» riguarda le persone presenti nella notte originaria, non il totale delle sedici consegne leggibili nel registro. HND-02 e la striscia trovata insieme ricostruiscono il resoconto anche senza frottage.
 
 ## Da qui
 

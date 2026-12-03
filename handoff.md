@@ -1,5 +1,24 @@
 # Avanzamento operativo - 30/11/2026
 
+- 03/12/2026: aggiornato il sorgente di stampa per includere in ogni scheda il background narrativo integrale; PDF da rigenerare e verificare.
+- 03/12/2026: generato il PDF individuale completo di Ada: due pagine A4, scheda e background; corretto nel sorgente un refuso nel testo incorporato di Elio prima della rigenerazione completa.
+- 03/12/2026: rigenerati i cinque PDF individuali completi (2-3 pagine ciascuno) e il fascicolo PG; il lettore PDF conferma 12 pagine totali e la sequenza corretta scheda/background. `file` sottostima il conteggio del fascicolo.
+- 03/12/2026: verificato il PDF reperti: tre pagine A4, striscia separata e formulazione pubblica degli oggetti invariata; allineati riepilogo del canone e riferimenti ai tre reperti.
+- 03/12/2026: rigenerato il PDF dei reperti con la striscia su pagina separata; verifica di testo e pagine da completare.
+- 03/12/2026: aggiornati TODO e debrief alla fonte alternativa del Nodo 3, alla striscia come sostituto del solo volume assente e al completamento dei cinque background; collaudo ancora da fare.
+- 03/12/2026: allineati canone, cripta, run sheet, manuale e contingenze al recupero del Nodo 3 anche con altri nodi mancanti; la striscia resta separata da HND-02 e può rappresentare il volume assente.
+- 03/12/2026: allineati handout, sorgente stampabile, municipio, mappa token e prep alla striscia originale separata e all'atto con la prima consegna; PDF reperti da rigenerare. Scene e canone ancora da allineare.
+- 03/12/2026: nel tracker del Nodo 3 l'atto pubblico attesta la prima consegna, e una striscia originale sotto la pietra offre in cripta una fonte alternativa e può rappresentare il registro assente. Canone, handout e scene ancora da allineare.
+- 03/12/2026: corretti nella verità master il costo fondamentale di Ada e nel tracker e Borgo Vecchio i riferimenti permanenti alla porta e al pozzetto di Marta; Gemma resta alternativa se Marta è assente.
+- 03/12/2026: aggiornati indice PG, TODO e debrief: tutti e cinque i background sono allineati; scheda di Marta snellita. Resta il collaudo al tavolo e la revisione degli altri PNG.
+- 03/12/2026: verificato il PDF reperti: due pagine A4 e nuova frase «degli oggetti» presente.
+- 03/12/2026: rigenerato il PDF dei reperti dal sorgente con «degli oggetti»; verifica di testo e pagine da completare.
+- 03/12/2026: il testo pubblico di HND-03 e del sorgente reperti dice «degli oggetti» senza indicarne numero o corrispondenza; procedura e requisiti master invariati. PDF reperti da rigenerare.
+- 03/12/2026: guida giocatori e run sheet applicano il corsivo a tutti i PG; rimossi dal sorgente pregenerati vecchi dati ricordo non visualizzati, senza cambiare le schede stampate.
+- 03/12/2026: allineate le schede master dei tre PG, la mappa dei costi e gli epiloghi ai nuovi ricordi; snellita la scheda di Marta e mantenuta l'agenzia di tutti.
+- 03/12/2026: allineati tracker e Borgo Vecchio al pozzetto permanente di Marta e ai nuovi costi; il recupero degli indizi resta invariato.
+- 03/12/2026: riscritti i background di Ada e Silvio con tre scene barrabili e un ricordo separato; capacità, conoscenze e legami restano permanenti. Fonti master ancora da allineare.
+- 03/12/2026: riscritto il background di Marta con tre ricordi barrabili e una scena domestica separata; esilio, ritorno e pozzetto restano permanenti. Scheda master e fonti dei costi ancora da allineare.
 - 03/12/2026: precisati nella scheda di Ivo il limite di rivelazione sul costo e il sospetto di Elio, senza attribuire al Custode conoscenze non stabilite.
 - 03/12/2026: aggiornato il TODO: revisione di Ivo e Alba completata, altri PNG ancora da rivedere; rimane facoltativa la spiegazione della convinzione dell'associazione.
 - 03/12/2026: precisati nella tabella degli esiti il ricordo già presente di Ivo e l'ignoranza di Tomaso sullo scambio; nessuna nuova rivelazione ai PG.

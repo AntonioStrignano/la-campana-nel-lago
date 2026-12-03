@@ -24,10 +24,10 @@
 
 ## Prima della sessione
 
-- Prepara le [schede PG](../Giocatori/PG-10_Pregenerati_Stampa.pdf) e i [due reperti della cripta](../Handout/HND-04_Reperti_Cripta_Stampa.pdf). Il Ritorno può non essere presente.
+- Prepara le [schede PG](../Giocatori/PG-10_Pregenerati_Stampa.pdf) e i [tre reperti della cripta](../Handout/HND-04_Reperti_Cripta_Stampa.pdf). Il Ritorno può non essere presente.
 - Concorda limiti e segnali di sicurezza usando [[Sessioni/Giocatori/PG-00_Guida_La_Campana]].
 - Segna quali giocatori interpretano i PG e quali ricordi non vanno cancellati o descritti.
-- Per Elio e Nino usa i rispettivi background e le mappe dei ricordi: ai tre rintocchi si barrano solo i primi tre passaggi in corsivo; l'ultimo resta intatto fino a un'eventuale offerta volontaria.
+- Per ogni PG usa il rispettivo background e la mappa dei ricordi: ai tre rintocchi si barrano solo i primi tre passaggi in corsivo; l'ultimo resta intatto fino a un'eventuale offerta volontaria.
 - Prima di iniziare, condividi le [[Sessioni/Master/SES-00_Andamento#Conoscenze iniziali dei PG|conoscenze iniziali]]: rito, oblio, anagrafe e ruoli pubblici.
 
 **Ritmo:** circa 120 minuti totali; tienine circa 20 per il finale. Fai suonare i rintocchi a una transizione, mai nel mezzo di una scelta. Se il tavolo rallenta, accorcia l'indagine, non la scelta finale.
@@ -65,9 +65,9 @@
 
 ### Nodo 3 - Il primo record mancante
 
-**Dove:** municipio. **Ingresso:** [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria|Ada]] mette a confronto l'insediamento di Tomaso con le consegne ogni diciotto mesi. Se non vedono la lacuna, chiedi: «Quale data dovrebbe aprire il registro?» Poi indica le impronte sulla pagina successiva.
+**Dove:** municipio. **Ingresso:** [[PG/La_Memoria/PG-01_Ada_Ferri_La_Memoria|Ada]] confronta il registro con l'atto pubblico: la prima consegna del mandato di Tomaso avvenne il 19/05/1001. La prima riga leggibile è successiva di diciotto mesi. Se non vedono la lacuna, indica le due date e le impronte sulla pagina successiva.
 
-**Indizio:** il frottage rivela che [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode|Elian]] entrò di sua volontà e Tomaso richiuse il passaggio. **Token:** il registro delle consegne rilegato; dopo il frottage rendi evidente che Ada può prenderlo e portarlo con sé. Non c'è un foglietto separato. Se interrogano [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]], il sogno corrobora il gesto volontario ma non identifica l'uomo; [[NPCs/NPC-01_Ivo_Il_Custode|Ivo]] non risolve il nodo al posto dei PG.
+**Indizio:** il frottage rivela che [[NPCs/NPC-05_Elian_Varesi_Il_Primo_Custode|Elian]] entrò di sua volontà e Tomaso richiuse il passaggio. **Token:** il registro delle consegne rilegato; dopo il frottage rendi evidente che Ada può prenderlo. Se saltano il frottage o il volume non arriva in cripta, pagina e striscia sotto la pietra offrono il recupero. Il sogno di [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]] corrobora il gesto senza identificare l'uomo.
 
 **Seconda pista, stessa scena:** prima di lasciare il municipio, proponi esplicitamente di confrontare la scheda di [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] con l'anagrafe. Registro/frottage e anagrafe sono indagini distinte: se il gruppo rimanda, riproponi il Nodo 4 durante la convergenza, prima della discesa in cripta.
 
@@ -104,14 +104,14 @@ Alla transizione successiva leggi [[Sessioni/Handout/HND-01_Testualita_La_Campan
 
 **Dove:** [[Luoghi/LUO-02_La_Cappella_Sommersa|cripta della cappella]]. **Ordine al tavolo:** leggi la scelta → descrivi cerchio e ossario → mostra il ciondolo quando si muove il portatore → risolvi la decisione. Se cercano vicino al cerchio in qualunque momento, dai i fogli. Mostra l'oblio finché non c'è una consegna; dopo una consegna mostra l'acqua che risale.
 
-- **Pietra accanto al cerchio:** cera nera e un lembo di carta. Una ricerca dichiarata trova [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02, quinta chiave]] e [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio|HND-03, procedura]], su fogli separati e senza prova. Non occorre intendere di fare un'offerta.
+- **Pietra accanto al cerchio:** cera nera e lembi di carta. Una ricerca dichiarata trova [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02, quinta chiave]], [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio|HND-03, procedura]] e una striscia originale, separati e senza prova. La striscia dice «Entrato nel cerchio per sua volontà»: combacia con HND-02 e insieme completano il Nodo 3. Se il volume manca, la striscia può rappresentarlo come token. Non occorre intendere di fare un'offerta; lascia tempo di leggere anche dopo un'offerta.
 - Fai affrontare ai PG i due resti annegati. Durante lo scontro leggi «Il ciondolo» di HND-01, senza tiro per notarlo. Il portatore ha anche il nastro largo e il fascicolo 019: chi mette le mani sul corpo recupera il token e la scheda senza una seconda prova. Il confronto con il 014 mostra che Nino era designato, ma fu consegnata un'altra persona. Il 019 può rivelare il nome Nera, non la parentela.
 - **Resti annegati (2):** CA 10, PF 4 ciascuno, movimento corto, attacco in mischia +1 (1d4 danni, nessuna presa automatica). Uno porta lo stemma. PF residui: portatore ___ / altro ___. Nessun rinforzo.
 - Se consultano [[NPCs/NPC-04_Alba_La_Battelliera|Alba]]: «Tre onde. Mi sembra familiare. Perché sono tre?» Non ricorda una terza figlia. [[NPCs/NPC-01_Ivo_Il_Custode|Ivo]] resta vago; il fascicolo può dare il nome [[NPCs/NPC-06_Nera|Nera]], non la parentela.
 
 - Se i PG hanno quattro nodi e HND-02, possono tentare la Terza Via.
-- Se HND-02 è stato trovato e manca un solo nodo, possono tentare di recuperarlo entro la finestra; trasferisci la fonte accessibile più vicina, non chiedere una nuova scena completa.
-- Se mancano più nodi o la chiave, la Terza Via non è disponibile in questo ciclo. Restano le scelte di offrire una persona, non agire o cercare di fuggire.
+- Pagina e striscia possono completare il Nodo 3 anche se mancano altri nodi. Dopo averle lette, se HND-02 è stato trovato e manca un solo nodo, possono recuperarne la fonte accessibile più vicina entro la finestra.
+- Se dopo questo recupero mancano più nodi o la chiave, la Terza Via non è disponibile in questo ciclo. Restano le scelte di offrire una persona, non agire o cercare di fuggire.
 
 > [!quote]- Cripta, ciondolo e Voce
 > ![[Sessioni/Handout/HND-01_Testualita_La_Campana#La cripta]]
