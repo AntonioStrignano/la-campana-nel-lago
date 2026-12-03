@@ -1,7 +1,7 @@
 # Alba Venturi, la Battelliera
 
 > PNG condiviso da La Promessa e Il Debito. Questa scheda contiene spoiler: non consegnarla ai giocatori.
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
 
 ## Domande e risposte
 
@@ -40,32 +40,52 @@ Se sopravvive e il patto si spezza, può affrontare Ivo senza assolverlo automat
 - Obiettivo immediato: impedire che il rito trasformi ancora la paura della famiglia in una condanna
 - Desiderio profondo: impedire che il rito trasformi ancora la paura in una condanna, senza sapere da dove venga la propria urgenza
 - Segreto utile: non ricorda di aver avuto una terza figlia né la sostituzione; il suo corpo conserva la cicatrice della notte in cui accettò la proposta di Ivo e tentò troppo tardi di fermare il rito
-- Paura: che i figli ricordino Nera e scoprano che il suo amore non l'ha resa innocente
+- Paura: che la paura del villaggio trascini ancora la sua famiglia in una decisione irreparabile; non sa collegare questa urgenza a Nera
 - Verità che difende: "Il rito non deve decidere per noi." Prima del true ending non sa quale verità familiare stia evitando.
 
-## La famiglia cancellata
+## Storia e conoscenze
+
+### La battelliera e la famiglia
+
+Alba conosce il lago attraverso il lavoro: barche, approdi, correnti e persone da traghettare. È pratica, parla in modo diretto e continua a occuparsi di ciò che serve anche quando ha paura. Il suo matrimonio con Ivo è pubblico; entrambi vivevano a Varda prima che lui diventasse Custode. Per il paese sono i genitori di Elio e Nino.
+
+Elio è rimasto a Varda. Nino è partito a tredici anni, dopo che Alba lo svegliò e lo fece andare via senza spiegazioni. All'inizio della sessione lui è tornato in paese, ma non l'ha ancora incontrata. Alba conosce i suoi figli e vuole proteggerli; il modo in cui accoglieranno le sue parole e la loro storia appartiene ai giocatori.
+
+### La famiglia cancellata - verità master
 
 La verità riservata al master è che Alba e Ivo hanno avuto tre figli: La Promessa, Il Debito e Nera. Prima del true ending, Alba non ricorda di aver avuto una terza figlia né che ci sia stata una sostituzione. Ha una cicatrice e prova un disagio che non sa spiegare; se vede il ciondolo, riconosce le tre onde come un oggetto familiare ma si chiede perché siano tre. Non sa che il ciondolo fu fatto per tre figli.
 
 Nel 1007 Il Debito, tredicenne, fu indicato come vittima del rito. Ivo propose ad Alba di consegnare Nera al suo posto e la manipolò facendole credere che, senza una consegna immediata, la Voce avrebbe divorato tutti i ricordi. Alba accettò. Nera capì che cosa comportava lo scambio e accettò fidandosi del padre; non fu lei a proporlo. Ivo e Alba organizzarono il travestimento; Il Debito fuggì prima che il villaggio potesse vederlo entrare nel rito.
 
-Il villaggio non conservò una versione stabile: ogni abitante ricordò una variante, ma tutti credettero di aver perso un figlio e che un altro fosse fuggito per il dolore. Nera indossava il ciondolo quando fu consegnata nella cripta. Alba tentò di interrompere il rito e venne ferita dai resti annegati; Ivo la trattenne mentre Nera veniva presa. La cicatrice resta, ma non le restituisce da sola il ricordo.
+Molti abitanti ricordano la designazione di Nino e credono che sia stato sacrificato, senza ricordare chi sia stato effettivamente consegnato; altri hanno ricordi discordanti. Nera indossava il ciondolo quando fu consegnata nella cripta. Alba tentò di interrompere il rito e venne ferita dai resti annegati; Ivo la trattenne mentre Nera veniva presa. La cicatrice resta, ma non le restituisce da sola il ricordo.
 
 Ivo le aveva promesso che, se il sigillo fosse stato spezzato, la figlia sarebbe tornata. Era una menzogna: il sigillo restituisce i ricordi, non i morti. Prima del true ending Alba non ricorda la promessa né a chi si riferisse.
 
+### Ciò che sa e ciò che le manca
+
+Alba sa che il villaggio designa una persona per il rito e conosce la pressione che questa tradizione esercita sulle famiglie. Conosce Ivo come marito e Custode, ed Elio e Nino come figli. Non ricorda Nera, la sostituzione, la propria accettazione o la promessa di Ivo sul ritorno della figlia. Non sa spiegare la cicatrice e non riconosce a chi appartenesse il ciondolo.
+
+Il disagio che prova è reale, ma non le permette di ricostruire da sola ciò che è successo. Al primo rintocco un gesto di Elio le fa dire «Non di nuovo» senza che sappia perché; davanti alle tre onde può riconoscere una familiarità senza identificare il corpo. Non conferma a Nino di averlo salvato da un sacrificio che non ricorda.
+
+Se il patto si spezza, Alba ricorda Nera e la notte intera insieme: la proposta di Ivo, la propria scelta, quella di Nera, la fuga di Nino e il tentativo di fermare il rito. Ricorda anche la promessa falsa. Può affrontare Ivo senza assolverlo e assumersi la propria parte di responsabilità; la memoria restituita non riporta in vita Nera.
+
 ## Legami con i PG
 
-### La Promessa
+### Elio Venturi - La Promessa
 
-La Promessa ha sempre protetto Il Debito. La verità master è che la promessa apparteneva inizialmente a Nera e si è spostata sul fratello dopo la cancellazione; prima del true ending Alba non ne conserva il ricordo cosciente e non corregge la versione di Elio.
+Elio è cresciuto vicino al porto, seguendo Alba tra le barche e ascoltando le persone che lei trasportava. Si fida di sua madre e ricorda un ciondolo a tre onde visto nelle sue mani, ma non sa a chi appartenesse. Alba non può spiegarglielo: l'oggetto le è familiare senza restituirle la figlia dimenticata.
 
-Quando La Promessa difende Il Debito, Alba avverte in quel gesto una familiarità dolorosa che non sa collocare. Può chiedere: "Se potessi salvare una sola persona, continueresti a chiamarla protezione?"
+Elio protegge Nino. La verità master è che la promessa apparteneva inizialmente a Nera e si è spostata sul fratello dopo la cancellazione; prima del true ending Alba non ne conserva il ricordo cosciente e non corregge la versione di Elio. Quando lo vede difendere Nino, avverte una familiarità dolorosa che non sa collocare. Può chiedere: "Se potessi salvare una sola persona, continueresti a chiamarla protezione?"
 
-### Il Debito
+Se il patto si spezza, Alba ricorda la figlia e la storia della famiglia. Elio ricorda Nera; se ha offerto la promessa, non ricorda di averla fatta né il dovere che ne derivava. Alba non può scegliere per lui che significato dare al loro rapporto dopo quella scoperta.
 
-Il Debito ricorda che Alba lo ha salvato da qualcosa, ma non sa da cosa. Crede che il suo debito sia verso la madre o il villaggio. Alba non gli chiede perdono: gli chiede di non trasformare la propria sopravvivenza in una condanna per qualcun altro.
+### Nino Venturi - Il Debito
 
-Se Il Debito accusa Alba prima del true ending, lei non capisce a cosa si riferisca e non conferma di averlo salvato. Si chiude: "Non so che cosa dovrei averti fatto. So che non voglio vederti portato via."
+Nino ricorda che Alba lo svegliò e lo fece partire senza spiegazioni; vuole capire perché. Ricorda anche momenti ordinari con lei, come la bacinella tenuta ferma mentre lui si puliva un ginocchio e l'attesa della sua barca accanto a Elio. Non sa di essere stato designato e non le ha ancora parlato dal ritorno a Varda.
+
+Alba può accogliere le sue domande, ma non ricorda la sostituzione e non può spiegare la scelta che la determinò. Se Nino la accusa prima del true ending, non conferma di averlo salvato dal rito: "Non so che cosa dovrei averti fatto. So che non voglio vederti portato via."
+
+Quando il patto si spezza, Alba ricorda di aver accettato lo scambio e che Nino è fuggito. Nino ricorda Nera, ma se ha offerto il ricordo della lanterna non rivive quella sera sul molo. Alba non gli chiede di pagare la propria sopravvivenza né decide come debba affrontare ciò che scopre.
 
 ## Uso durante la sessione
 
@@ -74,7 +94,7 @@ Se Il Debito accusa Alba prima del true ending, lei non capisce a cosa si riferi
 - Secondo rintocco: interrompe un lavoro manuale e nasconde la cicatrice quando qualcuno le chiede chi l'abbia ferita; non sa contarne il significato.
 - Prima del terzo rintocco: non ricostruisce una terza figlia né la sostituzione. Può parlare del proprio disagio e della cicatrice, ma non sa che cosa accadde.
 - Se i PG le mostrano il ciondolo: riconosce le tre onde, lo stringe e si chiede perché siano tre. Non ricorda di averlo fatto per i figli e non identifica il corpo.
-- Se i PG spezzano il patto (true ending): il ricordo torna a tutto il villaggio insieme ai fiori che sbocciano. Alba, che attende sulla riva, ricorda Nera tutta insieme, cerca Ivo (che si trova lì, vivo o morto) e gli chiede perché abbia mentito sul ritorno di Nera. Quando Ivo nega, Alba si rivolge ai PG: "Adesso che ricordo, cosa dovrei fare?"
+- Se i PG spezzano il patto (true ending): il ricordo torna a tutto il villaggio insieme ai fiori che sbocciano. Alba ricorda Nera tutta insieme e cerca Ivo. Se lui è presente e vivo può chiedergli perché abbia mentito sul ritorno di Nera; se è morto o assente non può risponderle. Alba può rivolgersi ai PG: "Adesso che ricordo, cosa dovrei fare?"
 
 ## La scena della memoria restituita
 
@@ -89,7 +109,7 @@ Se Ivo nega, Alba non lo perdona automaticamente. Dopo il true ending, Ivo può 
 | Scelta dei PG | Reazione di Alba | Costo emotivo |
 |---|---|---|
 | Bad ending (non agire) | resta con i figli mentre il villaggio perde i legami | deve assistere alla cancellazione di un'altra famiglia senza poterla fermare |
-| Good ending (offrire una persona) | non propone di sostituire i figli: chiede ai PG di dichiarare chi intendono consegnare e quale verità sono pronti a sostenere | Ivo deve affrontare pubblicamente la propria menzogna |
+| Good ending (offrire una persona) | non propone di sostituire i figli: chiede ai PG di dichiarare chi intendono consegnare e quale verità sono pronti a sostenere | teme che un'altra famiglia perda una persona senza ricordarla |
 | True ending (terza via) | pronuncia il nome di Nera dopo che il ricordo ritorna e raggiunge Ivo | ricorda di averla consegnata, ma lascia ai PG la responsabilità di decidere cosa farà dopo |
 
 ## Frasi da usare

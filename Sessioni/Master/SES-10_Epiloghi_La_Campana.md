@@ -1,6 +1,6 @@
 # Epiloghi - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
 
 > Solo master. Leggi il finale corrispondente, poi scegli le scene dei PG presenti. I vivi possono rispondere; i morti compaiono solo nei ricordi. Non dire ai giocatori cosa provano. Se un ricordo è stato sostituito per accordo al tavolo, usa quello nuovo.
 
@@ -27,7 +27,7 @@ La Voce tace, l'acqua si ferma se stava salendo. Dai ai PG il tempo di risalire 
 | Ada | La cera calda, Ivo che la aspettava all'uscita dell'archivio, la prima correzione che lui le fece tenere. Ora riconosce in quella premura anche il posto vuoto che lui le aveva fatto occupare. Non torna la lezione offerta al cerchio. | Ivo, se vivo, le porge gli appunti senza correggerli. «Non eri lei. Ci ho messo troppo a capirlo.» Ada può chiedere che cosa le abbia nascosto, oppure tenere il quaderno e andarsene. |
 | Elio | Tornano il temporale e la filastrocca, Alba che gli sistema il colletto e la famiglia a tavola prima del rito. Ricorda Nera e il loro legame; se ha offerto la promessa, non ricorda di averla fatta né il dovere di proteggerla che ne derivava. | Alba gli chiede che cosa ricorda di Nera. Nino è lì, se vivo. Lascia a Elio la scelta di parlare, ascoltare o restare in silenzio, senza restituirgli la promessa offerta. |
 | Silvio | La tazza posata prima della confessione, il ringraziamento di chi non aveva parlato, la piazza che cambiava idea. Ora può distinguere il sollievo di essere ascoltati dal sollievo di non dover parlare. | Mara gli restituisce lo spazio che lui le aveva dato in assemblea: «Vuoi restare qui mentre parlo?» Silvio può farle posto oppure prendere la parola; non deve rispondere per Mara. |
-| Nino | La coperta, Alba che gli lava il viso, lo sguardo di Elio. Dietro quei gesti torna anche Nera che gli presta il proprio coraggio: indossa i suoi vestiti, mentre lui corre in direzione opposta. | Alba dice: «La decisione non l'hai presa tu.» Non chiede perdono al posto di Ivo. Nino può fare una domanda che non aveva mai saputo formulare, o non rispondere. |
+| Nino | Tornano la coperta, il ginocchio sbucciato e la cesta affidata da Elio. Nino ricorda Nera accanto al suo letto e nella notte della fuga. Se ha offerto il fondamentale, non rivive la sera della lanterna né il momento in cui comprese di poter esserci per gli altri; Elio può ricordare e raccontare i fatti, non restituirgli quell'esperienza. | Alba dice: «La decisione non l'hai presa tu.» Non chiede perdono al posto di Ivo. Nino può fare una domanda che non aveva mai saputo formulare, o non rispondere. |
 | Marta | Il cigolio apparteneva alla bicicletta di Lia. Ritornano la porta chiusa dall'esterno, la voce che le disse di non voltarsi e la decisione di tornare. Sa chi abitava in quella casa, anche se non riesce più a rievocare il ricordo fondamentale della casa come l'aveva offerto. | Gemma, se viva, nomina Lia senza aspettare aiuto; Dario, se vivo, racconta di aver visto Marta partire. Marta decide se chiedere che lo dicano anche in piazza o se portare con sé la chiave e basta. |
 
 ### Mara: una memoria che non è sua

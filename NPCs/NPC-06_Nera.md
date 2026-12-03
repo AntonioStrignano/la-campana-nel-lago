@@ -1,7 +1,7 @@
 # Nera
 
 > Pubblico: riservato al master. Contiene la verità completa della famiglia di Ivo e Alba.
-> Ultima modifica: 2026-12-02.
+> Ultima modifica: 2026-12-03.
 
 ## Domande e risposte
 
@@ -40,7 +40,7 @@ Ivo aveva promesso ad Alba che, se il sigillo fosse stato spezzato, Nera sarebbe
 
 - **Il ciondolo**: il corpo nella cripta porta l'unico ciondolo fisico. Elio ricorda Alba che gli mostrava un oggetto simile, ma non ne possiede una copia; Nino avverte solo una familiarità incompleta. Nessuno recupera subito il nome.
 - **La Promessa (Elio)**: ricorda una promessa di protezione verso Nino, ma quella protezione era stata fatta originariamente a Nera; il dovere si è spostato sul fratello dopo la cancellazione
-- **Il Debito (Nino)**: ricorda solo la fuga e un debito verso Alba, senza sapere che chi ha preso il suo posto è sua sorella
+- **Il Debito (Nino)**: ricorda la fuga senza sapere che chi ha preso il suo posto è sua sorella; nel ricordo della coperta non riconosce Nera e pensa che possa essere Elio
 - **Il Ritorno (Marta)**: resta estranea alla famiglia; il vuoto che riaffiora in lei è quello di Lia, non di Nera
 - **Ivo**: ha riconosciuto in La Memoria (Ada) alcuni gesti e ostinazioni di Nera, trasformandola inconsapevolmente in un rimpiazzo emotivo — vedi [[NPCs/NPC-01_Ivo_Il_Custode]]
 - **Alba**: non ricorda di aver avuto una terza figlia né la sostituzione; le tre onde la turbano senza spiegarle il perché — vedi [[NPCs/NPC-04_Alba_La_Battelliera]]

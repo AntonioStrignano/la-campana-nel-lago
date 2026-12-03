@@ -1,6 +1,6 @@
 # Guida giocatori - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
 
 Una storia da giocare insieme in una sola sessione. Non serve aver già giocato di ruolo né conoscere il regolamento.
 
@@ -8,7 +8,13 @@ Una storia da giocare insieme in una sola sessione. Non serve aver già giocato 
 
 Il lago di Varda è più basso del solito. Dall'acqua emerge la punta di un campanile, con una campana. Il sindaco ha convocato un'assemblea in piazza.
 
-La storia comincia lì. Che Varda sia casa vostra o un luogo a cui state tornando, avete una ragione per esserci. E avete ricevuto una lettera senza firma.
+La storia comincia in taverna, dove il gruppo ha il tempo di presentarsi prima dell'assemblea. Che Varda sia casa vostra o un luogo a cui state tornando, avete una ragione per esserci. E avete ricevuto una lettera senza firma.
+
+## Quello che sapete di Varda
+
+Ogni diciotto mesi il paese propone una persona per il rito e le lega un nastro. Ivo, il Custode, la conduce alla cappella: per compiere l'offerta deve comprendere e accettare nel cerchio. Chi viene offerto è dimenticato; su ciò che gli accade circolano sospetti e credenze. La scelta pubblica di un nome non è il consenso della persona.
+
+Ivo è sposato con Alba, la battelliera. Tomaso è il sindaco dal 1001; durante il suo mandato è stata ordinata l'anagrafe cartacea, che registra gli abitanti con codici personali e numeri di fascicolo distinti.
 
 ## La lettera
 
@@ -53,6 +59,6 @@ Prima di iniziare, concordiamo cosa escludere e cosa tenere fuori scena. Puoi pa
 
 Riceverai una scheda con passato, legami, desideri e ricordi del personaggio. Leggila: non devi impararla a memoria. Se un dettaglio o un ricordo non è adatto a te, concorda con il master una modifica. Le regole specifiche di questa storia saranno spiegate quando servono.
 
-I ricordi nel background sono già parte della tua storia, non obiettivi da sbloccare. Durante il gioco il master può chiederti di barrare il passaggio che viene perso; non devi recitarlo o inventarne uno nuovo. Nel background di Elio le parti cancellabili sono in corsivo: il testo normale rimane. Prima di chiederti una scelta irreversibile, il master ti spiegherà il costo concreto e ti chiederà il consenso.
+I ricordi nel background sono già parte della tua storia, non obiettivi da sbloccare. Durante il gioco il master può chiederti di barrare il passaggio che viene perso; non devi recitarlo o inventarne uno nuovo. Nei background di Elio e Nino le parti cancellabili sono in corsivo: il testo normale rimane. Prima di chiederti una scelta irreversibile, il master ti spiegherà il costo concreto e ti chiederà il consenso.
 
 Ti basta arrivare con due idee: **perché rispondi alla lettera?** E **che rapporto hai con almeno uno degli altri personaggi?** Potete definirlo insieme all'inizio: parentela, amicizia, una promessa o un'esperienza condivisa. Non è necessario che tutti conoscano Varda da sempre.

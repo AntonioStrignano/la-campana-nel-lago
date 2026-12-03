@@ -1,8 +1,8 @@
 # Run sheet live - La Campana sotto il Lago
 
-> Solo master · Ultima modifica: 2026-11-30. Foglio principale per regia, letture e stato live; può essere usato da solo. Apri il [[Sessioni/Master/SES-12_Manuale_Operativo_La_Campana|manuale operativo]] o la [[Sessioni/Master/INDICE_Wiki_La_Campana|wiki]] se ti serve un approfondimento.
+> Solo master · Ultima modifica: 2026-12-03. Foglio principale per regia, letture e stato live; può essere usato da solo. Apri il [[Sessioni/Master/SES-12_Manuale_Operativo_La_Campana|manuale operativo]] o la [[Sessioni/Master/INDICE_Wiki_La_Campana|wiki]] se ti serve un approfondimento.
 
-**Consultazione:** [[Sessioni/Master/INDICE_Scene_La_Campana|Indice scene]] · [[Sessioni/Master/INDICE_Wiki_La_Campana|Wiki per luoghi e domande]] · [[Sessioni/Master/SES-13_Piazza_Del_Mercato|Inizia dalla piazza]].
+**Consultazione:** [[Sessioni/Master/INDICE_Scene_La_Campana|Indice scene]] · [[Sessioni/Master/INDICE_Wiki_La_Campana|Wiki per luoghi e domande]] · [[Sessioni/Master/SES-13_Piazza_Del_Mercato|Assemblea in piazza]].
 
 [[#Apertura - Assemblea in piazza|01 Piazza]] · [[#Indagine - Tra il primo e il secondo rintocco|02 Indagine]] · [[#Convergenza|03 Anagrafe e torre]] · [[#Finestra del terzo rintocco (circa 20 minuti)|04 Cripta]] · [[#Risoluzione dei rami|05 Finali]]
 
@@ -27,20 +27,23 @@
 - Prepara le [schede PG](../Giocatori/PG-10_Pregenerati_Stampa.pdf) e i [due reperti della cripta](../Handout/HND-04_Reperti_Cripta_Stampa.pdf). Il Ritorno può non essere presente.
 - Concorda limiti e segnali di sicurezza usando [[Sessioni/Giocatori/PG-00_Guida_La_Campana]].
 - Segna quali giocatori interpretano i PG e quali ricordi non vanno cancellati o descritti.
-- Per Elio usa il [[PG/La_Promessa/PG-02_Elio_Venturi_Background|background narrativo]] e la [[PG/La_Promessa/PG-02_Elio_Venturi_La_Promessa#Ricordi|mappa dei ricordi]]: ai tre rintocchi si barrano solo i primi tre passaggi in corsivo; la promessa resta intatta fino a un'eventuale offerta volontaria.
+- Per Elio e Nino usa i rispettivi background e le mappe dei ricordi: ai tre rintocchi si barrano solo i primi tre passaggi in corsivo; l'ultimo resta intatto fino a un'eventuale offerta volontaria.
+- Prima di iniziare, condividi le [[Sessioni/Master/SES-00_Andamento#Conoscenze iniziali dei PG|conoscenze iniziali]]: rito, oblio, anagrafe e ruoli pubblici.
 
 **Ritmo:** circa 120 minuti totali; tienine circa 20 per il finale. Fai suonare i rintocchi a una transizione, mai nel mezzo di una scelta. Se il tavolo rallenta, accorcia l'indagine, non la scelta finale.
 
 ## Apertura - Assemblea in piazza
 
+**Prima della piazza:** il gruppo si trova in taverna. Lascia tempo alle presentazioni; Elio vive a Varda e rivede Nino per la prima volta dal 1007. Nino non ha ancora incontrato Alba. Poi porta il gruppo all'assemblea, senza un rintocco nel frattempo.
+
 **01 · A destra:** [[Sessioni/Master/SES-12_Manuale_Operativo_La_Campana#01 - Piazza|Piazza: reazioni, fiducia e nastro]].
 
-**Dove:** [[Luoghi/LUO-03_Quartieri_Di_Varda|Piazza del Mercato]]. **In scena:** [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita|Tomaso]], [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]], [[NPCs/NPC-08_Gemma|Gemma]] e il capannello. **Da ottenere:** distinguere designazione e consenso; il nastro dipende dalla fiducia di Mara, non da un tiro.
+**Dove:** [[Luoghi/LUO-03_Quartieri_Di_Varda|Piazza del Mercato]]. **In scena:** [[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita|Tomaso]], [[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]], [[NPCs/NPC-08_Gemma|Gemma]] e il capannello. **Da ottenere:** riconoscere la pressione su Mara e mettere in discussione la necessità data per scontata dalla tradizione; il nastro dipende dalla fiducia di Mara, non da un tiro.
 
 1. Leggi [[Sessioni/Handout/HND-01_Testualita_La_Campana#Incipit]].
-2. Chiedi a ogni PG perché è a Varda e quale legame lo tiene nel gruppo; non richiedere un giro completo se rallenta l'apertura.
+2. Riprendi eventuali legami emersi in taverna e chiedi cosa fanno i PG davanti all'assemblea.
 3. **[[NPCs/NPC-03_Tomaso_La_Voce_Della_Comunita|Tomaso]]** prende la parola e annoda il nastro a Mara: «Il segno chiama. Il prossimo è già scelto.» Se lo incalzano: «La decisione politica è mia. Voi decidete se chiamarla necessità o colpa.» Non far passare la proposta per un verdetto soprannaturale. [[NPCs/NPC-08_Gemma|Gemma]] riconosce la formula dal fondo, ma non interrompe la scena.
-4. **[[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]]** chiede a [[PG/La_Voce/PG-03_Silvio_Serra_La_Voce|Silvio]] di farle spazio: «Il mio silenzio non è consenso.» Se lui non interviene, parla da sola. Dopo le obiezioni chiede a Silvio: «Che cosa hai sentito?» Se riconosce la pressione senza scegliere per lei, Mara gli affida il nastro e gli confida che non vuole offrirsi. Altrimenti lo trattiene, ma ciò che ha detto resta valido. Quando [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] riceve il nastro, descrivi un déjà-vu, non un ricordo completo.
+4. **[[NPCs/NPC-02_Mara_La_Persona_Designata|Mara]]** chiede a [[PG/La_Voce/PG-03_Silvio_Serra_La_Voce|Silvio]] di farle spazio: «Il mio silenzio non è consenso.» Se lui non interviene, parla da sola. Dopo le obiezioni chiede a Silvio: «Che cosa hai sentito?» Se un PG riconosce la pressione senza scegliere per lei, Mara gli affida il nastro e gli confida che non vuole offrirsi. Altrimenti lo trattiene, ma ciò che ha detto resta valido. Il Nodo 1 si completa quando il gruppo mette anche in discussione la necessità data per scontata dalla tradizione; vedi [[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana#Nodo 1 - Il rito|fonti e recupero]]. Quando [[PG/Il_Debito/PG-04_Nino_Venturi_Il_Debito|Nino]] riceve il nastro, descrivi un déjà-vu, non un ricordo completo.
 5. Alla prima transizione dopo l'assemblea leggi [[Sessioni/Handout/HND-01_Testualita_La_Campana#Primo rintocco|Primo rintocco]]. Ogni giocatore barra Ricordo I e può descrivere il vuoto.
 
 > [!quote]- Apertura e primo rintocco

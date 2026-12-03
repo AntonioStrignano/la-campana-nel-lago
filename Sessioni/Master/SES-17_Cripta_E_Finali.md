@@ -40,7 +40,7 @@ Il registro designava Nino, la cui scheda è il 014; il corpo ha il 019. I PG po
 
 Una pietra è sollevata: sotto il bordo si vedono cera nera e un lembo di carta. Una ricerca dichiarata vicino al cerchio trova senza tiro due fogli distinti, anche senza Ivo e anche se i PG non intendono fare un'offerta:
 
-- [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02, pagina della notte originaria]]: quinta chiave, separata dai quattro nodi. Il passo sul rito può completare il Nodo 1; i richiami ai Nodi 2 e 3 non sostituiscono le rispettive indagini.
+- [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02, pagina della notte originaria]]: quinta chiave, separata dai quattro nodi. La nota degli anziani può sostenere la riflessione sulla pressione e sulla tradizione del Nodo 1; la procedura è già nota. I richiami ai Nodi 2 e 3 non sostituiscono le rispettive indagini.
 - [[Sessioni/Handout/HND-03_Al_Centro_Del_Cerchio|HND-03, istruzioni al centro del cerchio]]: i quattro token sono nastro, chiave, registro delle consegne e ciondolo.
 
 ## Domande e tentativi

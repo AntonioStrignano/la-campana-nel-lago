@@ -1,6 +1,6 @@
 # La Campana sotto il Lago - Wiki master
 
-> Solo master · Ultima modifica: 2026-11-30. Le risposte sono collegate direttamente alle sezioni utili. Canone: [[Sessioni/Master/SES-00_Andamento]].
+> Solo master · Ultima modifica: 2026-12-03. Le risposte sono collegate direttamente alle sezioni utili. Canone: [[Sessioni/Master/SES-00_Andamento]].
 
 [[#Partenza|Partenza]] · [[#Stato al tavolo|Stato]] · [[#Luoghi|Luoghi]] · [[#Domande per argomento|Domande]] · [[#Personaggi|Personaggi]] · [[#Oggetti e indizi|Oggetti]] · [[#Eventi e finali|Eventi]] · [[#Altri indici|Indici]]
 
@@ -8,7 +8,7 @@
 
 Varda dimentica mentre il lago scende. Il sindaco **Tomaso** propone **Mara** come vittima; lei non ha acconsentito. **Ivo** conduce il rito, **Gemma** e **Dario** ricordano fatti legati all'esilio di Marta, **Alba** avverte un vuoto nella propria famiglia. I PG possono indagare liberamente; i rintocchi aprono l'accesso alla torre e infine alla cripta, dove decidono cosa offrire o perdere.
 
-Prima di iniziare, distribuisci i [[Sessioni/Giocatori/PG-10_Pregenerati_Stampa.pdf|pregenerati]], prepara i [[Sessioni/Handout/HND-04_Reperti_Cripta_Stampa.pdf|due reperti]], concorda limiti e segnali di sicurezza e segna i PG presenti. La sessione dura indicativamente 120 minuti; lascia spazio alla scelta finale. [[Sessioni/Master/SES-13_Piazza_Del_Mercato#Arrivo|Inizia in piazza]].
+Prima di iniziare, distribuisci i [[Sessioni/Giocatori/PG-10_Pregenerati_Stampa.pdf|pregenerati]], prepara i [[Sessioni/Handout/HND-04_Reperti_Cripta_Stampa.pdf|due reperti]], concorda limiti e segnali di sicurezza e segna i PG presenti. La sessione dura indicativamente 120 minuti; lascia spazio alla scelta finale. [[Sessioni/Master/SES-01_Run_Sheet_La_Campana#Apertura - Assemblea in piazza|Inizia in taverna]], poi vai in piazza.
 
 ## Stato al tavolo
 

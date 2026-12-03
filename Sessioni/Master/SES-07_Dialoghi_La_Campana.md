@@ -59,8 +59,8 @@
 
 - Dopo che Tomaso le annoda il nastro, Mara chiede a Silvio di richiamare l'attenzione. Se Silvio non vuole, Mara lo fa da sola; se interviene un altro PG, Mara offre comunque a Silvio lo spazio per la propria lettura.
 - Mara dice che il silenzio non è consenso e racconta la superstizione: chi porta il nastro non dovrebbe scioglierne il nodo. Una persona pratica e spaventata la interrompe con un avvertimento; altre due voci anonime si aggiungono, una per fede nella tradizione e una per conformismo. Lascia improvvisare al master conseguenze diverse e assurde; non sono informazioni sulla Voce né indizi sulla procedura del rito. Sciogliere il nodo non causa effetti soprannaturali: la conseguenza è la reazione sociale della piazza.
-- Mara lascia parlare il capannello, poi chiede a Silvio: «Che cosa hai sentito?» Non c'è una formula giusta. Conta che Silvio riconosca la pressione e che il villaggio sta facendo passare la tradizione per una ragione sufficiente a imporre il sacrificio. Gli altri PG possono aiutarlo.
-- Se Mara si sente compresa, scioglie il nodo in pubblico e affida il nastro a Silvio. Nello stesso gesto, ignora la piazza e gli confida che non vuole offrirsi ma si sente obbligata. Una persona del capannello si irrigidisce, una vacilla e una tace.
+- Mara lascia parlare il capannello, poi chiede a Silvio: «Che cosa hai sentito?» Non c'è una formula giusta. Silvio e gli altri PG possono riconoscere la pressione e che il villaggio sta facendo passare la tradizione per una ragione sufficiente a imporre l'offerta.
+- Se Mara si sente compresa, scioglie il nodo in pubblico e affida il nastro al PG che l'ha ascoltata. Nello stesso gesto, ignora la piazza e gli confida che non vuole offrirsi ma si sente obbligata. Una persona del capannello si irrigidisce, una vacilla e una tace.
 - Se non si sente compresa, Mara tiene il nastro. La sua dichiarazione resta valida e i PG possono tornare a chiederlo dopo che HND-02 ne richiama il valore. Un eventuale intervento pubblico di Silvio è facoltativo; il master può premiarlo con un bonus o vantaggio senza renderlo necessario.
 
 ### Se i PG vogliono consegnarla

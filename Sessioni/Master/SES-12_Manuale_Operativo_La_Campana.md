@@ -1,6 +1,6 @@
 # Manuale operativo - La Campana sotto il Lago
 
-> Solo master · Ultima modifica: 2026-11-30. Riferimento di approfondimento per procedure, reazioni e deviazioni. La conduzione resta nel [[Sessioni/Master/SES-01_Run_Sheet_La_Campana|run sheet]]; non è necessario affiancare le due note.
+> Solo master · Ultima modifica: 2026-12-03. Riferimento di approfondimento per procedure, reazioni e deviazioni. La conduzione resta nel [[Sessioni/Master/SES-01_Run_Sheet_La_Campana|run sheet]]; non è necessario affiancare le due note.
 
 [[#01 - Piazza|01 Piazza]] · [[#02 - Indagine|02 Indagine]] · [[#03 - Anagrafe e torre|03 Anagrafe e torre]] · [[#04 - Cripta|04 Cripta]] · [[#05 - Finali|05 Finali]]
 
@@ -12,7 +12,7 @@
 |---|---|
 | Chiedono chi ha scelto Mara | Tomaso ha avanzato la proposta. Il segno non sceglie nessuno. |
 | Sciolgono il nastro | Nessun effetto magico: la piazza reagisce. La consegna del nastro dipende dalla fiducia di Mara. |
-| Ignorano Mara o saltano la piazza | Recupera la testimonianza in privato. Per la procedura indirizzali a [[NPCs/NPC-01_Ivo_Il_Custode|Ivo]]. |
+| Ignorano Mara o saltano la piazza | Recupera la testimonianza in privato o il confronto sulla pressione tramite le fonti alternative del tracker. La procedura è già nota. |
 
 > [!note]- Nodo 1: le tre voci della piazza, fiducia e nastro
 > ![[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana#Nodo 1 - Il rito]]

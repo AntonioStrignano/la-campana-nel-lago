@@ -1,6 +1,6 @@
 # Mappa PG, ruoli e token - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
 
 > Uso esclusivo del master. Contiene spoiler; non consegnare ai giocatori.
 >
@@ -13,7 +13,7 @@
 | Ada Ferri - La Memoria | Riconosce omissioni e contraddizioni nei registri, mettendo in discussione la versione ufficiale e il controllo di Ivo. | Il costo del cancellare una persona dalla memoria collettiva e dai documenti. | 3. L'oblio | Registro originale delle consegne, con il primo record strappato | Ivo le insegna a non cancellare una contraddizione prima di averla capita. |
 | Elio Venturi - La Promessa | Affronta Ivo e decide cosa significhi mantenere una promessa fatta per proteggere un'altra persona. | La promessa fatta alla nascita di Nera e poi attribuita a Nino. | 4. La sostituzione | Unico ciondolo fisico: sul corpo in cripta; Elio ricorda quello mostrato da Alba, ma non ne possiede una copia. | Il corsivo di «La parola data»: la promessa che crede rivolta a Nino. |
 | Silvio Serra - La Voce | Crea lo spazio perché Mara possa parlare per sé e rende pubblico che il silenzio non equivale a consenso. | La differenza tra designazione politica e scelta consapevole nel rito. | 1. Il rito | Nastro nuovo annodato al polso di Mara secondo la consuetudine. | Rendere accettabile una confessione convincendosi di aver salvato qualcuno. |
-| Nino Venturi - Il Debito | Si oppone all'idea che la propria sopravvivenza debba essere ripagata con un altro sacrificio. | La designazione subita, la fuga e la sostituzione con Nera. | 4. La sostituzione | Unico ciondolo fisico: sul corpo in cripta; Nino non ne possiede una copia. | Ricevere aiuto senza poterlo restituire. |
+| Nino Venturi - Il Debito | Può interrogarsi sul costo della propria sopravvivenza e su cosa significhi fare la propria parte. | La designazione subita, la fuga e la sostituzione con Nera. | 4. La sostituzione | Unico ciondolo fisico: sul corpo in cripta; Nino non ne possiede una copia. | Il corsivo de «La lanterna sul molo»: la sera con Elio e la scoperta di poter esserci per gli altri. |
 | Marta Lodi - Il Ritorno | Riconosce che il residuo appartiene a un sacrificio passato e contesta la falsa designazione di Mara. | Lia, la figlia perduta, e il modo in cui Tomaso ha reinterpretato il suo residuo. | 2. I residui | Chiave della casa di Marta, custodita da Gemma. | Descrivere una casa che non esiste più. |
 
 I ricordi fondamentali sono costi personali distinti dagli oggetti. Nel true ending ogni PG superstite presente sceglie volontariamente se offrire il proprio ricordo; il token non lo contiene e non lo sostituisce.
@@ -25,7 +25,7 @@ I ricordi fondamentali sono costi personali distinti dagli oggetti. Nel true end
 - **Token:** striscia di stoffa nuova annodata al polso della persona designata secondo la consuetudine del villaggio.
 - **Cosa rappresenta:** la designazione pubblica; non è magica e non costituisce un'offerta né dimostra il consenso.
 - **Dove si trova:** al polso di Mara durante l'assemblea.
-- **Come ottenerlo:** se Silvio fa sentire Mara compresa durante la scena del Nodo 1, Mara scioglie il nodo e affida la striscia a Silvio nello stesso gesto in cui gli confida che non vuole offrirsi ma si sente obbligata. Se la scena non si sblocca, Mara trattiene il nastro; dopo che HND-02 ne richiama il valore, i PG possono tornare a chiederlo. Quando Nino lo riceve, ha un déjà-vu intenso: ricorda vagamente di averne portato uno al polso per un periodo, senza recuperare la memoria completa.
+- **Come ottenerlo:** se Silvio o un altro PG fa sentire Mara compresa durante la scena del Nodo 1, Mara scioglie il nodo e gli affida la striscia nello stesso gesto in cui gli confida che non vuole offrirsi ma si sente obbligata. Se la scena non si sblocca, Mara trattiene il nastro; dopo che HND-02 ne richiama il valore, i PG possono tornare a chiederlo. Se Mara non è disponibile, possono recuperare la striscia al suo polso o dove è stata lasciata, senza nuova prova. Quando Nino lo riceve, ha un déjà-vu intenso: ricorda vagamente di averne portato uno al polso per un periodo, senza recuperare la memoria completa.
 - **Ricordo associato tematicamente:** quello fondamentale di Silvio, riportato nella tabella; non è legato fisicamente al nastro.
 
 ### Nodo 2 - I residui

@@ -1,6 +1,6 @@
 # Scene - La Campana sotto il Lago
 
-> Solo master · Ultima modifica: 2026-11-30. Indice di conduzione per scene; il canone resta in [[Sessioni/Master/SES-00_Andamento]].
+> Solo master · Ultima modifica: 2026-12-03. Indice di conduzione per scene; il canone resta in [[Sessioni/Master/SES-00_Andamento]].
 
 ## Punto di partenza
 
@@ -13,7 +13,7 @@
 | Scena | Quando e funzione | Apri |
 |---|---|---|
 | Preparazione | Pregenerati, limiti, materiali e cronologia | [[Sessioni/Master/SES-05_Prep_La_Campana|Prep master]] · [[Sessioni/Master/SES-00_Andamento|Canone e andamento]] |
-| 1. Assemblea | Apertura, proposta di Tomaso, posizione di Mara e nastro | [[Sessioni/Master/SES-13_Piazza_Del_Mercato|Piazza del Mercato]] |
+| 1. Taverna e assemblea | Presentazioni in taverna, poi proposta di Tomaso, posizione di Mara e nastro | [[Sessioni/Master/SES-01_Run_Sheet_La_Campana#Apertura - Assemblea in piazza|Apertura]] · [[Sessioni/Master/SES-13_Piazza_Del_Mercato|Piazza del Mercato]] |
 | 2. Indagine al Borgo Vecchio | Casa di Marta, campanello, testimonianze e chiave | [[Sessioni/Master/SES-14_Borgo_Vecchio|Lotto di Marta]] |
 | 3. Indagine al municipio | Registro delle consegne, record mancante e frottage | [[Sessioni/Master/SES-15_Municipio_E_Anagrafe#Il registro delle consegne|Registro]] · [[Sessioni/Master/SES-15_Municipio_E_Anagrafe#Il frottage|Frottage]] |
 | 4. Anagrafe | Fascicoli 014 e 019, scheda di Nino e pista della sostituzione | [[Sessioni/Master/SES-15_Municipio_E_Anagrafe#Anagrafe|Confronto dei fascicoli]] |

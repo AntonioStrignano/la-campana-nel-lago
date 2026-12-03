@@ -1,6 +1,6 @@
 # Todo - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-19.
+> Ultima modifica: 2026-12-03.
 
 > Quadro operativo della preparazione. Le schede collegate contengono i dettagli: questa lista serve per orientarsi, vedere cosa manca e scegliere il prossimo passo.
 >
@@ -11,7 +11,8 @@
 - **Pronto in bozza:** canone; rete PG-PNG; matrice di memoria e azioni ai rintocchi per i PNG ricorrenti; tre abitanti di contorno; procedure dei Nodi 1-3; HND-01 e HND-02; run sheet, contingenze, prep, dialoghi e guida giocatori. Il Nodo 1 è una scena sociale introduttiva per Mara e Silvio.
 - **Definito:** puzzle e procedura del Nodo 4 in due fasi; da collaudare al tavolo.
 - **Pronto:** cinque pregenerati A4, due reperti A4, blocco dei resti, epiloghi e atlante con tag Danbooru.
-- **Prossimo passo:** giocare il primo playtest; raccogliere nel debrief accessibilità degli indizi, ritmo della finestra, esito e spazio per ogni PG. Nessuna prova a secco.
+- **Giocato il primo playtest (novembre 2026):** note raccolte in [[Sessioni/Post-sessione/SES-02_Debrief_La_Campana]] con lo stato di ogni voce.
+- **Prossimo passo:** proseguire la revisione post-playtest qui sotto: Elio e Nino sono rivisti; restano Marta, Ada e Silvio, oltre ai PNG non ancora riallineati.
 
 ## Preparare la sessione
 
@@ -31,7 +32,7 @@ I quattro nodi hanno una procedura in [[Sessioni/Master/SES-08_Tracker_Nodi_La_C
 - [x] Definire azioni, ricordi e limiti di rivelazione per i PNG ricorrenti ai tre rintocchi in [[Sessioni/Master/SES-00_Andamento]].
 - [x] Aggiungere tre PNG di contorno con ruoli e reazioni ai rintocchi, senza clue core.
 - [x] Rimuovere dalle schede le reazioni che anticipavano rintocchi o imponevano cancellazioni di memoria fuori dalla procedura canonica.
-- [ ] Annotare nel primo playtest se relazioni e soglie di rivelazione sono leggibili in gioco.
+- [x] Annotare nel primo playtest se relazioni e soglie di rivelazione sono leggibili in gioco: note in [[Sessioni/Post-sessione/SES-02_Debrief_La_Campana]].
 
 ### 3. Rendere attiva la quinta chiave
 
@@ -63,6 +64,20 @@ Ricostruire i documenti a partire dal canone e dal tracker aggiornati. L'archivi
 - [x] Aggiornare gli indici interessati e [[README]] per riflettere quali documenti sono attivi e quali restano in archivio.
 - [x] Verificare i wikilink aggiunti e che ogni documento operativo rimandi ai materiali di approfondimento pertinenti; scansione attiva senza destinazioni mancanti.
 - [x] Aggiornare [[handoff]] a ogni modifica operativa e spuntare qui le attività completate.
+
+## Revisione post-playtest
+
+Le note complete del primo playtest, con lo stato voce per voce, sono in [[Sessioni/Post-sessione/SES-02_Debrief_La_Campana]].
+
+- [x] Background di Elio nel nuovo formato (parte permanente + corsivi barrabili)
+- [x] Background e ricordi di Nino rivisti e allineati: il rito è noto, la sua designazione resta ignota; verificare il Nodo 1 al prossimo tavolo
+- [ ] Background di Marta nel nuovo formato
+- [ ] Scheda di Marta: asciugare il materiale dispersivo
+- [ ] Ricordi di Ada e Silvio nel nuovo formato
+- [x] Schede di Ivo e Alba: storia per capitoli, conoscenze e rapporti con i PG; chiariti matrimonio pubblico, nomina di Ivo, oblio e sostituzione. Retroscena dell'associazione separato dalla oneshot.
+- [ ] Revisione delle altre schede PNG: distinguere la verità master dalle percezioni dei personaggi e sviluppare storia, conoscenze e rapporti con i PG dove presenti.
+- [ ] Retroscena di campagna, facoltativo: definire come l'associazione conservi la convinzione che sia stato sacrificato Nino nonostante l'oblio; non introdurlo come indizio nella oneshot.
+- [x] Correzioni trasversali dal playtest: Tomaso/Marta, cognomi, marito e anno d'esilio di Marta, sistema anagrafico, anagrafe dopo il frottage, token del Nodo 3, enigma finale
 
 ## Riferimenti rapidi
 

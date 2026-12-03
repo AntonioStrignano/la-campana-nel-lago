@@ -24,7 +24,7 @@
 
 ## Meccanica dei ricordi
 
-I background sono da rivedere uno alla volta secondo questi criteri; **Elio è il primo** e gli altri non sono ancora allineati.
+I background sono da rivedere uno alla volta secondo questi criteri; **Elio e Nino sono allineati**, restano Marta, Ada e Silvio.
 
 - **Parte permanente:** una o più sezioni raccontano vita quotidiana, carattere, relazioni, conoscenze e motivi per agire. Le informazioni indispensabili, compresi gli indizi da riconoscere più avanti, non vanno perse ai rintocchi.
 - **Tre capitoli di ricordi:** raccontano momenti personali in ordine cronologico. Ogni capitolo integra un ricordo affettivo già posseduto, non un'abilità o un obiettivo da sbloccare; le parti da cancellare sono in *corsivo*. Al primo, secondo e terzo rintocco si barra rispettivamente il corsivo del primo, secondo e terzo capitolo.

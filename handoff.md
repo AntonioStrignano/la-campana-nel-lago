@@ -1,5 +1,53 @@
 # Avanzamento operativo - 30/11/2026
 
+- 03/12/2026: precisati nella scheda di Ivo il limite di rivelazione sul costo e il sospetto di Elio, senza attribuire al Custode conoscenze non stabilite.
+- 03/12/2026: aggiornato il TODO: revisione di Ivo e Alba completata, altri PNG ancora da rivedere; rimane facoltativa la spiegazione della convinzione dell'associazione.
+- 03/12/2026: precisati nella tabella degli esiti il ricordo già presente di Ivo e l'ignoranza di Tomaso sullo scambio; nessuna nuova rivelazione ai PG.
+- 03/12/2026: allineata la verità master su nome pubblico e nomina di Ivo, memoria di Nera e conoscenze di Nino; registrati periodo di prova e scambio nel retroscena di campagna riservato. Altre fonti ancora da controllare.
+- 03/12/2026: sviluppata la scheda di Alba con capitoli narrativi, conoscenze e rapporti con Elio e Nino; allineati oblio, ritorno della memoria e ricordi di Nino. Fonti master ancora da allineare.
+- 03/12/2026: avviata la revisione PNG da Ivo: aggiunti storia, conoscenze e rapporti con i PG, separato il retroscena dell'associazione e corretta la cronologia del rito di Lia; Alba e fonti master ancora da allineare.
+- 03/12/2026: chiarito il pronome nel ricordo della coperta di Nino: Elio resta un'ipotesi, non un'identità confermata.
+- 03/12/2026: segnato nel TODO il completamento della revisione di Nino; rimane da collaudare il Nodo 1 al prossimo tavolo e da rivedere le schede PNG.
+- 03/12/2026: aggiornato il debrief: Nino e i suoi ricordi sono rivisti; l'effetto sul Nodo 1 resta da verificare al prossimo tavolo.
+- 03/12/2026: verificati i PDF rigenerati: Nino e Marta una pagina A4 ciascuno, fascicolo cinque pagine A4 e reperti due pagine A4; controllati i testi aggiornati.
+- 03/12/2026: allineati i dialoghi di Mara alla possibilità che un altro PG raccolga la sua testimonianza e il nastro.
+- 03/12/2026: allineata la nota di HND-01 sulla consegna del nastro al PG che ascolta Mara.
+- 03/12/2026: allineata la mappa dei token alla consegna del nastro a qualsiasi PG che comprenda Mara e al recupero alternativo.
+- 03/12/2026: allineato il canone alla possibilità che anche un altro PG, oltre a Silvio, faccia sentire Mara compresa e riceva il nastro.
+- 03/12/2026: corretta la nota di Mara che negava il consenso alle offerte successive a Elian; allineata la sua scena ai criteri del Nodo 1.
+- 03/12/2026: rigenerato il PDF dei reperti della cripta dal sorgente aggiornato; verifica delle pagine da completare.
+- 03/12/2026: sincronizzato il primo segno di HND-02 nel sorgente stampabile; PDF dei reperti da rigenerare.
+- 03/12/2026: aggiornato il primo segno di HND-02: richiama la pressione e l'ascolto, non la sola procedura nota; la copia stampabile è ancora da allineare.
+- 03/12/2026: rigenerato il fascicolo completo dei pregenerati dal sorgente aggiornato; verifica delle pagine da completare.
+- 03/12/2026: rigenerato il PDF individuale di Marta dal sorgente aggiornato; verifica delle pagine da completare.
+- 03/12/2026: rigenerato il PDF individuale di Nino dal sorgente aggiornato; verifica delle pagine da completare.
+- 03/12/2026: registrata nel TODO la futura revisione delle schede PNG, distinguendo verità master e percezioni e includendo storia pubblica e segreta di Ivo; verifica di Nino ancora in corso.
+- 03/12/2026: allineata la scena di cripta al recupero del Nodo 1 tramite la nota degli anziani, non la procedura già nota.
+- 03/12/2026: allineata l'alternativa del manuale operativo al Nodo 1 e alla procedura già nota.
+- 03/12/2026: allineato il sorgente di stampa di Nino al ritorno e ai nuovi legami; corretta anche l'anticipazione dell'incontro tra Marta e Tomaso. PDF individuali di Nino e Marta e fascicolo da rigenerare.
+- 03/12/2026: collegata dalla wiki la nuova apertura in taverna nel run sheet.
+- 03/12/2026: aggiornato l'indice scene per partire dalla taverna e passare all'assemblea in piazza.
+- 03/12/2026: allineata la prep all'apertura in taverna, al riepilogo condiviso e alla nuova funzione del Nodo 1.
+- 03/12/2026: aggiornata la guida giocatori con l'inizio in taverna, le conoscenze pubbliche su rito e anagrafe e i corsivi di Nino ed Elio.
+- 03/12/2026: corretta la nota di Ivo: il matrimonio con Alba è pubblico, mentre il coinvolgimento dei figli nell'offerta resta riservato.
+- 03/12/2026: allineate le conoscenze pubbliche sul rito nel background di Elio; la promessa sacrificabile rimane invariata.
+- 03/12/2026: aggiornata la scena in piazza con il promemoria da dare prima della taverna e il Nodo 1 centrato sulla pressione, non su una procedura segreta.
+- 03/12/2026: il run sheet apre in taverna, richiama la spiegazione comune e distingue fiducia di Mara e completamento del Nodo 1.
+- 03/12/2026: chiarito nel canone che HND-02 può sostenere il recupero del Nodo 1 attraverso la riflessione sulla tradizione, non con la sola procedura nota.
+- 03/12/2026: precisati nel tracker i criteri distinti di fiducia di Mara e completamento del Nodo 1, senza imporre una formula o un intervento in piazza.
+- 03/12/2026: riallineato il tracker al Nodo 1 come pressione e tradizione non dimostrata; predisposte fonti alternative e recupero del nastro senza legare il nodo alla procedura già nota.
+- 03/12/2026: fissati nel canone l'inizio in taverna, le conoscenze comuni su rito e oblio e il Nodo 1 come riconoscimento della pressione e della tradizione; rimossa la promessa di Elio dalle conoscenze permanenti. Fonti operative ancora da allineare.
+- 03/12/2026: aggiornata la scheda di Nera con il ricordo della coperta e l'ipotesi di Nino su Elio.
+- 03/12/2026: rivisto l'epilogo di Nino: tornano i tre ricordi ordinari e Nera, non l'esperienza della lanterna se offerta.
+- 03/12/2026: aggiornata la mappa PG e token con la lanterna come ricordo fondamentale di Nino.
+- 03/12/2026: allineata la scheda master di Nino ai nuovi ricordi, al costo della lanterna e al primo incontro con Elio; la fuga e Nera restano parte del segreto, non del ricordo offerto.
+- 03/12/2026: rivisto il background giocatore di Nino con l'apertura in taverna, le conoscenze comuni sul rito, i tre ricordi concordati e la lanterna come ricordo fondamentale; scheda master e fonti collegate ancora da allineare.
+
+- 02/12/2026: registrate nel debrief (SES-02) le note del primo playtest con lo stato voce per voce; TODO aggiornata con la sezione di revisione post-playtest (restano i background di Marta, Ada e Silvio e la scheda di Marta dispersiva).
+- 02/12/2026: riscritto il background giocatore di Nino nel nuovo formato: parte permanente (partenza, scheda 014, ritorno per la lettera, prudenza di Alba, Ivo distante), tre ricordi in corsivo e «La notte della fuga» come ricordo fondamentale; nulla anticipa designazione, nastro o rito.
+- 02/12/2026: allineata la scheda master di Nino (Ivo nei legami, quattro passaggi, cosa resta e cosa non torna se offre il fondamentale); SES-09, SES-10 e indice PG aggiornati; nel segreto master le figure senza volto dei ricordi sono Nera.
+- 02/12/2026: aggiornata la scheda stampabile di Nino nel sorgente HTML (identità con il ritorno, rimossa la lista ricordi); rigenerati PDF individuale (1 pagina) e fascicolo (5 pagine); eliminati i file residui Nino/Elio Varda, senza link in ingresso.
+
 - 02/12/2026: riscritto il background giocatore di Elio con informazioni permanenti, tre ricordi affettivi in corsivo e la promessa separata; ciondolo e conoscenze indispensabili restano fuori dalle parti cancellabili. Da allineare scheda master ed epilogo.
 - 02/12/2026: registrati nell'indice PG i criteri generali concordati per i background; allineata la scheda master di Elio ai quattro passaggi e alla nuova cronologia di Nera. Gli altri PG e le fonti master sulla famiglia sono ancora da rivedere.
 - 02/12/2026: allineati canone, Nera, Alba, tracker, mappa, lettura ed epilogo: Nera è la sorella minore, dodicenne nel 1007; la promessa eventualmente offerta non ritorna a Elio. Indicata in guida e run sheet la gestione del corsivo di Elio.

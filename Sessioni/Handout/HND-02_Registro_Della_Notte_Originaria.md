@@ -1,6 +1,6 @@
 # Registro della notte originaria
 
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
 
 > Handout da consegnare ai giocatori quando lo trovano nella cripta. Non include le note tra parentesi quadre.
 
@@ -42,7 +42,7 @@ Non chiamate risposta il silenzio che viene dopo.
 
 ## Pagina strappata, seconda (grafia che cambia)
 
-**Il primo segno: il dito che indica e la mano che conduce.** Chi è indicato non è ancora dato; chi è condotto non è ancora offerto. Solo dove una persona capisce, e dice sì, dentro il cerchio, il lago riceve. Chi sa ridare ai passi il loro ordine tiene in mano il *sì*.
+**Il primo segno: il dito che indica e la mano che conduce.** Chi è indicato non è ancora dato; chi è condotto non è ancora offerto. Solo dove una persona capisce, e dice sì, dentro il cerchio, il lago riceve. Chi vede la paura dietro la consuetudine e ascolta chi è indicato tiene in mano il *sì*.
 
 **Il secondo segno: ciò che torna.** Un suono torna dove una casa non c'è più. Chi sa leggere quando è nata la ruggine tiene in mano il *già stato*.
 

@@ -1,6 +1,6 @@
 # Piazza del Mercato - Assemblea
 
-> Solo master · Ultima modifica: 2026-11-30. Canone: [[Sessioni/Master/SES-00_Andamento]].
+> Solo master · Ultima modifica: 2026-12-03. Canone: [[Sessioni/Master/SES-00_Andamento]].
 
 [[#Arrivo|Arrivo]] · [[#Persone presenti|Persone]] · [[#Domande in piazza|Domande]] · [[#Il nastro di Mara|Nastro]] · [[#Se i PG intervengono|Interventi]] · [[#Da qui|Destinazioni]]
 
@@ -12,13 +12,13 @@
 >
 > In piazza il sindaco Tomaso ha chiesto silenzio. Accanto a lui, una donna siede con le mani in grembo. Tutti sanno già perché è lì.
 
-Chiedi ai PG perché si trovano a Varda e cosa li lega al gruppo. Marta è tornata da sola; Tomaso non le parla dal suo allontanamento nel 1003. Oggi, davanti all'assemblea, la saluta per la prima volta: «A Varda c'è sempre posto per te.» È una mossa pubblica per tenerla sotto controllo, non una conversazione ripresa o un gesto di riconciliazione. Poi prende la parola e annoda un nastro nuovo al polso di Mara; lei non gli porge il braccio.
+I PG arrivano dalla taverna, dove hanno avuto tempo di presentarsi. Marta è tornata da sola; Tomaso non le parla dal suo allontanamento nel 1003. Oggi, davanti all'assemblea, la saluta per la prima volta: «A Varda c'è sempre posto per te.» È una mossa pubblica per tenerla sotto controllo, non una conversazione ripresa o un gesto di riconciliazione. Poi prende la parola e annoda un nastro nuovo al polso di Mara; lei non gli porge il braccio.
 
-Prima di proseguire, leggi o riassumi questo promemoria e chiarisci eventuali differenze personali in [[Sessioni/Master/SES-00_Andamento#Conoscenze iniziali dei PG|Conoscenze iniziali dei PG]]:
+Prima della taverna, leggi o riassumi questo promemoria e chiarisci eventuali differenze personali in [[Sessioni/Master/SES-00_Andamento#Conoscenze iniziali dei PG|Conoscenze iniziali dei PG]]:
 
-> «A Varda il rito si ripete ogni diciotto mesi. Ivo è il Custode e ha guidato i passaggi degli anni precedenti. Tomaso è sindaco dal 1001; durante il suo mandato è stata ordinata l'anagrafe cartacea, con codici personali e fascicoli per censire gli abitanti e i loro cambi di residenza. Il paese interpreta i segni e discute chi proporre; conoscere questa consuetudine non significa sapere che cosa accade davvero a chi viene portato alla cappella.»
+> «A Varda il rito si ripete ogni diciotto mesi. Il paese propone una persona e le lega un nastro; Ivo, il Custode, la conduce alla cappella. L'offerta richiede che la persona comprenda e accetti nel cerchio. Chi viene offerto è dimenticato; del suo destino si raccontano versioni diverse. Ivo è sposato con Alba, la battelliera. Tomaso è sindaco dal 1001; durante il suo mandato è stata ordinata l'anagrafe cartacea, con codici personali e fascicoli per censire gli abitanti e i loro cambi di residenza. Il paese interpreta i segni e discute chi proporre.»
 
-Non chiedere ai giocatori di scoprire che Ivo è il Custode o che esiste una consuetudine. Il Nodo 1 riguarda ciò che la designazione non può fare e che cosa rende effettiva una consegna.
+Non chiedere ai giocatori di scoprire la procedura del rito. Il Nodo 1 riguarda la pressione su Mara e la tradizione trattata come prova di necessità; la designazione non è consenso.
 
 > «Il segno chiama. Il prossimo è già scelto.»
 
@@ -55,7 +55,7 @@ Il nastro è un segno pubblico della designazione e del rito. Mara racconta la s
 
 ### Il nome o la designazione bastano per il rito?
 
-No. La scena mostra che la designazione non è consenso; non rivela da sola tutta la procedura. Se i PG chiedono direttamente a [[NPCs/NPC-01_Ivo_Il_Custode|Ivo]], questi spiega che la persona deve comprendere e accettare la consegna nel cerchio. Il passo sul rito di [[Sessioni/Handout/HND-02_Registro_Della_Notte_Originaria|HND-02]] può fornire la stessa informazione più avanti.
+No. Tutti sanno già che la persona deve comprendere e accettare la consegna nel cerchio. La scena mette in discussione la pressione che cerca di ottenere quel consenso, non la procedura.
 
 ### Gemma ha già sentito quella formula?
 
@@ -65,7 +65,7 @@ Gemma riconosce le parole di Tomaso. Prima del primo rintocco è prudente: «Non
 
 Mentre Mara parla, tre voci giustificano la proposta con paura, tradizione e ciò che è stato fatto prima. Mara chiede a Silvio: «Che cosa hai sentito?» Gli altri PG possono contribuire; non serve un tiro né una formula esatta.
 
-- **Se Silvio riconosce la pressione su Mara e che lei non vuole offrirsi:** Mara scioglie il nodo, gli affida il nastro e gli confida il proprio conflitto. Parlare alla piazza è una scelta facoltativa.
+- **Se Silvio o un altro PG riconosce la pressione su Mara e che lei non vuole offrirsi:** Mara scioglie il nodo, gli affida il nastro e gli confida il proprio conflitto. Il Nodo 1 si completa quando il gruppo mette anche in discussione la necessità data per scontata dalla tradizione. Parlare alla piazza è facoltativo; per recuperi vedi [[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana#Nodo 1 - Il rito|tracker]].
 - **Se non si sente compresa:** tiene il nastro; la sua dichiarazione resta valida. Dopo aver trovato HND-02 e capito che il nastro serve, i PG possono tornare a chiederlo.
 - **Se Nino riceve il nastro:** prova un forte déjà-vu e ricorda vagamente di averne portato uno, senza recuperare un ricordo completo.
 - **Se la piazza viene saltata:** Mara può raggiungere i PG verso il porto e ripetere che il silenzio non è consenso. La conversazione privata e una domanda diretta a Ivo restano disponibili.
@@ -75,7 +75,7 @@ Mentre Mara parla, tre voci giustificano la proposta con paura, tradizione e ci�
 - **Sciolgono il nastro:** nessun effetto magico; la piazza reagisce. Mara decide se affidarlo, secondo la fiducia che prova.
 - **Bloccano la designazione o minacciano gli abitanti:** il villaggio può presidiare molo o municipio, isolare Mara o evacuare i bambini. I rintocchi non accelerano e gli indizi fondamentali restano accessibili.
 - **Lasciano parlare Mara da sola:** la sua dichiarazione vale comunque; non deve attendere il permesso di Silvio.
-- **Nino racconta la propria fuga o contesta la designazione:** lascialo parlare senza correggere o smentire la sua esperienza. Alcuni anziani ricordano che partì con Alba; altri sostengono che il ragazzo offerto non sia mai tornato. La contraddizione apre il confronto, ma non spiega da sola la procedura del rito né chi fosse la persona del fascicolo 019.
+- **Nino racconta la propria fuga o contesta la designazione:** lascialo parlare senza correggere o smentire la sua esperienza. Alcuni anziani ricordano che partì con Alba; altri sostengono che il ragazzo offerto non sia mai tornato. La contraddizione apre il confronto, ma non spiega chi fosse la persona del fascicolo 019.
 - **Il primo rintocco segue il nodo sciolto:** puoi farlo cadere subito dopo per dare peso al gesto. È una coincidenza scenica, non una conseguenza del nastro, di Nino o della scelta di Mara.
 - **Dopo l'assemblea:** alla prima transizione può arrivare il [[Sessioni/Handout/HND-01_Testualita_La_Campana#Primo rintocco|primo rintocco]]; ogni giocatore barra Ricordo I.
 

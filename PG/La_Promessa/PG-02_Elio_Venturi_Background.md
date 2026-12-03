@@ -1,13 +1,13 @@
 # Elio Venturi - Background
 
 > Pubblico: giocatori. Background narrativo senza segreti master.
-> Ultima modifica: 2026-12-02.
+> Ultima modifica: 2026-12-03.
 
 ## La tua vita a Varda
 
 Sei cresciuto a Varda. Non hai un incarico ufficiale, ma sai chi ha bisogno di un pasto caldo, chi non riesce più a raggiungere il porto da solo e a quale porta bussare se un vicino manca da troppo tempo. Dai una mano perché conosci queste persone e perché qualcuno deve farlo. A volte ti viene più facile occuparti di ciò che serve agli altri che dire cosa serve a te.
 
-Il lago, la campana e le assemblee fanno parte della vita del paese. Sai che alle persone designate viene legato un nastro e che il Custode conduce il rito. Non sai tutto ciò che accade a chi viene portato alla cappella.
+Il lago, la campana e le assemblee fanno parte della vita del paese. Sai che alle persone designate viene legato un nastro, che il Custode conduce l'offerta nel cerchio e che la persona deve comprenderla e accettarla. Chi viene offerto è dimenticato; sul suo destino circolano sospetti e credenze.
 
 ## La tua famiglia
 

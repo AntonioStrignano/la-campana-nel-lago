@@ -1,6 +1,6 @@
 # Andamento - La Campana sotto il Lago
 
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
 
 > Categoria: canone della sessione. Pubblico: master. Contiene spoiler. Legami: [[PG/INDICE_PG_La_Campana]], [[NPCs/INDICE_NPC]], [[Sessioni/Master/SES-06_Verita_La_Campana]], [[Oggetti/OBJ-01_La_Campana]].
 >
@@ -8,30 +8,30 @@
 
 ## Premessa
 
-I PG iniziano in piazza, durante un'assemblea convocata da Tomaso. Il lago si sta prosciugando a ogni rintocco: la campana segnala l'indebolimento del sigillo, non sceglie nessuna vittima e nessun nome è inciso da nessuna parte. Tutto il materiale di Varda si gioca nel villaggio fino al terzo rintocco; solo dopo si scende nella cripta.
+I PG iniziano insieme in taverna, con il tempo di presentarsi. Elio vive a Varda e rivede lì Nino per la prima volta dal 1007; Nino non ha ancora incontrato Alba. Subito dopo raggiungono l'assemblea convocata da Tomaso in piazza. Il lago si sta prosciugando a ogni rintocco: la campana segnala l'indebolimento del sigillo, non sceglie nessuna vittima e nessun nome è inciso da nessuna parte. Tutto il materiale di Varda si gioca nel villaggio fino al terzo rintocco; solo dopo si scende nella cripta.
 
 La data pubblica dell'insediamento di Tomaso come sindaco è il 19 maggio 1001. La cadenza di diciotto mesi tra i cicli è nota nel paese; Ada può confrontarla con le date del registro delle consegne. Prima del terzo rintocco, l'indagine al municipio avvia il Nodo 4: Nino riconosce la propria scheda nell'anagrafe e resta una seconda assenza. Dopo il terzo rintocco, il nodo si chiude in cripta: i PG vedono le tre onde durante lo scontro e collegano il 019 al portatore.
 
 ## Conoscenze iniziali dei PG
 
-Prima dell'assemblea, non trattare come misteri il ruolo pubblico di Ivo, la consuetudine del rito o l'esistenza dell'anagrafe. I personaggi possono saperne quanto segue:
+Prima della scena in taverna, condividi con tutti i giocatori le conoscenze seguenti. I personaggi hanno conosciuto Varda e i suoi riti vivendo in paese o prima di partire; la versione pubblica non è necessariamente una spiegazione affidabile delle cause.
 
-- **Il rito:** a Varda si ripete ogni diciotto mesi. La comunità discute chi offrire; il Custode conduce la procedura e al designato viene legato un nastro. Quello che la piazza racconta del rito è tradizione, non una garanzia sull'esito né prova che la persona abbia acconsentito.
-- **Ivo:** è il Custode e ha guidato i passaggi degli anni precedenti. Elio e Nino lo conoscono anche come padre; Ada come mentore. Non dare per scontato che tutti sappiano gli stessi dettagli familiari.
+- **Il rito:** a Varda si ripete ogni diciotto mesi. La comunità propone una persona e le lega un nastro; il Custode la conduce alla cappella. Per compiere l'offerta la persona deve comprenderla e accettarla nel cerchio. Chi viene offerto è dimenticato, ma il paese conserva la conoscenza della consuetudine; sul destino fisico dell'offerto circolano sospetti e credenze. La tradizione e la paura possono fare pressione sulla scelta: la designazione non è consenso.
+- **Ivo e Alba:** Ivo è il Custode e ha guidato i passaggi degli anni precedenti; Alba è la battelliera e sua moglie. Entrambi vivevano a Varda prima che Ivo diventasse Custode. Elio e Nino li conoscono anche come genitori; Ada conosce Ivo come mentore.
 - **Tomaso:** è sindaco dal 19 maggio 1001. Da allora Varda tiene un'anagrafe cartacea per censire abitanti e cambi di residenza; codici e numeri di fascicolo sono procedure amministrative note, non indizi di per sé.
-- **Cosa resta da scoprire:** perché l'anagrafe ha fascicoli mancanti, cosa dice il registro delle consegne e che cosa accadde alle persone dimenticate. Non anticipare nomi, sostituzioni o responsabilità.
+- **Cosa resta da scoprire:** se le tradizioni e le interpretazioni dei segni siano fondate, perché l'anagrafe ha fascicoli mancanti, cosa dice il registro delle consegne e che cosa accadde alle persone dimenticate. Non anticipare nomi, sostituzioni o responsabilità.
 
 All'apertura chiedi se il personaggio viveva a Varda, è tornato dopo un periodo fuori o conosce il luogo solo attraverso il gruppo. Una risposta diversa modifica i dettagli personali, non il minimo comune qui sopra.
 
 | PG | Conoscenza personale da dare per acquisita |
 |---|---|
 | Ada | Ivo è il suo mentore; Mara custodisce i registri civici correnti. Ada ha studiato la storia di Varda, ma non ha avuto accesso a tutti i registri antichi. |
-| Elio | Ivo e Alba sono i suoi genitori; Nino è il fratello minore. Dopo la partenza di Nino, Elio gli promise che non lo avrebbe lasciato solo. |
+| Elio | Ivo e Alba sono i suoi genitori; Nino è il fratello minore. Ricorda la designazione di Nino e sospetta che sia vivo, ma non sa che cosa gli sia accaduto. |
 | Silvio | La comunità si fida di lui come mediatore; Mara gli ha chiesto di testimoniare la propria posizione senza decidere al posto suo. |
-| Nino | Alba lo fece partire da Varda a tredici anni senza spiegargli perché. Ha con sé la scheda anagrafica 014, ma non ne conosce il significato. |
+| Nino | Alba lo fece partire da Varda a tredici anni senza spiegargli perché. Ha con sé la propria scheda anagrafica, con il numero di fascicolo 014, e non sa di essere stato designato. |
 | Marta | Fu costretta a lasciare Varda nel 1003 dopo aver contestato Tomaso. È tornata da sola; non parlava con Tomaso dal suo allontanamento. |
 
-Durante l'assemblea Tomaso annoda al polso di Mara una striscia di stoffa nuova, secondo la consuetudine usata per ogni designato. Quando la scena del Nodo 1 inizia, Mara chiede a Silvio di richiamare l'attenzione, poi dichiara che il suo silenzio non è consenso e racconta la superstizione del nodo. Se Silvio coglie che la piazza sta trasformando paura e tradizione in un dovere che Mara non ha scelto, Mara scioglie il nodo, gli affida la striscia e confida a Silvio che non vuole offrirsi ma si sente obbligata; altrimenti la trattiene. Se Silvio rifiuta di richiamare l'attenzione, Mara lo fa da sola e gli offre comunque il turno interpretativo. Sciogliere il nodo non provoca effetti soprannaturali; la conseguenza è la reazione sociale della piazza. La scena non rivela la procedura del rito. Se il nastro viene trattenuto, i PG possono tornare a chiederlo dopo che HND-02 ne mostra l'importanza.
+Durante l'assemblea Tomaso annoda al polso di Mara una striscia di stoffa nuova, secondo la consuetudine usata per ogni designato. Quando la scena del Nodo 1 inizia, Mara chiede a Silvio di richiamare l'attenzione, poi dichiara che il suo silenzio non è consenso e racconta la superstizione del nodo. Se Silvio o un altro PG riconosce che la piazza sta trasformando paura e tradizione in un dovere che Mara non ha scelto, Mara scioglie il nodo, gli affida la striscia e gli confida che non vuole offrirsi ma si sente obbligata; altrimenti la trattiene. Se Silvio rifiuta di richiamare l'attenzione, Mara lo fa da sola e gli offre comunque il turno interpretativo. Il nodo riguarda la pressione su Mara e la paura di infrangere una tradizione, non la procedura già nota. Sciogliere il nodo non provoca effetti soprannaturali; la conseguenza è la reazione sociale della piazza. Se il nastro viene trattenuto, i PG possono tornare a chiederlo dopo che HND-02 ne mostra l'importanza.
 
 ## Incipit (da leggere)
 
@@ -79,14 +79,14 @@ Al terzo rintocco il tavolo è in uno di questi stati.
 
 ### I quattro nodi (true ending)
 
-1. **Come funziona il rito:** il nome da solo non è un ordine; serve la consegna nel cerchio.
+1. **La pressione della tradizione:** la designazione non è consenso; la paura e la tradizione spingono Mara ad accettare senza dimostrare che l'offerta sia necessaria.
 2. **I segni non sono designazioni:** sono residui dei sacrificati precedenti e Tomaso lo sa (Marta, Gemma, il lotto con la bici, Dario).
 3. **Il patto si nutre dell'oblio:** Elian si offrì volontariamente, il suo nome fu cancellato (Ada, Mara).
 4. **La sostituzione:** all'anagrafe Nino identifica la propria scheda mancante e resta una seconda lacuna; in cripta il corpo porta la scheda corrispondente a quella lacuna, un nastro troppo largo e il ciondolo a tre onde. Nino ed Elio sono al centro delle due fasi; Alba non ricorda una terza figlia e Ivo non risolve il nodo.
 
 ### HND-02: quinta chiave
 
-HND-02 è una chiave separata dai quattro nodi e necessaria per il true ending. Nella cripta, una pietra accanto al cerchio è sollevata; sotto il bordo si vedono cera nera simile a quella del diario di Tomaso e un lembo di carta ripiegato. Una ricerca vicino al cerchio lo trova senza prova. Il passo sul rito può completare il Nodo 1; i richiami ai Nodi 2 e 3 non sostituiscono le rispettive indagini. La frase sulla contropartita non anticipa che il prezzo saranno i ricordi dei PG; la Voce rivela il costo concreto prima della scelta. Ivo non consegna né sostituisce il registro o i nodi. Stato operativo: [[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana]].
+HND-02 è una chiave separata dai quattro nodi e necessaria per il true ending. Nella cripta, una pietra accanto al cerchio è sollevata; sotto il bordo si vedono cera nera simile a quella del diario di Tomaso e un lembo di carta ripiegato. Una ricerca vicino al cerchio lo trova senza prova. La nota degli anziani può sostenere la riflessione sulla pressione e sulla tradizione del Nodo 1; la sola procedura già nota non completa il nodo. I richiami ai Nodi 2 e 3 non sostituiscono le rispettive indagini. La frase sulla contropartita non anticipa che il prezzo saranno i ricordi dei PG; la Voce rivela il costo concreto prima della scelta. Ivo non consegna né sostituisce il registro o i nodi. Stato operativo: [[Sessioni/Master/SES-08_Tracker_Nodi_La_Campana]].
 
 Con tutti e quattro i nodi e HND-02, i PG possono interrompere il rito prima della morte. Se manca un nodo, possono scegliere di offrire la persona, non agire o risalire a cercare la verità, con il rischio che scada la finestra. La Terza Via può essere tentata anche dopo un'offerta, prima che la finestra finisca.
 
@@ -94,9 +94,9 @@ Con tutti e quattro i nodi e HND-02, i PG possono interrompere il rito prima del
 
 | PNG | Bad | Good | True |
 |---|---|---|---|
-| Ivo | Resta Custode, ricorda tutti i dimenticati | Può offrirsi lui stesso; se tocca a Mara, la accompagna | Ricorda Nera e capisce che Ada non era lei; può morire senza assoluzione |
+| Ivo | Resta Custode, ricorda tutti i dimenticati | Può offrirsi lui stesso; se tocca a Mara, la accompagna | Affronta il ritorno di Nera nella memoria degli altri e capisce che Ada non era lei; può morire senza assoluzione |
 | Mara | Sopravvive; il villaggio non ricorda perché la guardava | Se offerta, perde nome e ricordi e annega | Libera, testimonia davanti al villaggio |
-| Tomaso | Resta sindaco e ricorda tutto, mentre il villaggio dimentica | Legittimato; i PG sanno cosa ha fatto | Smascherato; ricorda il volto di Elian |
+| Tomaso | Resta sindaco e ricorda i sacrificati, mentre il villaggio dimentica; ignora lo scambio tra Nino e Nera | Legittimato; i PG sanno cosa ha fatto | Smascherato; ricorda il volto di Elian |
 | Alba | Non ricorda Nera e perde altri legami | Ricorda solo ciò che resta | Ricorda tutto e chiede ai PG cosa fare |
 | Nera | Resti dimenticati | Il corpo resta anonimo; la scheda può rivelare il nome senza la parentela | La memoria e i legami tornano simultaneamente |
 | Marta | Resta senza Lia | Vede ancora dimenticare | Recupera Lia come ricordo; sceglie se chiedere giustizia o lasciare Varda |

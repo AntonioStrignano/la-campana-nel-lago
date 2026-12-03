@@ -1,6 +1,6 @@
 # Mara Varesi, la Persona Designata
 
-> Ultima modifica: 2026-11-30.
+> Ultima modifica: 2026-12-03.
 
 ## Domande e risposte
 
@@ -52,9 +52,9 @@ Se Ada o i PG chiedono della notte originaria, descrive una figura impaurita che
 
 ## Uso al tavolo
 - Frase firma: "Potete salvarmi. Non potete fare finta che questo non sia scegliere."
-- Cosa non dire subito: il sacrificio originario fu volontario solo per il primo custode, non per chi è venuto dopo
+- Cosa non dire subito: il nome e la storia di Elian, che Mara non conosce. Il consenso è sempre necessario al rito, ma può essere ottenuto con pressione e manipolazione.
 - Cosa può rivelare sotto pressione: non chiede di essere salvata a ogni costo; chiede che nessuno chiami consenso il suo silenzio e che il costo della scelta venga pronunciato davanti a tutti
-- **Scena del Nodo 1:** dopo che Tomaso le annoda il nastro, Mara chiede a Silvio di richiamare l'attenzione e dichiara in piazza che il silenzio non è consenso. Racconta la superstizione del nodo; se Silvio rifiuta di intervenire, Mara richiama l'attenzione da sola. Se Silvio riconosce che la piazza la spinge a sacrificarsi senza sapere se lo voglia, Mara scioglie il nodo, gli affida il nastro e gli confida il proprio conflitto, ignorando gli altri presenti. Se non si sente compresa, tiene il nastro; i PG possono tornare a chiederlo quando HND-02 ne rivela l'importanza.
+- **Scena del Nodo 1:** dopo che Tomaso le annoda il nastro, Mara chiede a Silvio di richiamare l'attenzione e dichiara in piazza che il silenzio non è consenso. Racconta la superstizione del nodo; se Silvio rifiuta di intervenire, Mara richiama l'attenzione da sola. Se Silvio o un altro PG riconosce la pressione che subisce, Mara scioglie il nodo, gli affida il nastro e gli confida il proprio conflitto. Se non si sente compresa, tiene il nastro; i PG possono tornare a chiederlo quando HND-02 ne rivela l'importanza. Il nodo richiede anche di mettere in discussione la necessità data per scontata dalla tradizione.
 
 ## Appendice meccanica (opzionale)
 - Stat essenziali: persona comune, alta determinazione, nessuna capacità offensiva necessaria
